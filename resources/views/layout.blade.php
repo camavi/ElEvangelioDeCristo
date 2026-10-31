@@ -3,8 +3,13 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>@yield('title', 'El Evangelio de Cristo · Hay esperanza en Jesús')</title>
-<meta name="description" content="Descubre el Evangelio de Jesús, la gracia de Dios y la esperanza para tu vida. Estudios bíblicos y reflexiones en español.">
+<meta name="description" content="@yield('description', 'Descubre el Evangelio de Jesús, la gracia de Dios y la esperanza para tu vida. Estudios bíblicos y reflexiones en español.')">
+@hasSection('canonical')<link rel="canonical" href="@yield('canonical')">@endif
+@yield('social')
 <meta name="theme-color" content="#112638"><link rel="icon" href="/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Libre+Caslon+Display&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{{ asset('css/site.css') }}"><script src="{{ asset('js/site.js') }}" defer></script>
 </head>
 <body>
@@ -14,7 +19,7 @@
 <button class="icon-button menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navigation"><span></span><span></span><span></span></button>
 <nav id="navigation" aria-label="Navegación principal">
 @foreach(['home' => 'Inicio', 'gospel' => 'El Evangelio', 'studies' => 'Estudios', 'music' => 'Alabanzas', 'about' => 'Nosotros'] as $route => $label)
-<a class="{{ request()->routeIs($route) || ($route === 'studies' && request()->routeIs('study')) ? 'active' : '' }}" href="{{ route($route) }}">{{ $label }}</a>
+<a class="{{ request()->routeIs($route) || ($route === 'studies' && request()->routeIs('study')) || ($route === 'music' && request()->routeIs('praise')) ? 'active' : '' }}" href="{{ route($route) }}">{{ $label }}</a>
 @endforeach
 <button class="icon-button search-toggle" aria-label="Buscar estudios" aria-controls="search-dialog">⌕</button>
 </nav><a class="button header-cta" href="{{ route('gospel') }}">Comienza aquí <span aria-hidden="true">→</span></a>
