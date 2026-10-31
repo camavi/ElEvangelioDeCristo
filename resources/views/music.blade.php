@@ -1,0 +1,3 @@
+@extends('layout')
+@section('title', 'Alabanzas · El Evangelio de Cristo')
+@section('content')<section class="container page-section"><p class="eyebrow">Música para el alma</p><h1>Alabanzas que acompañan tu fe</h1><p class="lead">Un espacio para detenerte, dar gracias y poner tu mirada en Jesús.</p><div class="coming-soon"><img src="/images/sea.jpg" alt="La luz del atardecer sobre el mar" width="900" height="600"><div><p class="eyebrow">Próximamente</p><h2>Cantemos a nuestro Dios</h2><p>Estamos preparando una selección de alabanzas y videos para acompañarte en tus momentos de oración y adoración.</p><a class="text-link" href="/estudios">Mientras tanto, descubre Su Palabra →</a></div></div></section>@endsection
