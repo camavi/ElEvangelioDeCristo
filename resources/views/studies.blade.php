@@ -1,3 +1,4 @@
 @extends('layout')
 @section('title', 'Estudios bíblicos · El Evangelio de Cristo')
+@section('description', 'Estudios bíblicos para conocer a Jesús, comprender el Evangelio y crecer en tu fe, paso a paso.')
 @section('content')<section class="container page-section"><p class="eyebrow">Crece en tu fe</p><h1>Profundiza en la Palabra</h1><p class="lead">Un espacio para conocer a Jesús y descubrir la riqueza de su Palabra.</p><form class="listing-search" action="/estudios" method="get"><label for="study-query">Buscar estudios</label><div class="search-field"><input id="study-query" name="q" type="search" value="{{ $query }}" placeholder="¿Qué te gustaría estudiar?" maxlength="120"><button class="button">Buscar →</button></div>@if($query !== '')<a class="text-link reset-search" href="/estudios">Ver todos los estudios</a>@endif</form>@include('partials.cards')</section>@endsection

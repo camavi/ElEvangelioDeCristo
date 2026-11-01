@@ -2,10 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>@yield('title', 'El Evangelio de Cristo · Hay esperanza en Jesús')</title>
-<meta name="description" content="@yield('description', 'Descubre el Evangelio de Jesús, la gracia de Dios y la esperanza para tu vida. Estudios bíblicos y reflexiones en español.')">
-@hasSection('canonical')<link rel="canonical" href="@yield('canonical')">@endif
-@yield('social')
+@include('partials.metadata')
 <meta name="theme-color" content="#112638"><link rel="icon" href="/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

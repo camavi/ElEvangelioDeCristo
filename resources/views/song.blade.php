@@ -1,14 +1,12 @@
 @extends('layout')
-@section('title', e($song['title'].' · Alabanzas · El Evangelio de Cristo'))
-@section('description', e($song['summary']))
+@section('title', $song['title'].' · Alabanzas · El Evangelio de Cristo')
+@section('description', $song['summary'])
 @section('canonical', $song['original_url'])
-@section('social')
-<meta property="og:type" content="article">
-<meta property="og:title" content="{{ $song['title'] }} · El Evangelio de Cristo">
-<meta property="og:description" content="{{ $song['summary'] }}">
-<meta property="og:url" content="{{ $song['original_url'] }}">
-@if($song['youtube_id'])<meta property="og:image" content="https://i.ytimg.com/vi/{{ $song['youtube_id'] }}/hqdefault.jpg">@endif
-@endsection
+@section('og_type', 'music.song')
+@if($song['youtube_id'])
+@section('og_image', 'https://i.ytimg.com/vi/'.$song['youtube_id'].'/hqdefault.jpg')
+@section('og_image_alt', 'Portada de '.$song['title'])
+@endif
 @section('content')
 <article class="container song-page">
     <a class="text-link" href="{{ route('music') }}">← Todas las alabanzas</a>
