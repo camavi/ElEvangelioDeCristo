@@ -1,0 +1,72 @@
+<?php
+
+namespace Database\Seeders;
+
+use App\Models\BibleQuestion;
+use Illuminate\Database\Seeder;
+use Illuminate\Support\Facades\DB;
+use Illuminate\Support\Facades\Validator;
+use Illuminate\Validation\Rule;
+use RuntimeException;
+
+class BibleQuestionSeeder extends Seeder
+{
+    public function run(): void
+    {
+        $items = json_decode(file_get_contents(resource_path('data/bible-questions.json')), true, flags: JSON_THROW_ON_ERROR);
+        $drafts = json_decode(file_get_contents(resource_path('data/bible-questions-draft.json')), true, flags: JSON_THROW_ON_ERROR);
+        $items = array_merge($items, $drafts);
+        if (! is_array($items) || $items === [] || count($items) !== count(array_unique(array_column($items, 'ref')))) {
+            throw new RuntimeException('Question data is empty or has duplicate references.');
+        }
+        DB::transaction(function () use ($items): void {
+            foreach ($items as $item) {
+                Validator::make($item, [
+                    'ref' => ['required', 'string', 'max:80'],
+                    'review_status' => ['sometimes', Rule::in(['pending', 'approved'])],
+                    'bible_questions.qtype' => ['required', Rule::in(['free', 'true_false', 'mcq'])],
+                    'bible_questions.difficulty' => ['required', Rule::in(['easy', 'medium', 'hard', 'ultra'])],
+                    'bible_questions.category' => ['required', 'string', 'max:80'],
+                    'bible_questions.testament' => ['required', Rule::in(['OT', 'NT'])],
+                    'bible_questions.verses' => ['required', 'string', 'max:255'],
+                    'bible_question_translations' => ['required', 'array', 'min:1'],
+                    'bible_question_translations.*.lang' => ['required', 'string', 'max:5', 'distinct'],
+                    'bible_question_translations.*.title' => ['required', 'string', 'max:255'],
+                    'bible_question_translations.*.prompt' => ['required', 'string'],
+                ])->validate();
+                $data = $item['bible_questions'];
+                if ($data['qtype'] === 'mcq' && (count($item['bible_mcq_options'] ?? []) < 2 || count(array_filter($item['bible_mcq_options'], fn (array $option): bool => (bool) $option['is_correct'])) !== 1)) {
+                    throw new RuntimeException('Invalid multiple-choice answers: '.$item['ref']);
+                }
+                if ($data['qtype'] === 'free' && empty($item['bible_free_answers'])) {
+                    throw new RuntimeException('Missing accepted answers: '.$item['ref']);
+                }
+                if ($data['qtype'] === 'true_false' && ! isset($item['bible_true_false_answers']['is_true'])) {
+                    throw new RuntimeException('Missing true/false answer: '.$item['ref']);
+                }
+                $question = BibleQuestion::updateOrCreate(['ref' => $item['ref']], [
+                    'qtype' => $data['qtype'], 'difficulty' => $data['difficulty'],
+                    'category' => $data['category'], 'testament' => $data['testament'],
+                    'verses' => $data['verses'], 'explanation_key' => $data['explanation_key'] ?? null,
+                    'is_active' => $data['is_active'] ?? true,
+                    'review_status' => $item['review_status'] ?? 'approved',
+                    'is_true' => $item['bible_true_false_answers']['is_true'] ?? null,
+                    'accepted_answers' => $item['bible_free_answers'] ?? [],
+                    'tags' => array_values(array_unique($item['bible_tags'] ?? [])),
+                ]);
+                foreach ($item['bible_question_translations'] as $translation) {
+                    $question->translations()->updateOrCreate(['lang' => $translation['lang']], collect($translation)->only(['title', 'prompt', 'answer_text', 'message', 'hint'])->all());
+                }
+                $question->translations()->whereNotIn('lang', array_column($item['bible_question_translations'], 'lang'))->delete();
+                $options = $item['bible_mcq_options'] ?? [];
+                foreach ($options as $option) {
+                    $question->options()->updateOrCreate(['option_key' => $option['option_key']], [
+                        'is_correct' => $option['is_correct'], 'sort_order' => $option['sort_order'],
+                        'translations' => array_column($option['bible_mcq_option_translations'], 'option_text', 'lang'),
+                    ]);
+                }
+                $question->options()->whereNotIn('option_key', array_column($options, 'option_key'))->delete();
+            }
+        });
+    }
+}

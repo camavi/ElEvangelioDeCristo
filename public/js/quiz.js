@@ -1,0 +1,130 @@
+(() => {
+ 'use strict';
+ const root = document.querySelector('#bible-quiz');
+ if (!root || !root.querySelector('[data-settings]')) return;
+ const $ = selector => root.querySelector(`[data-${selector}]`);
+ const settings = $('settings');
+ const levels = { easy: 'Primeros pasos', medium: 'En el camino', hard: 'Raíces profundas', ultra: 'Gran desafío' };
+ const types = { free: 'Escribe tu respuesta', true_false: 'Verdadero o falso', mcq: 'Elige una respuesta' };
+ const available = JSON.parse(root.dataset.available);
+ const csrf = settings.querySelector('[name="_token"]').value;
+ let token = null;
+ let state = null;
+ let busy = false;
+ const saveToken = value => { try { value ? sessionStorage.setItem('bible-quiz-token', value) : sessionStorage.removeItem('bible-quiz-token'); } catch {} };
+ const error = message => { $('error').textContent = message; $('error').hidden = !message; };
+ const view = name => ['setup', 'game', 'results'].forEach(panel => { $(panel).hidden = name !== panel; });
+ const text = (name, value) => { $(name).textContent = value || ''; };
+ function availability() {
+  const level = settings.elements.difficulty.value;
+  const maximum = available[level] || 0;
+  settings.querySelectorAll('[name="length"]').forEach(input => {
+   input.disabled = Number(input.value) > maximum;
+   input.closest('label').classList.toggle('unavailable', input.disabled);
+  });
+  if (settings.querySelector('[name="length"]:checked')?.disabled) {
+   const first = settings.querySelector('[name="length"]:not(:disabled)');
+   if (first) first.checked = true;
+  }
+  text('availability', maximum < 40 ? `Hay ${maximum} preguntas diferentes disponibles en este nivel. Los retos más largos se abrirán cuando haya más preguntas revisadas.` : 'Preguntas diferentes en cada partida. El orden cambia en cada nuevo reto.');
+  root.querySelector('.quiz-start').disabled = maximum < 5;
+ }
+ settings.addEventListener('change', availability);
+ availability();
+ async function api(url, body) {
+  const response = await fetch(url, {
+   method: body === undefined ? 'GET' : 'POST', credentials: 'same-origin',
+   headers: { Accept: 'application/json', 'Content-Type': 'application/json', 'X-CSRF-TOKEN': csrf },
+   ...(body === undefined ? {} : { body: JSON.stringify(body) })
+  });
+  let data;
+  try { data = await response.json(); } catch { throw new Error('No pudimos conectar. Inténtalo de nuevo en unos instantes.'); }
+  if (!response.ok) {
+   if (response.status === 410) { saveToken(null); token = null; view('setup'); }
+   if (response.status === 419) throw new Error('Tu sesión ha caducado. Recarga la página para empezar de nuevo.');
+   if (response.status === 429) throw new Error('Vas muy rápido. Espera unos segundos e inténtalo otra vez.');
+   throw new Error(response.status >= 500 ? 'No pudimos cargar el reto. Inténtalo de nuevo más tarde.' : (Object.values(data.errors || {}).flat()[0] || data.message || 'No pudimos continuar. Inténtalo de nuevo.'));
+  }
+  return data;
+ }
+ async function action(callback) {
+  if (busy) return;
+  busy = true; root.setAttribute('aria-busy', 'true'); error('');
+  root.querySelectorAll('button').forEach(button => { button.disabled = true; });
+  try { await callback(); } catch (failure) { error(failure.message || 'Comprueba tu conexión e inténtalo de nuevo.'); }
+  finally {
+   busy = false; root.removeAttribute('aria-busy');
+   root.querySelectorAll('button').forEach(button => { button.disabled = false; });
+   if (state && !state.finished && !$('game').hidden) $('check').disabled = !!state.feedback;
+   availability();
+  }
+ }
+ function node(tag, value, className) {
+  const element = document.createElement(tag);
+  if (value !== undefined) element.textContent = value;
+  if (className) element.className = className;
+  return element;
+ }
+ function render(data, focus = true) {
+  state = data;
+  if (data.finished) { results(data); return; }
+  view('game'); text('level', levels[data.difficulty]); text('index', data.index); text('total', data.total); text('score', data.score);
+  const progress = Math.round((data.index - 1 + (data.feedback ? 1 : 0)) / data.total * 100);
+  $('progress').style.width = `${progress}%`; root.querySelector('[role="progressbar"]').setAttribute('aria-valuenow', progress);
+  text('type', types[data.question.type]); text('prompt', data.question.prompt);
+  const controls = $('answer-controls'); controls.replaceChildren();
+  if (data.question.type === 'free') {
+   const label = node('label', 'Tu respuesta'); label.htmlFor = 'quiz-free-answer'; label.className = 'free-answer-label';
+   const input = node('input'); input.id = 'quiz-free-answer'; input.name = 'answer'; input.required = true; input.maxLength = 300; input.autocomplete = 'off'; input.placeholder = 'Escribe lo que recuerdas…';
+   if (data.feedback) input.value = data.feedback.given;
+   controls.append(label, input);
+  } else {
+   const options = data.question.type === 'true_false' ? [{ key: 'true', text: 'Verdadero' }, { key: 'false', text: 'Falso' }] : data.question.options;
+   const group = node('fieldset'); group.className = 'answer-options';
+   const legend = node('legend', 'Selecciona una respuesta'); legend.className = 'visually-hidden'; group.append(legend);
+   options.forEach((option, index) => {
+    const label = node('label'); label.className = 'answer-option';
+    const input = node('input'); input.type = 'radio'; input.name = 'answer'; input.value = option.key; input.required = true;
+    if (data.feedback && option.text === data.feedback.given) input.checked = true;
+    label.append(input, node('span', String(index + 1), 'answer-number'), node('span', option.text), node('span', '✓', 'answer-tick')); group.append(label);
+   }); controls.append(group);
+  }
+  controls.querySelectorAll('input').forEach(input => { input.disabled = !!data.feedback; });
+  $('hint').hidden = true; $('hint-button').setAttribute('aria-expanded', 'false'); text('hint', data.question.hint); $('hint-button').hidden = !data.question.hint || !!data.feedback;
+  $('check').hidden = !!data.feedback; $('feedback').hidden = !data.feedback;
+  if (data.feedback) {
+   const feedback = data.feedback; $('feedback').className = `answer-feedback ${feedback.correct ? 'is-correct' : 'is-incorrect'}`;
+   text('feedback-heading', feedback.correct ? '¡Muy bien! Un paso más en tu camino.' : 'Una oportunidad para descubrir algo nuevo.');
+   text('correct-answer', `Respuesta: ${feedback.answer}`); text('message', feedback.message); text('verses', feedback.verses);
+   text('next', data.index === data.total ? 'Ver mi resultado →' : 'Siguiente pregunta →');
+   if (focus) $('feedback').focus();
+  } else if (focus) $('prompt').focus();
+  const card = $('question-card'); card.classList.remove('question-enter'); void card.offsetWidth; card.classList.add('question-enter');
+ }
+ function results(data) {
+  view('results'); saveToken(null);
+  const percentage = Math.round(data.score / data.total * 100);
+  text('result-title', percentage === 100 ? '¡Un reto lleno de descubrimientos!' : percentage >= 60 ? '¡Tu fe sigue echando raíces!' : 'Cada descubrimiento es un nuevo comienzo.');
+  text('result-score', `${data.score}/${data.total}`); text('result-subtitle', `${percentage}% de aciertos · ${levels[data.difficulty]}. Sigue leyendo, preguntando y creciendo.`);
+  $('ring').style.setProperty('--result', `${percentage}%`);
+  const review = $('review'); review.replaceChildren();
+  data.review.forEach((answer, index) => {
+   const details = node('details'); const summary = node('summary');
+   summary.append(node('span', answer.correct ? '✓' : '↗', answer.correct ? 'review-correct' : 'review-discover'), node('span', `${index + 1}. ${answer.prompt}`));
+   details.append(summary, node('p', `Tu respuesta: ${answer.given}`), node('p', `Respuesta: ${answer.answer}`, 'review-answer'), node('p', answer.message), node('span', answer.verses, 'verse-pill')); review.append(details);
+  }); $('results').focus();
+ }
+ settings.addEventListener('submit', event => { event.preventDefault(); action(async () => {
+  const values = new FormData(settings); const data = await api(root.dataset.start, { difficulty: values.get('difficulty'), length: Number(values.get('length')) });
+  token = data.token; saveToken(token); render(data);
+ }); });
+ $('answer-form').addEventListener('submit', event => { event.preventDefault(); action(async () => {
+  const values = new FormData($('answer-form')); render(await api(`${root.dataset.base}/${token}/respuesta`, { question_id: state.question.id, answer: values.get('answer') }));
+ }); });
+ $('next').addEventListener('click', () => action(async () => { render(await api(`${root.dataset.base}/${token}/siguiente`, { question_id: state.question.id })); }));
+ $('hint-button').addEventListener('click', () => { $('hint').hidden = !$('hint').hidden; $('hint-button').setAttribute('aria-expanded', String(!$('hint').hidden)); });
+ $('exit').addEventListener('click', () => { if (confirm('¿Quieres dejar este reto y elegir uno nuevo?')) { token = null; state = null; saveToken(null); view('setup'); settings.querySelector('[name="difficulty"]:checked').focus(); } });
+ $('again').addEventListener('click', () => { token = null; state = null; error(''); view('setup'); settings.querySelector('[name="difficulty"]:checked').focus(); });
+ let saved; try { saved = sessionStorage.getItem('bible-quiz-token'); } catch {}
+ if (saved) action(async () => { token = saved; render(await api(`${root.dataset.base}/${token}`), false); });
+})();

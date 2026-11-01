@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\BibleQuizController;
 use App\Http\Controllers\MusicController;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Route;
@@ -22,3 +23,12 @@ Route::get('/alabanzas', [MusicController::class, 'index'])->name('music');
 Route::permanentRedirect('/listPraise', '/alabanzas');
 Route::get('/praise/{id}/{slug?}', [MusicController::class, 'show'])->whereNumber('id')->name('praise');
 Route::view('/nosotros', 'about')->name('about');
+
+Route::get('/preguntas-biblicas', [BibleQuizController::class, 'index'])->name('quiz');
+Route::permanentRedirect('/question', '/preguntas-biblicas');
+Route::post('/preguntas-biblicas/partidas', [BibleQuizController::class, 'start'])->middleware('throttle:20,1')->block()->name('quiz.start');
+Route::get('/preguntas-biblicas/partidas/{token}', [BibleQuizController::class, 'state'])->whereUuid('token')->name('quiz.state');
+Route::post('/preguntas-biblicas/partidas/{token}/respuesta', [BibleQuizController::class, 'answer'])->whereUuid('token')->middleware('throttle:90,1')->block()->name('quiz.answer');
+Route::post('/preguntas-biblicas/partidas/{token}/siguiente', [BibleQuizController::class, 'next'])->whereUuid('token')->middleware('throttle:90,1')->block()->name('quiz.next');
+
+Route::get('/preguntas-biblicas/revision', [BibleQuizController::class, 'review'])->name('quiz.review');
