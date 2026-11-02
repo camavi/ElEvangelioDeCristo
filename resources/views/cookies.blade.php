@@ -1,0 +1,19 @@
+@extends('layout')
+@section('title', 'Información de cookies · El Evangelio de Cristo')
+@section('description', 'Conoce cómo usamos cookies y almacenamiento del navegador y elige si quieres activar el contenido de YouTube.')
+@section('content')
+<article class="container page-section article"><p class="eyebrow">Transparencia y preferencias</p><h1>Información de cookies</h1><p class="lead">El sitio funciona con las cookies necesarias. El contenido de YouTube se activa únicamente si lo permites.</p><div class="article-body">
+<h2>Lo necesario para el sitio</h2><p>Usamos la sesión para mantener tu acceso, proteger formularios, recordar tu participación en salas y gestionar las funciones que solicitas. Estas herramientas no dependen de aceptar YouTube.</p>
+<div class="cookie-table-wrap"><table class="cookie-table"><thead><tr><th>Herramienta</th><th>Finalidad</th><th>Duración</th></tr></thead><tbody>
+<tr><td>{{ config('session.cookie') }}</td><td>Mantener la sesión y las funciones solicitadas.</td><td>{{ config('session.expire_on_close') ? 'Hasta cerrar el navegador' : config('session.lifetime').' minutos de inactividad' }}</td></tr>
+<tr><td>XSRF-TOKEN</td><td>Proteger los formularios frente a solicitudes no autorizadas.</td><td>{{ config('session.lifetime') }} minutos</td></tr>
+<tr><td>remember_web_*</td><td>Recordar el acceso, solo si eliges «Mantener mi sesión» al entrar.</td><td>Hasta 400 días; se invalida al cerrar la sesión o cambiar las credenciales.</td></tr>
+<tr><td>eedc_cookie_preferences</td><td>Guardar la versión y fecha de tu elección y si permites YouTube. No contiene tu nombre ni correo.</td><td>6 meses</td></tr>
+<tr><td>bible-quiz-token* (sessionStorage)</td><td>Recuperar la partida individual en la misma pestaña.</td><td>Hasta cerrar la pestaña o completar la partida</td></tr>
+</tbody></table></div>
+<h2>Contenido opcional de YouTube</h2><p>Antes de tu consentimiento, las miniaturas utilizan una imagen alojada en este sitio y no se inserta el reproductor. Si permites YouTube, las miniaturas se solicitan a i.ytimg.com y los videos utilizan el reproductor de youtube-nocookie.com. El proveedor recibe datos de la conexión y puede utilizar su propio almacenamiento al interactuar con el contenido.</p><p>Puedes leer la <a class="text-link" href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">política de privacidad de Google</a> y la <a class="text-link" href="https://support.google.com/youtube/answer/171780" target="_blank" rel="noopener noreferrer">información de YouTube sobre videos insertados</a>. Los enlaces «Ver en YouTube» abren un servicio externo por decisión tuya.</p>
+<h2>Cambiar o retirar tu elección</h2><p>«Rechazar opcionales» mantiene únicamente lo necesario. «Aceptar todas» activa YouTube. En «Elegir preferencias» puedes guardar tu decisión. El enlace «Preferencias de cookies» del pie de página permite volver a este panel en cualquier momento.</p><p>Al retirar el permiso se eliminan los reproductores insertados y vuelven las imágenes locales. Esto detiene nuevas cargas del contenido; no borra cookies que YouTube ya haya creado en su propio dominio. Puedes gestionarlas desde tu navegador o las opciones del proveedor.</p><p>Si borras tus cookies, cambias de navegador o vence el plazo de 6 meses, volveremos a pedirte una elección. Si el navegador impide guardar la preferencia, se conserva solo durante la visita.</p>
+<h2>Fuentes y otros servicios</h2><p>Las fuentes Inter y Libre Caslon Display se sirven localmente. Esta versión no incorpora herramientas propias de analítica ni publicidad. Los botones de compartir solo abren la plataforma elegida cuando los utilizas.</p>
+<button class="button" type="button" data-cookie-settings>Revisar mis preferencias →</button>
+</div></article>
+@endsection

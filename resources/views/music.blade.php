@@ -22,7 +22,7 @@
         @forelse($songs as $song)
             <article class="song-card">
                 <a class="song-cover" href="{{ $song['path'] }}" tabindex="-1" aria-hidden="true">
-                    @if($song['youtube_id'])<img src="https://i.ytimg.com/vi/{{ $song['youtube_id'] }}/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" referrerpolicy="no-referrer">@else<img src="/images/sea.jpg" alt="" width="480" height="360" loading="lazy">@endif
+                    @if($song['youtube_id'])<img src="{{ asset('images/sea.jpg') }}" data-consent-src="https://i.ytimg.com/vi/{{ $song['youtube_id'] }}/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" referrerpolicy="no-referrer">@else<img src="/images/sea.jpg" alt="" width="480" height="360" loading="lazy">@endif
                     <span class="song-badge">{{ $song['youtube_id'] ? 'Video y letra' : 'Letra y reflexión' }}</span>
                     @if($song['youtube_id'])<span class="play-symbol">▶</span>@endif
                 </a>

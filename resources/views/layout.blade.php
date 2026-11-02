@@ -9,10 +9,9 @@
 @include('partials.metadata')
 @endif
 <meta name="theme-color" content="#112638"><link rel="icon" href="/favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Libre+Caslon+Display&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{{ asset('css/site.css') }}"><script src="{{ asset('js/site.js') }}" defer></script>
+<link rel="stylesheet" href="{{ asset('css/fonts.css') }}?v={{ hash_file('sha256', public_path('css/fonts.css')) }}">
+<link rel="stylesheet" href="{{ asset('css/site.css') }}"><link rel="stylesheet" href="{{ asset('css/footer.css') }}?v={{ hash_file('sha256', public_path('css/footer.css')) }}"><link rel="stylesheet" href="{{ asset('css/cookie-consent.css') }}?v={{ hash_file('sha256', public_path('css/cookie-consent.css')) }}">
+<script src="{{ asset('js/cookie-consent.js') }}?v={{ hash_file('sha256', public_path('js/cookie-consent.js')) }}" defer></script><script src="{{ asset('js/site.js') }}?v={{ hash_file('sha256', public_path('js/site.js')) }}" defer></script>
 @stack('styles')
 @stack('scripts')
 </head>
@@ -30,6 +29,7 @@
 </nav><a class="button header-cta" href="{{ route('gospel') }}">Comienza aquí <span aria-hidden="true">→</span></a>
 </div></header>
 <main id="contenido">@yield('content')</main>
-<footer><div class="container footer-top"><a class="brand" href="/"><img src="/images/logo.png" width="44" height="52" alt=""><span>El Evangelio<br>de Cristo</span></a><p class="motto">Cristo, el centro.<br>Su Palabra, nuestra guía.</p><nav aria-label="Navegación del pie"><a href="/">Inicio</a><a href="/el-evangelio">El Evangelio</a><a href="/estudios">Estudios</a><a href="/alabanzas">Alabanzas</a><a href="/preguntas-biblicas">Reto bíblico</a><a href="/nosotros">Nosotros</a><a href="{{ route('dashboard') }}">Mi espacio</a></nav></div><div class="container footer-bottom"><span>© {{ date('Y') }} El Evangelio de Cristo.</span><span>Con fe, esperanza y amor. <span class="language">ES · Español</span></span></div></footer>
+@include('partials.footer')
+@include('partials.cookie-consent')
 <dialog id="search-dialog"><div class="dialog-top"><h2>Busca en la Palabra</h2><button class="icon-button close-search" aria-label="Cerrar búsqueda">×</button></div><form action="{{ route('studies') }}" method="get"><label for="site-query">¿Qué te gustaría descubrir?</label><div class="search-field"><input id="site-query" name="q" type="search" placeholder="Gracia, Jesús, Evangelio…" required maxlength="120"><button class="button" type="submit">Buscar →</button></div></form></dialog>
 </body></html>

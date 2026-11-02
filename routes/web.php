@@ -27,6 +27,7 @@ Route::get('/alabanzas', [MusicController::class, 'index'])->name('music');
 Route::permanentRedirect('/listPraise', '/alabanzas');
 Route::get('/praise/{id}/{slug?}', [MusicController::class, 'show'])->whereNumber('id')->name('praise');
 Route::view('/nosotros', 'about')->name('about');
+Route::view('/cookies', 'cookies')->name('cookies');
 
 Route::get('/reto/{challenge}', [QuizChallengeController::class, 'show'])->whereUuid('challenge')->name('quiz.challenge');
 
