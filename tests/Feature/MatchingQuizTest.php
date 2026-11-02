@@ -116,7 +116,7 @@ class MatchingQuizTest extends TestCase
     {
         $this->seed(BibleQuestionSeeder::class);
         $quiz = app(BibleQuiz::class);
-        $formats = ['who-am-i', 'chronology', 'who-said-it', 'complete-verse', 'matching'];
+        $formats = ['who-am-i', 'chronology', 'who-said-it', 'complete-verse', 'matching', 'odd-one-out', 'where-event', 'multi-select'];
         foreach (array_keys(BibleQuiz::LEVELS) as $level) {
             foreach (BibleQuiz::LENGTHS as $length) {
                 $run = $quiz->create($level, $length);
@@ -124,7 +124,13 @@ class MatchingQuizTest extends TestCase
                 $selected = BibleQuestion::whereIn('id', $run['ids'])->get();
                 $present = $selected->flatMap(fn (BibleQuestion $question): array => array_values(array_intersect($question->tags, $formats)))->unique();
                 $hard = in_array($level, ['hard', 'ultra'], true);
-                $this->assertCount($hard && $length === 5 ? 4 : 5, $present);
+                if ($length === 5) {
+                    $this->assertGreaterThanOrEqual($hard ? 3 : 4, $present->count());
+                    $this->assertLessThanOrEqual($hard ? 4 : 5, $present->count());
+                } else {
+                    $this->assertCount(8, $present);
+                    $this->assertTrue($selected->contains(fn (BibleQuestion $question): bool => $question->qtype === 'true_false'));
+                }
                 if ($hard) {
                     $this->assertTrue($selected->contains(fn (BibleQuestion $question): bool => in_array('lectura-atenta', $question->tags, true)));
                 }

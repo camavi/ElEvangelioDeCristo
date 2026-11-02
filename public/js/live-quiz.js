@@ -6,6 +6,7 @@
  const csrf = root.querySelector('[name="_token"]').value;
  let orderingControl = null;
  let matchingControl = null;
+ let multipleControl = null;
  let state, roundKey, clueKey, offset = 0, busy = false, timer, stopped = false, failures = 0, polling = false, actionVersion = 0;
  const labels = { waiting: 'Esperando amigos', countdown: '¡Preparados!', question: 'Pregunta en curso', review: 'Descubrimos la respuesta', finished: 'Batalla terminada', expired: 'Sala cerrada' };
  const text = (name, value) => { $(name).textContent = value; };
@@ -41,10 +42,11 @@
   if (playing) {
    const key = `${data.index}:${data.question.id}`;
    if (roundKey !== key) {
-    roundKey = key; text('prompt', data.question.prompt); text('progress', `Pregunta ${data.index + 1} de ${data.total}${({ who_said_it: ' · ¿Quién lo dijo?', complete_verse: ' · Completa el versículo', matching: ' · Relaciona las parejas' })[data.question.format] || ''}`);
+    roundKey = key; text('prompt', data.question.prompt); text('progress', `Pregunta ${data.index + 1} de ${data.total}${({ who_said_it: ' · ¿Quién lo dijo?', complete_verse: ' · Completa el versículo', matching: ' · Relaciona las parejas', odd_one_out: ' · Encuentra el intruso', where_event: ' · ¿Dónde ocurrió?', multi_select: ' · Selección múltiple' })[data.question.format] || ''}`);
     const controls = $('controls'); controls.replaceChildren(node('legend', 'Tu respuesta'));
-    orderingControl = null; matchingControl = null;
-    if (data.question.type === 'matching') matchingControl = window.EEDCMatching.create(controls, data.question.matching, data.answered ? data.feedback?.given_pairs || {} : {});
+    orderingControl = null; matchingControl = null; multipleControl = null;
+    if (data.question.type === 'multi_select') multipleControl = window.EEDCMultiple.create(controls, data.question.options, data.answered ? data.feedback?.given_keys || [] : []);
+    else if (data.question.type === 'matching') matchingControl = window.EEDCMatching.create(controls, data.question.matching, data.answered ? data.feedback?.given_pairs || {} : {});
     else if (data.question.type === 'ordering') orderingControl = window.EEDCOrdering.create(controls, data.question.options);
     else if (data.question.type === 'free') { const input = node('input'); input.name = 'answer'; input.required = true; input.maxLength = 300; input.autocomplete = 'off'; input.setAttribute('aria-label', 'Tu respuesta'); controls.append(input); }
     else {
@@ -67,6 +69,8 @@
    const locked = data.answered || data.status !== 'question';
    orderingControl?.setDisabled(locked || busy);
    matchingControl?.setDisabled(locked || busy);
+   if (data.feedback && data.answered && data.question.type === 'multi_select') multipleControl?.setSelected(data.feedback.given_keys || []);
+   multipleControl?.setDisabled(locked || busy);
    $('controls').disabled = locked; $('submit').disabled = locked || busy;
    text('answer-status', data.answered ? 'Respuesta recibida. Espera a que cierre la pregunta.' : data.status === 'review' ? 'El tiempo ha terminado.' : 'Tu primera respuesta será definitiva.');
    $('feedback').hidden = !data.feedback;
@@ -97,14 +101,14 @@
  }
  async function action(path, body) {
   if (busy) return;
-  busy = true; orderingControl?.setDisabled(true); matchingControl?.setDisabled(true); actionVersion++; error(''); $('start').disabled = true; $('submit').disabled = true; $('join').querySelector('button').disabled = true;
+  busy = true; orderingControl?.setDisabled(true); matchingControl?.setDisabled(true); multipleControl?.setDisabled(true); actionVersion++; error(''); $('start').disabled = true; $('submit').disabled = true; $('join').querySelector('button').disabled = true;
   try { render(await api(path, body)); }
   catch (failure) { error(failure.message || 'No pudimos enviar tu respuesta. Comprueba tu conexión.'); }
-  finally { busy = false; orderingControl?.setDisabled(!!state?.answered || state?.status !== 'question'); matchingControl?.setDisabled(!!state?.answered || state?.status !== 'question'); $('join').querySelector('button').disabled = false; if (state) { $('start').disabled = state.players.length < 2; $('submit').disabled = state.answered || state.status !== 'question'; clock(); } }
+  finally { busy = false; orderingControl?.setDisabled(!!state?.answered || state?.status !== 'question'); matchingControl?.setDisabled(!!state?.answered || state?.status !== 'question'); multipleControl?.setDisabled(!!state?.answered || state?.status !== 'question'); $('join').querySelector('button').disabled = false; if (state) { $('start').disabled = state.players.length < 2; $('submit').disabled = state.answered || state.status !== 'question'; clock(); } }
  }
  $('join').addEventListener('submit', event => { event.preventDefault(); action('entrar', { name: new FormData(event.currentTarget).get('name') }); });
  $('start').addEventListener('click', () => action('iniciar', {}));
- $('answer').addEventListener('submit', event => { event.preventDefault(); if (!state || state.status !== 'question') return; action('respuesta', { index: state.index, question_id: state.question.id, answer: new FormData(event.currentTarget).get('answer') }); });
+ $('answer').addEventListener('submit', event => { event.preventDefault(); if (!state || state.status !== 'question') return; action('respuesta', { index: state.index, question_id: state.question.id, answer: state.question.type === 'multi_select' ? JSON.stringify(new FormData(event.currentTarget).getAll('answer')) : new FormData(event.currentTarget).get('answer') }); });
  $('copy').addEventListener('click', async () => { try { await navigator.clipboard.writeText(root.dataset.base); text('copy-status', '¡Enlace copiado!'); } catch { root.querySelector('#live-link').select(); text('copy-status', 'Selecciona y copia el enlace para invitar.'); } });
  document.addEventListener('visibilitychange', () => { if (!document.hidden && !stopped) { clearTimeout(timer); timer = setTimeout(poll, 0); } });
  setInterval(clock, 250); poll();

@@ -24,7 +24,7 @@ class BibleQuestionSeeder extends Seeder
                 Validator::make($item, [
                     'ref' => ['required', 'string', 'max:80'],
                     'review_status' => ['sometimes', Rule::in(['pending', 'approved'])],
-                    'bible_questions.qtype' => ['required', Rule::in(['free', 'true_false', 'mcq', 'ordering', 'matching'])],
+                    'bible_questions.qtype' => ['required', Rule::in(['free', 'true_false', 'mcq', 'ordering', 'matching', 'multi_select'])],
                     'bible_questions.difficulty' => ['required', Rule::in(['easy', 'medium', 'hard', 'ultra'])],
                     'bible_questions.category' => ['required', 'string', 'max:80'],
                     'bible_questions.testament' => ['required', Rule::in(['OT', 'NT'])],
@@ -37,6 +37,13 @@ class BibleQuestionSeeder extends Seeder
                 $data = $item['bible_questions'];
                 if ($data['qtype'] === 'mcq' && (count($item['bible_mcq_options'] ?? []) < 2 || count(array_filter($item['bible_mcq_options'], fn (array $option): bool => (bool) $option['is_correct'])) !== 1)) {
                     throw new RuntimeException('Invalid multiple-choice answers: '.$item['ref']);
+                }
+                if ($data['qtype'] === 'multi_select') {
+                    $options = $item['bible_mcq_options'] ?? [];
+                    $correct = count(array_filter($options, fn (array $option): bool => (bool) $option['is_correct']));
+                    if (count($options) < 3 || count($options) > 8 || $correct < 2 || $correct >= count($options) || count(array_unique(array_column($options, 'option_key'))) !== count($options)) {
+                        throw new RuntimeException('Invalid multiple-selection answers: '.$item['ref']);
+                    }
                 }
                 if ($data['qtype'] === 'ordering') {
                     $keys = array_column($item['bible_mcq_options'] ?? [], 'option_key');

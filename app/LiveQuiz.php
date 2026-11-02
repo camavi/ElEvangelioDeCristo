@@ -54,6 +54,7 @@ class LiveQuiz
                 $question = $run['snapshot'][$id];
                 $placeholder = match ($question['qtype']) {
                     'true_false' => 'true',
+                    'multi_select' => json_encode([$question['options'][0]['option_key']], JSON_THROW_ON_ERROR),
                     'matching' => $question['accepted_answers'][0]['answer'],
                     'ordering' => json_encode(array_column($question['options'], 'option_key'), JSON_THROW_ON_ERROR),
                     'mcq' => $question['options'][0]['option_key'],

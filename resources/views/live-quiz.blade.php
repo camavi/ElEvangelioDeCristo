@@ -1,8 +1,8 @@
 @extends('layout')
 @section('title', 'Batalla Bíblica en Vivo · El Evangelio de Cristo')
 @section('description', 'Descubre la Biblia con tus amigos. Una sala, las mismas preguntas y una aventura compartida para hasta ocho personas.')
-@push('styles')<link rel="stylesheet" href="{{ asset('css/quiz.css') }}"><link rel="stylesheet" href="{{ asset('css/live-quiz.css') }}">@endpush
-@push('scripts')<script src="{{ asset('js/quiz-matching.js') }}" defer></script><script src="{{ asset('js/quiz-ordering.js') }}" defer></script><script src="{{ asset('js/live-quiz.js') }}" defer></script>@endpush
+@push('styles')<link rel="stylesheet" href="{{ asset('css/quiz.css') }}?v={{ hash_file('sha256', public_path('css/quiz.css')) }}"><link rel="stylesheet" href="{{ asset('css/live-quiz.css') }}">@endpush
+@push('scripts')<script src="{{ asset('js/quiz-multiple.js') }}" defer></script><script src="{{ asset('js/quiz-matching.js') }}" defer></script><script src="{{ asset('js/quiz-ordering.js') }}" defer></script><script src="{{ asset('js/live-quiz.js') }}" defer></script>@endpush
 @section('content')
 <section class="quiz-hero live-hero"><div class="container"><p class="eyebrow">Juntos en Su Palabra</p><h1>Batalla Bíblica<br><em>en Vivo</em></h1><p>Comparte preguntas, descubre respuestas y crece con tus amigos.</p><div class="quiz-hero-tags"><span>Hasta 8 personas</span><span>Preguntas sincronizadas</span><span>Una experiencia compartida</span></div></div></section>
 <section class="container live-workspace" @if($room) id="live-quiz" data-base="{{ route('live.show', $room->code) }}" @endif>

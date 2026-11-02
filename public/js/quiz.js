@@ -5,7 +5,7 @@
  const $ = selector => root.querySelector(`[data-${selector}]`);
  const settings = $('settings');
  const levels = { easy: 'Primeros pasos', medium: 'En el camino', hard: 'Raíces profundas', ultra: 'Gran desafío' };
- const types = { free: 'Escribe tu respuesta', true_false: 'Verdadero o falso', mcq: 'Elige una respuesta', ordering: 'Ordena la historia', matching: 'Relaciona las parejas' };
+ const types = { free: 'Escribe tu respuesta', true_false: 'Verdadero o falso', mcq: 'Elige una respuesta', ordering: 'Ordena la historia', matching: 'Relaciona las parejas', multi_select: 'Selecciona todas las respuestas correctas' };
  const available = JSON.parse(root.dataset.available);
  const challenge = settings.elements.challenge?.value;
  const storageKey = `bible-quiz-token${challenge ? ':' + challenge : ''}`;
@@ -15,6 +15,7 @@
  let busy = false;
  let orderingControl = null;
  let matchingControl = null;
+ let multipleControl = null;
  let clueCursor = 0;
  let clueQuestion = null;
  const saveToken = value => { try { value ? sessionStorage.setItem(storageKey, value) : sessionStorage.removeItem(storageKey); } catch {} };
@@ -56,7 +57,7 @@
  }
  async function action(callback) {
   if (busy) return;
-  busy = true; orderingControl?.setDisabled(true); matchingControl?.setDisabled(true); root.setAttribute('aria-busy', 'true'); error('');
+  busy = true; orderingControl?.setDisabled(true); matchingControl?.setDisabled(true); multipleControl?.setDisabled(true); root.setAttribute('aria-busy', 'true'); error('');
   root.querySelectorAll('button').forEach(button => { button.disabled = true; });
   try { await callback(); } catch (failure) { error(failure.message || 'Comprueba tu conexión e inténtalo de nuevo.'); }
   finally {
@@ -65,6 +66,7 @@
    if (state && !state.finished && !$('game').hidden) $('check').disabled = !!state.feedback;
    orderingControl?.setDisabled(!!state?.feedback);
    matchingControl?.setDisabled(!!state?.feedback);
+   multipleControl?.setDisabled(!!state?.feedback);
    availability();
   }
  }
@@ -91,9 +93,12 @@
   view('game'); text('level', levels[data.difficulty]); text('index', data.index); text('total', data.total); text('score', data.score);
   const progress = Math.round((data.index - 1 + (data.feedback ? 1 : 0)) / data.total * 100);
   $('progress').style.width = `${progress}%`; root.querySelector('[role="progressbar"]').setAttribute('aria-valuenow', progress);
-  text('type', ({ who_am_i: '¿Quién soy? · Descubre al personaje', who_said_it: '¿Quién lo dijo? · Reconoce la voz del relato', complete_verse: 'Completa el versículo · Elige la palabra que falta' })[data.question.format] || types[data.question.type]); text('prompt', data.question.prompt);
-  const controls = $('answer-controls'); controls.replaceChildren(); orderingControl = null; matchingControl = null;
-  if (data.question.type === 'matching') {
+  text('type', ({ who_am_i: '¿Quién soy? · Descubre al personaje', who_said_it: '¿Quién lo dijo? · Reconoce la voz del relato', complete_verse: 'Completa el versículo · Elige la palabra que falta', odd_one_out: 'Encuentra el intruso · Elige el que NO pertenece al grupo', where_event: '¿Dónde ocurrió? · Elige el lugar del relato' })[data.question.format] || types[data.question.type]); text('prompt', data.question.prompt);
+  const controls = $('answer-controls'); controls.replaceChildren(); orderingControl = null; matchingControl = null; multipleControl = null;
+  if (data.question.type === 'multi_select') {
+   multipleControl = window.EEDCMultiple.create(controls, data.question.options, data.feedback?.given_keys || []);
+   multipleControl.setDisabled(!!data.feedback);
+  } else if (data.question.type === 'matching') {
    matchingControl = window.EEDCMatching.create(controls, data.question.matching, data.feedback?.given_pairs || {});
    matchingControl.setDisabled(!!data.feedback);
   } else if (data.question.type === 'ordering') {
@@ -172,7 +177,7 @@
   token = data.token; saveToken(token); render(data);
  }); });
  $('answer-form').addEventListener('submit', event => { event.preventDefault(); const values = new FormData($('answer-form')); action(async () => {
-  render(await api(`${root.dataset.base}/${token}/respuesta`, { question_id: state.question.id, answer: values.get('answer') }));
+  render(await api(`${root.dataset.base}/${token}/respuesta`, { question_id: state.question.id, answer: state.question.type === 'multi_select' ? JSON.stringify(values.getAll('answer')) : values.get('answer') }));
  }); });
  $('next').addEventListener('click', () => action(async () => { render(await api(`${root.dataset.base}/${token}/siguiente`, { question_id: state.question.id })); }));
  $('hint-button').addEventListener('click', () => { if (state?.question.format === 'who_am_i') { clueCursor = Math.min(clueCursor + 1, state.question.clues.length); revealClues(); return; } $('hint').hidden = !$('hint').hidden; $('hint-button').setAttribute('aria-expanded', String(!$('hint').hidden)); });

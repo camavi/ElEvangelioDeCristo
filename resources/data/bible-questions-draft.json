@@ -15927,5 +15927,2285 @@
         "Cuatro parejas verificadas en los pasajes citados; identificadores opacos independientes para las dos columnas. Un punto si las cuatro parejas son correctas."
       ]
     }
+  },
+  {
+    "ref": "ODD_EASY_001",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "mcq",
+      "difficulty": "easy",
+      "category": "Bible",
+      "testament": "NT",
+      "verses": "Mateo 2:11",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "Encuentra el intruso",
+        "prompt": "Entre estas opciones, ¿cuál NO aparece entre los regalos que los magos ofrecieron al niño en Mateo 2:11?",
+        "answer_text": "Plata",
+        "message": "Mateo menciona oro, incienso y mirra. La plata es el elemento ajeno a esa lista.",
+        "hint": "El criterio es la lista de regalos del versículo, no si el material era valioso."
+      }
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Plata"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Oro"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Incienso"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Mirra"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "odd-one-out"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "odd-one-out"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/40MATRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "group_criterion",
+        "distractors",
+        "difficulty"
+      ],
+      "notes": [
+        "El criterio del grupo se limita expresamente al pasaje citado. Tres opciones pertenecen a la lista y una queda fuera."
+      ]
+    }
+  },
+  {
+    "ref": "ODD_EASY_002",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "mcq",
+      "difficulty": "easy",
+      "category": "Bible",
+      "testament": "OT",
+      "verses": "Génesis 6:10",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "Encuentra el intruso",
+        "prompt": "¿Cuál de estos personajes NO está entre los tres hijos de Noé enumerados en Génesis 6:10?",
+        "answer_text": "Lot",
+        "message": "Los tres hijos enumerados son Sem, Cam y Jafet. Lot no pertenece a este grupo.",
+        "hint": "Busca los tres nombres que aparecen juntos en el pasaje."
+      }
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Lot"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Sem"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Cam"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Jafet"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "odd-one-out"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "odd-one-out"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/01GENRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "group_criterion",
+        "distractors",
+        "difficulty"
+      ],
+      "notes": [
+        "El criterio del grupo se limita expresamente al pasaje citado. Tres opciones pertenecen a la lista y una queda fuera."
+      ]
+    }
+  },
+  {
+    "ref": "ODD_MEDIUM_001",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "mcq",
+      "difficulty": "medium",
+      "category": "Bible",
+      "testament": "NT",
+      "verses": "Marcos 9:2",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "Encuentra el intruso",
+        "prompt": "¿Qué discípulo NO está entre los tres que Jesús llevó al monte para la transfiguración en Marcos 9:2?",
+        "answer_text": "Andrés",
+        "message": "Marcos nombra a Pedro, Jacobo y Juan. Andrés era discípulo, pero no es uno de los tres nombrados para este episodio.",
+        "hint": "El grupo se define por este episodio, no por pertenecer a los doce."
+      }
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Andrés"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Pedro"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Jacobo"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Juan"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "odd-one-out"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "odd-one-out"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/41MRKRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "group_criterion",
+        "distractors",
+        "difficulty"
+      ],
+      "notes": [
+        "El criterio del grupo se limita expresamente al pasaje citado. Tres opciones pertenecen a la lista y una queda fuera."
+      ]
+    }
+  },
+  {
+    "ref": "ODD_MEDIUM_002",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "mcq",
+      "difficulty": "medium",
+      "category": "Bible",
+      "testament": "OT",
+      "verses": "Génesis 25:1-2; 21:3",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "Encuentra el intruso",
+        "prompt": "¿Cuál NO figura entre los hijos que Cetura dio a Abraham en Génesis 25:1-2?",
+        "answer_text": "Isaac",
+        "message": "Zimram, Jocsán y Medán aparecen en la lista de los hijos de Cetura. Isaac era hijo de Sara, como indica Génesis 21:3.",
+        "hint": "No basta con ser hijo de Abraham: fíjate en quién es la madre."
+      }
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Isaac"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Zimram"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Jocsán"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Medán"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "odd-one-out"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "odd-one-out"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/01GENRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "group_criterion",
+        "distractors",
+        "difficulty"
+      ],
+      "notes": [
+        "El criterio del grupo se limita expresamente al pasaje citado. Tres opciones pertenecen a la lista y una queda fuera."
+      ]
+    }
+  },
+  {
+    "ref": "ODD_HARD_001",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "mcq",
+      "difficulty": "hard",
+      "category": "Bible",
+      "testament": "NT",
+      "verses": "Mateo 1:3-6",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "Encuentra el intruso",
+        "prompt": "¿Qué mujer NO es mencionada por nombre en el tramo de la genealogía de Mateo 1:3-6?",
+        "answer_text": "Sara",
+        "message": "Este tramo nombra a Tamar, Rahab y Rut. Sara no es nombrada en esos versículos; el criterio es aparecer allí, no pertenecer a la historia de Israel.",
+        "hint": "Limita la búsqueda al tramo indicado de la genealogía."
+      }
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Sara"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Tamar"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Rahab"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Rut"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "odd-one-out"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "odd-one-out"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/40MATRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "group_criterion",
+        "distractors",
+        "difficulty"
+      ],
+      "notes": [
+        "El criterio del grupo se limita expresamente al pasaje citado. Tres opciones pertenecen a la lista y una queda fuera."
+      ]
+    }
+  },
+  {
+    "ref": "ODD_HARD_002",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "mcq",
+      "difficulty": "hard",
+      "category": "Bible",
+      "testament": "NT",
+      "verses": "Hechos 6:5",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "Encuentra el intruso",
+        "prompt": "¿Cuál NO está entre los siete elegidos que Hechos 6:5 enumera para aquella tarea?",
+        "answer_text": "Bernabé",
+        "message": "Hechos 6:5 enumera a Esteban, Felipe, Prócoro, Nicanor, Timón, Parmenas y Nicolás. Bernabé no está en esa lista.",
+        "hint": "El criterio es ser uno de los siete de ese versículo, no colaborar con los apóstoles en otros episodios."
+      }
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Bernabé"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Esteban"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Felipe"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Prócoro"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "odd-one-out"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "odd-one-out"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/44ACTRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "group_criterion",
+        "distractors",
+        "difficulty"
+      ],
+      "notes": [
+        "El criterio del grupo se limita expresamente al pasaje citado. Tres opciones pertenecen a la lista y una queda fuera."
+      ]
+    }
+  },
+  {
+    "ref": "ODD_ULTRA_001",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "mcq",
+      "difficulty": "ultra",
+      "category": "Bible",
+      "testament": "OT",
+      "verses": "Génesis 10:2,6",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "Encuentra el intruso",
+        "prompt": "¿Cuál NO figura entre los hijos de Jafet en Génesis 10:2?",
+        "answer_text": "Cus",
+        "message": "Gomer, Magog y Madai aparecen entre los hijos de Jafet. Cus aparece en Génesis 10:6 entre los hijos de Cam.",
+        "hint": "Son dos ramas distintas de la genealogía de Génesis 10."
+      }
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Cus"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Gomer"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Magog"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Madai"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "odd-one-out"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "odd-one-out"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/01GENRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "group_criterion",
+        "distractors",
+        "difficulty"
+      ],
+      "notes": [
+        "El criterio del grupo se limita expresamente al pasaje citado. Tres opciones pertenecen a la lista y una queda fuera."
+      ]
+    }
+  },
+  {
+    "ref": "ODD_ULTRA_002",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "mcq",
+      "difficulty": "ultra",
+      "category": "Bible",
+      "testament": "NT",
+      "verses": "Hechos 13:1",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "Encuentra el intruso",
+        "prompt": "¿Cuál NO figura entre los profetas y maestros de Antioquía nombrados en Hechos 13:1?",
+        "answer_text": "Silas",
+        "message": "La lista incluye a Bernabé, Simón llamado Niger, Lucio de Cirene, Manaén y Saulo. Silas no figura en esa enumeración.",
+        "hint": "El criterio es la lista concreta de Hechos 13:1, no haber servido en Antioquía en otro momento."
+      }
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Silas"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Bernabé"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Lucio"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Manaén"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "odd-one-out"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "odd-one-out"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/44ACTRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "group_criterion",
+        "distractors",
+        "difficulty"
+      ],
+      "notes": [
+        "El criterio del grupo se limita expresamente al pasaje citado. Tres opciones pertenecen a la lista y una queda fuera."
+      ]
+    }
+  },
+  {
+    "ref": "WHERE_EASY_001",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "mcq",
+      "difficulty": "easy",
+      "category": "Bible",
+      "testament": "NT",
+      "verses": "Juan 2:1-11",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "¿Dónde ocurrió?",
+        "prompt": "¿En qué localidad de Galilea convirtió Jesús el agua en vino durante unas bodas?",
+        "answer_text": "Caná",
+        "message": "Juan sitúa las bodas y el principio de las señales de Jesús en Caná de Galilea.",
+        "hint": "El lugar aparece tanto al comienzo del relato como en su conclusión."
+      }
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Caná"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Nazaret"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Capernaum"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Belén"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "where-event"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "where-event"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/43JHNRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "place",
+        "distractors",
+        "difficulty"
+      ],
+      "notes": [
+        "Se precisa si se pregunta por una localidad, una ciudad, un estanque, un torrente o un vado. Los nombres se presentan con grafía española actual."
+      ]
+    }
+  },
+  {
+    "ref": "WHERE_EASY_002",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "mcq",
+      "difficulty": "easy",
+      "category": "Bible",
+      "testament": "NT",
+      "verses": "Juan 19:17",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "¿Dónde ocurrió?",
+        "prompt": "¿Qué nombre da Juan 19:17 al lugar llamado de la Calavera, al que Jesús salió llevando su cruz?",
+        "answer_text": "Gólgota",
+        "message": "Juan identifica el lugar de la Calavera con el nombre hebreo Gólgota. No debe confundirse con otros lugares de la vida de Jesús.",
+        "hint": "La pregunta pide el nombre del lugar, no el de una ciudad."
+      }
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Gólgota"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Getsemaní"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Nazaret"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Betania"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "where-event"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "where-event"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/43JHNRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "place",
+        "distractors",
+        "difficulty"
+      ],
+      "notes": [
+        "Se precisa si se pregunta por una localidad, una ciudad, un estanque, un torrente o un vado. Los nombres se presentan con grafía española actual."
+      ]
+    }
+  },
+  {
+    "ref": "WHERE_MEDIUM_001",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "mcq",
+      "difficulty": "medium",
+      "category": "Bible",
+      "testament": "NT",
+      "verses": "Juan 4:5-6",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "¿Dónde ocurrió?",
+        "prompt": "¿Cómo se llamaba la ciudad de Samaria a la que llegó Jesús junto al lugar donde estaba el pozo de Jacob, según Juan 4:5-6?",
+        "answer_text": "Sicar",
+        "message": "Juan nombra Sicar y menciona allí el pozo de Jacob. La pregunta se refiere a esa ciudad de Samaria.",
+        "hint": "Busca la ciudad que se nombra antes de describir el pozo."
+      }
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Sicar"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Jericó"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Capernaum"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Emaús"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "where-event"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "where-event"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/43JHNRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "place",
+        "distractors",
+        "difficulty"
+      ],
+      "notes": [
+        "Se precisa si se pregunta por una localidad, una ciudad, un estanque, un torrente o un vado. Los nombres se presentan con grafía española actual."
+      ]
+    }
+  },
+  {
+    "ref": "WHERE_MEDIUM_002",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "mcq",
+      "difficulty": "medium",
+      "category": "Bible",
+      "testament": "NT",
+      "verses": "Hechos 16:12-15",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "¿Dónde ocurrió?",
+        "prompt": "¿A las afueras de qué ciudad, junto a un río, escuchó Lidia el mensaje de Pablo en Hechos 16?",
+        "answer_text": "Filipos",
+        "message": "El relato sitúa la oración junto al río a las afueras de Filipos. Tiatira es la ciudad mencionada al describir a Lidia, no el lugar de este encuentro.",
+        "hint": "Distingue la ciudad donde están Pablo y sus compañeros de la que se menciona al describir a Lidia."
+      }
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Filipos"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Tiatira"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Atenas"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Troas"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "where-event"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "where-event"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/44ACTRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "place",
+        "distractors",
+        "difficulty"
+      ],
+      "notes": [
+        "Se precisa si se pregunta por una localidad, una ciudad, un estanque, un torrente o un vado. Los nombres se presentan con grafía española actual."
+      ]
+    }
+  },
+  {
+    "ref": "WHERE_HARD_001",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "mcq",
+      "difficulty": "hard",
+      "category": "Bible",
+      "testament": "NT",
+      "verses": "Hechos 18:1,12",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "¿Dónde ocurrió?",
+        "prompt": "¿En qué ciudad estaba Pablo cuando los judíos lo llevaron ante el tribunal de Galión en Hechos 18?",
+        "answer_text": "Corinto",
+        "message": "Hechos 18 comienza con la llegada de Pablo a Corinto y relata después cómo lo llevaron al tribunal de Galión. Acaya es la provincia de la que Galión era procónsul, no la ciudad que se pregunta.",
+        "hint": "Relaciona la llegada narrada al principio del capítulo con el episodio del tribunal."
+      }
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Corinto"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Atenas"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Éfeso"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Cesarea"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "where-event"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "where-event"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/44ACTRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "place",
+        "distractors",
+        "difficulty"
+      ],
+      "notes": [
+        "Se precisa si se pregunta por una localidad, una ciudad, un estanque, un torrente o un vado. Los nombres se presentan con grafía española actual."
+      ]
+    }
+  },
+  {
+    "ref": "WHERE_HARD_002",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "mcq",
+      "difficulty": "hard",
+      "category": "Bible",
+      "testament": "NT",
+      "verses": "Juan 5:2",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "¿Dónde ocurrió?",
+        "prompt": "¿Cómo se llamaba el estanque de Jerusalén cercano a la puerta del ganado y que tenía cinco pórticos, según Juan 5:2?",
+        "answer_text": "Betesda",
+        "message": "Juan 5:2 llama Betesda a este estanque de cinco pórticos. El criterio es el nombre dado en ese pasaje, no cualquier lugar relacionado con el agua.",
+        "hint": "La pregunta describe un estanque concreto y menciona el número de sus pórticos."
+      }
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Betesda"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Siloé"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Guijón"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "En-rogel"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "where-event"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "where-event"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/43JHNRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "place",
+        "distractors",
+        "difficulty"
+      ],
+      "notes": [
+        "Se precisa si se pregunta por una localidad, una ciudad, un estanque, un torrente o un vado. Los nombres se presentan con grafía española actual."
+      ]
+    }
+  },
+  {
+    "ref": "WHERE_ULTRA_001",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "mcq",
+      "difficulty": "ultra",
+      "category": "Bible",
+      "testament": "OT",
+      "verses": "1 Samuel 30:9-10",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "¿Dónde ocurrió?",
+        "prompt": "¿En qué torrente quedaron doscientos hombres agotados mientras David continuó con cuatrocientos, según 1 Samuel 30:9-10?",
+        "answer_text": "Besor",
+        "message": "Los doscientos hombres que no pudieron seguir se quedaron en el torrente de Besor. Querit corresponde a otro relato, relacionado con Elías.",
+        "hint": "El contexto es la persecución que emprendió David tras volver a Siclag."
+      }
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Besor"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Querit"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Cedrón"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Jaboc"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "where-event"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "where-event"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/091SARV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "place",
+        "distractors",
+        "difficulty"
+      ],
+      "notes": [
+        "Se precisa si se pregunta por una localidad, una ciudad, un estanque, un torrente o un vado. Los nombres se presentan con grafía española actual."
+      ]
+    }
+  },
+  {
+    "ref": "WHERE_ULTRA_002",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "mcq",
+      "difficulty": "ultra",
+      "category": "Bible",
+      "testament": "OT",
+      "verses": "Génesis 32:22",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "¿Dónde ocurrió?",
+        "prompt": "¿Qué vado cruzó Jacob aquella noche con sus dos mujeres, sus dos siervas y sus once hijos, según Génesis 32:22?",
+        "answer_text": "El vado de Jaboc",
+        "message": "Génesis 32:22 nombra el vado de Jaboc. La pregunta pide el paso que se menciona en ese momento del viaje de Jacob.",
+        "hint": "Busca el nombre del vado, no el del lugar que Jacob nombrará después."
+      }
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "El vado de Jaboc"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "El vado del Jordán"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "El vado del Arnón"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "El vado del Cisón"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "where-event"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "where-event"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/01GENRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "place",
+        "distractors",
+        "difficulty"
+      ],
+      "notes": [
+        "Se precisa si se pregunta por una localidad, una ciudad, un estanque, un torrente o un vado. Los nombres se presentan con grafía española actual."
+      ]
+    }
+  },
+  {
+    "ref": "MULTI_EASY_001",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "multi_select",
+      "difficulty": "easy",
+      "category": "Bible",
+      "testament": "OT",
+      "verses": "Génesis 2:9",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "Selecciona todas las respuestas correctas",
+        "prompt": "Selecciona los árboles que Génesis 2:9 menciona expresamente por su nombre.",
+        "answer_text": "Árbol de vida · Árbol de ciencia del bien y del mal",
+        "message": "El versículo menciona expresamente el árbol de vida y el árbol de ciencia del bien y del mal. No se pregunta qué otras plantas podían existir en el huerto.",
+        "hint": "Elige solo los dos árboles identificados expresamente en ese versículo."
+      }
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Árbol de vida"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Cedro del Líbano"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 1,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Árbol de ciencia del bien y del mal"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Olivo"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "multi-select"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "multi-select"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/01GENRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "multiple_answers",
+        "distractors",
+        "difficulty"
+      ],
+      "notes": [
+        "Hay dos o tres opciones correctas entre cuatro. Un punto solo si se selecciona el conjunto correcto completo, sin opciones adicionales."
+      ]
+    }
+  },
+  {
+    "ref": "MULTI_EASY_002",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "multi_select",
+      "difficulty": "easy",
+      "category": "Bible",
+      "testament": "NT",
+      "verses": "Mateo 4:18-20",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "Selecciona todas las respuestas correctas",
+        "prompt": "Selecciona a los dos hermanos a quienes Jesús llamó mientras echaban la red en el mar de Galilea, según Mateo 4:18-20.",
+        "answer_text": "Simón Pedro · Andrés",
+        "message": "Mateo 4:18-20 presenta el llamado de Simón Pedro y de su hermano Andrés mientras echaban la red. No hay que mezclarlo con otros llamados.",
+        "hint": "La pregunta se limita a los dos hermanos de ese episodio."
+      }
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 0,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Mateo"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 1,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Simón Pedro"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Judas Iscariote"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 1,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Andrés"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "multi-select"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "multi-select"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/40MATRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "multiple_answers",
+        "distractors",
+        "difficulty"
+      ],
+      "notes": [
+        "Hay dos o tres opciones correctas entre cuatro. Un punto solo si se selecciona el conjunto correcto completo, sin opciones adicionales."
+      ]
+    }
+  },
+  {
+    "ref": "MULTI_MEDIUM_001",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "multi_select",
+      "difficulty": "medium",
+      "category": "Bible",
+      "testament": "NT",
+      "verses": "Marcos 3:16-19",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "Selecciona todas las respuestas correctas",
+        "prompt": "Selecciona los nombres que aparecen en la lista inicial de los doce de Marcos 3:16-19.",
+        "answer_text": "Simón Pedro · Jacobo, hijo de Zebedeo · Juan, hermano de Jacobo",
+        "message": "Pedro, Jacobo hijo de Zebedeo y Juan aparecen en esa lista. Matías no figura en la enumeración de Marcos 3.",
+        "hint": "Comprueba la lista de Marcos, no una lista de otro momento de la historia."
+      }
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Simón Pedro"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Matías"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 1,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Jacobo, hijo de Zebedeo"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 1,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Juan, hermano de Jacobo"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "multi-select"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "multi-select"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/41MRKRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "multiple_answers",
+        "distractors",
+        "difficulty"
+      ],
+      "notes": [
+        "Hay dos o tres opciones correctas entre cuatro. Un punto solo si se selecciona el conjunto correcto completo, sin opciones adicionales."
+      ]
+    }
+  },
+  {
+    "ref": "MULTI_MEDIUM_002",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "multi_select",
+      "difficulty": "medium",
+      "category": "Bible",
+      "testament": "NT",
+      "verses": "Juan 20:11-16",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "Selecciona todas las respuestas correctas",
+        "prompt": "¿A quiénes vio María Magdalena junto al sepulcro en el relato de Juan 20:11-16?",
+        "answer_text": "Dos ángeles vestidos de blanco · Jesús resucitado",
+        "message": "María ve a dos ángeles y después a Jesús, aunque al principio no lo reconoce. Pilato y Herodes no aparecen en ese encuentro.",
+        "hint": "Sigue lo que María ve al mirar dentro del sepulcro y al volverse."
+      }
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Dos ángeles vestidos de blanco"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 1,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Jesús resucitado"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Poncio Pilato"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Herodes"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "multi-select"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "multi-select"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/43JHNRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "multiple_answers",
+        "distractors",
+        "difficulty"
+      ],
+      "notes": [
+        "Hay dos o tres opciones correctas entre cuatro. Un punto solo si se selecciona el conjunto correcto completo, sin opciones adicionales."
+      ]
+    }
+  },
+  {
+    "ref": "MULTI_HARD_001",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "multi_select",
+      "difficulty": "hard",
+      "category": "Bible",
+      "testament": "OT",
+      "verses": "Génesis 2:11-14",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "Selecciona todas las respuestas correctas",
+        "prompt": "¿Cuáles de estos ríos aparecen en la descripción de Génesis 2:11-14?",
+        "answer_text": "Pisón · Hiddekel · Éufrates",
+        "message": "El pasaje nombra Pisón, Gihón, Hiddekel y Éufrates. Entre las alternativas ofrecidas, las correctas son Pisón, Hiddekel y Éufrates; Jordán no está en esa lista.",
+        "hint": "No todos los ríos bíblicos pertenecen a esta descripción del huerto."
+      }
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 0,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Jordán"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 1,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Pisón"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 1,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Hiddekel"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 1,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Éufrates"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "multi-select"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "multi-select"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/01GENRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "multiple_answers",
+        "distractors",
+        "difficulty"
+      ],
+      "notes": [
+        "Hay dos o tres opciones correctas entre cuatro. Un punto solo si se selecciona el conjunto correcto completo, sin opciones adicionales."
+      ]
+    }
+  },
+  {
+    "ref": "MULTI_HARD_002",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "multi_select",
+      "difficulty": "hard",
+      "category": "Bible",
+      "testament": "NT",
+      "verses": "Hechos 15:22",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "Selecciona todas las respuestas correctas",
+        "prompt": "¿Qué hombres eligió la iglesia de Jerusalén para enviarlos a Antioquía con Pablo y Bernabé, según Hechos 15:22?",
+        "answer_text": "Judas, llamado Barsabás · Silas",
+        "message": "Hechos 15:22 identifica a Judas llamado Barsabás y a Silas como los hombres escogidos para acompañar a Pablo y Bernabé.",
+        "hint": "Distingue a los hombres elegidos de los dos compañeros con quienes fueron enviados."
+      }
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Judas, llamado Barsabás"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Apolos"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 1,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Silas"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Juan Marcos"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "multi-select"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "multi-select"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/44ACTRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "multiple_answers",
+        "distractors",
+        "difficulty"
+      ],
+      "notes": [
+        "Hay dos o tres opciones correctas entre cuatro. Un punto solo si se selecciona el conjunto correcto completo, sin opciones adicionales."
+      ]
+    }
+  },
+  {
+    "ref": "MULTI_ULTRA_001",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "multi_select",
+      "difficulty": "ultra",
+      "category": "Bible",
+      "testament": "NT",
+      "verses": "Hechos 27:28",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "Selecciona todas las respuestas correctas",
+        "prompt": "¿Qué profundidades hallaron los marineros al echar la sonda en Hechos 27:28?",
+        "answer_text": "Quince brazas · Veinte brazas",
+        "message": "Primero hallaron veinte brazas y, un poco más adelante, quince. En esta pregunta importa seleccionar ambas medidas; el orden de selección no cambia la respuesta.",
+        "hint": "Son las dos medidas que se obtienen antes de echar las anclas."
+      }
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Quince brazas"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 1,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Veinte brazas"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Cincuenta brazas"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Cien brazas"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "multi-select"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "multi-select"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/44ACTRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "multiple_answers",
+        "distractors",
+        "difficulty"
+      ],
+      "notes": [
+        "Hay dos o tres opciones correctas entre cuatro. Un punto solo si se selecciona el conjunto correcto completo, sin opciones adicionales."
+      ]
+    }
+  },
+  {
+    "ref": "MULTI_ULTRA_002",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "multi_select",
+      "difficulty": "ultra",
+      "category": "Bible",
+      "testament": "NT",
+      "verses": "Hechos 28:8",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "Selecciona todas las respuestas correctas",
+        "prompt": "Selecciona las dolencias que Hechos 28:8 atribuye al padre de Publio.",
+        "answer_text": "Fiebres · Disentería",
+        "message": "Hechos 28:8 describe al padre de Publio enfermo de fiebres y de disentería. Esas son las dos dolencias mencionadas.",
+        "hint": "La pregunta pide las dolencias mencionadas, no otras enfermedades de relatos distintos."
+      }
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Fiebres"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Lepra"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 1,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Disentería"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Ceguera"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "multi-select"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "multi-select"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/44ACTRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "multiple_answers",
+        "distractors",
+        "difficulty"
+      ],
+      "notes": [
+        "Hay dos o tres opciones correctas entre cuatro. Un punto solo si se selecciona el conjunto correcto completo, sin opciones adicionales."
+      ]
+    }
   }
 ]

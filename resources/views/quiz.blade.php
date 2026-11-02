@@ -5,8 +5,8 @@
 @section('title', $challenge->challenge_name.' te reta · '.$challenge->score.' de '.$challenge->question_count.' · El Evangelio de Cristo')
 @section('description', '¿Puedes superar '.$challenge->score.' de '.$challenge->question_count.' aciertos? Acepta el reto de '.$challenge->challenge_name.' con las mismas preguntas bíblicas. Sin registro.')
 @endisset
-@push('styles')<link rel="stylesheet" href="{{ asset('css/quiz.css') }}">@endpush
-@push('scripts')<script src="{{ asset('js/quiz-matching.js') }}" defer></script><script src="{{ asset('js/quiz-ordering.js') }}" defer></script><script src="{{ asset('js/quiz.js') }}" defer></script>@endpush
+@push('styles')<link rel="stylesheet" href="{{ asset('css/quiz.css') }}?v={{ hash_file('sha256', public_path('css/quiz.css')) }}">@endpush
+@push('scripts')<script src="{{ asset('js/quiz-multiple.js') }}" defer></script><script src="{{ asset('js/quiz-matching.js') }}" defer></script><script src="{{ asset('js/quiz-ordering.js') }}" defer></script><script src="{{ asset('js/quiz.js') }}" defer></script>@endpush
 @section('content')
 <section class="quiz-hero"><div class="container"><a class="quiz-kicker" href="{{ route('studies') }}">LA PALABRA, UN DESCUBRIMIENTO CADA DÍA</a><h1>¿Cuánto conoces<br>de la <em>Biblia?</em></h1><p>Despierta tu curiosidad. Pon a prueba lo que sabes.<br class="desktop-break"> Y descubre algo nuevo de Dios en cada respuesta.</p><div class="quiz-hero-tags"><span>Sin prisas</span><span>Sin registro</span><span>Con fundamento bíblico</span><span>Personajes y pistas</span></div></div></section>
 <section class="container quiz-workspace" id="bible-quiz" data-start="{{ route('quiz.start') }}" data-base="{{ url('/preguntas-biblicas/partidas') }}" data-available='@json($available)'>

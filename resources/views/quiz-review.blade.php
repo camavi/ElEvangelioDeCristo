@@ -12,7 +12,7 @@
             <article class="reflection">
                 <p class="eyebrow" style="padding-top:20px">{{ $question->ref }} · {{ $question->qtype }} · {{ $question->review_status === 'approved' ? 'Aprobada' : 'Pendiente' }}</p>
                 <h3 style="margin:15px 0">{{ $translation->prompt }}</h3>
-                @if($question->qtype === 'mcq')<ul>@foreach($question->options as $option)<li>{{ $option->translations['es'] }} @if($option->is_correct)<strong>✓ Correcta</strong>@endif</li>@endforeach</ul>@else<p><strong>Respuesta:</strong> {{ $translation->answer_text }}</p>@endif
+                @if(in_array($question->qtype, ['mcq', 'multi_select'], true))<ul>@foreach($question->options as $option)<li>{{ $option->translations['es'] }} @if($option->is_correct)<strong>✓ Correcta</strong>@endif</li>@endforeach</ul>@else<p><strong>Respuesta:</strong> {{ $translation->answer_text }}</p>@endif
                 <p><strong>Referencia:</strong> {{ $question->verses }}</p>
                 <p>{{ $translation->message }}</p>
                 <p><strong>Pista:</strong> {{ $translation->hint }}</p>

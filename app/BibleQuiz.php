@@ -37,12 +37,12 @@ class BibleQuiz
     {
         $pool = $this->questions($difficulty);
         $reserved = collect();
-        $formats = collect(['who-am-i', 'chronology', 'who-said-it', 'complete-verse', 'matching'])->shuffle()->all();
+        $formats = collect(['who-am-i', 'chronology', 'who-said-it', 'complete-verse', 'matching', 'odd-one-out', 'where-event', 'multi-select', 'true_false'])->shuffle()->all();
         if (in_array($difficulty, ['hard', 'ultra'], true)) {
             array_unshift($formats, 'lectura-atenta');
         }
         foreach ($formats as $format) {
-            $question = $pool->filter(fn (BibleQuestion $question): bool => in_array($format, $question->tags ?? [], true))->shuffle()->first();
+            $question = $pool->filter(fn (BibleQuestion $question): bool => $format === 'true_false' ? $question->qtype === 'true_false' : in_array($format, $question->tags ?? [], true))->shuffle()->first();
             if ($question !== null) {
                 $reserved->push($question);
             }
@@ -105,6 +105,8 @@ class BibleQuiz
                     in_array('who-am-i', $question->tags ?? [], true) => 'who_am_i',
                     in_array('who-said-it', $question->tags ?? [], true) => 'who_said_it',
                     in_array('complete-verse', $question->tags ?? [], true) => 'complete_verse',
+                    in_array('odd-one-out', $question->tags ?? [], true) => 'odd_one_out',
+                    in_array('where-event', $question->tags ?? [], true) => 'where_event',
                     default => $question->qtype,
                 },
                 'clues' => in_array('who-am-i', $question->tags ?? [], true) ? array_values(array_filter(explode("\n", (string) $translation->hint))) : []],
@@ -122,7 +124,20 @@ class BibleQuiz
         $question = $this->question($run, $questionId);
         $translation = $question->translations->firstWhere('lang', 'es');
         $answer = trim($answer);
-        if ($question->qtype === 'matching') {
+        if ($question->qtype === 'multi_select') {
+            $selectedKeys = json_decode($answer, true);
+            $keys = $question->options->pluck('option_key')->all();
+            if (! is_array($selectedKeys) || ! array_is_list($selectedKeys) || $selectedKeys === [] || count(array_filter($selectedKeys, is_string(...))) !== count($selectedKeys) || count(array_unique($selectedKeys)) !== count($selectedKeys) || array_diff($selectedKeys, $keys) !== []) {
+                throw ValidationException::withMessages(['answer' => 'Selecciona al menos una opción válida, sin repetir opciones.']);
+            }
+            $expected = $question->options->where('is_correct', true)->pluck('option_key')->all();
+            sort($selectedKeys);
+            sort($expected);
+            $correct = $selectedKeys === $expected;
+            $labels = $question->options->mapWithKeys(fn (BibleQuestionOption $option): array => [$option->option_key => $option->translations['es']])->all();
+            $correctText = implode(' · ', array_map(fn (string $key): string => $labels[$key], $expected));
+            $answer = implode(' · ', array_map(fn (string $key): string => $labels[$key], $selectedKeys));
+        } elseif ($question->qtype === 'matching') {
             $pairs = json_decode($answer, true);
             $keys = $question->options->pluck('option_key')->all();
             $left = array_filter($keys, fn (string $key): bool => str_starts_with($key, 'l'));
@@ -173,6 +188,9 @@ class BibleQuiz
         }
         $run['answers'][$questionId] = ['correct' => $correct, 'prompt' => $translation->prompt, 'given' => $question->qtype === 'true_false' ? ($answer === 'true' ? 'Verdadero' : 'Falso') : $answer, 'answer' => $correctText, 'message' => $translation->message, 'verses' => $question->verses];
 
+        if ($question->qtype === 'multi_select') {
+            $run['answers'][$questionId]['given_keys'] = $selectedKeys;
+        }
         if ($question->qtype === 'matching') {
             $run['answers'][$questionId]['given_pairs'] = $pairs;
         }
