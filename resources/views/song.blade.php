@@ -11,6 +11,7 @@
 <article class="container song-page">
     <a class="text-link" href="{{ route('music') }}">← Todas las alabanzas</a>
     <header class="song-header"><p class="eyebrow">Alabanzas · El Evangelio de Cristo</p><h1>{{ $song['title'] }}</h1><p class="lead">{{ $song['summary'] }}</p></header>
+    @include('partials.save-resource', ['saveType' => 'praise', 'saveKey' => (string) $song['id']])
     @if($song['youtube_id'])
         <div class="video-shell" data-youtube="{{ $song['youtube_id'] }}" data-title="{{ $song['title'] }}">
             <button class="video-launch" type="button" aria-label="Reproducir {{ $song['title'] }} en YouTube"><img src="https://i.ytimg.com/vi/{{ $song['youtube_id'] }}/hqdefault.jpg" alt="" width="480" height="360" fetchpriority="high" referrerpolicy="no-referrer"><span class="video-overlay"><span class="video-play" aria-hidden="true">▶</span><span>Escuchar alabanza</span><small>Reproducir video de YouTube</small></span></button>

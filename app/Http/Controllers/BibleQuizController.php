@@ -41,6 +41,8 @@ class BibleQuizController extends Controller
     {
         $data = $request->validate(['difficulty' => ['required', Rule::in(array_keys(BibleQuiz::LEVELS))], 'length' => ['required', 'integer', Rule::in(BibleQuiz::LENGTHS)]]);
         $run = $quiz->create($data['difficulty'], (int) $data['length']);
+        $run['user_id'] = $request->user()?->hasVerifiedEmail() ? $request->user()->id : null;
+        $run['started_at'] = now()->toIso8601String();
         $token = (string) Str::uuid();
         $runs = array_filter($request->session()->get('bible_runs', []), fn (array $saved): bool => $saved['expires'] > now()->timestamp);
         $runs[$token] = $run;
@@ -51,7 +53,9 @@ class BibleQuizController extends Controller
 
     public function state(Request $request, BibleQuiz $quiz, string $token): JsonResponse
     {
-        return $this->json($quiz->state($this->run($request, $token)));
+        $run = $this->run($request, $token);
+
+        return $this->json($this->publicState($quiz, $run));
     }
 
     public function answer(Request $request, BibleQuiz $quiz, string $token): JsonResponse
@@ -68,9 +72,17 @@ class BibleQuizController extends Controller
     {
         $data = $request->validate(['question_id' => ['required', 'integer']]);
         $run = $quiz->next($this->run($request, $token), (int) $data['question_id']);
+        $state = $quiz->state($run);
+        if ($state['finished'] && ($run['user_id'] ?? null) !== null && $request->user()?->hasVerifiedEmail()) {
+            $attempt = $request->user()->quizAttempts()->firstOrCreate(['run_uuid' => $token], [
+                'difficulty' => $run['difficulty'], 'question_count' => $state['total'], 'score' => $state['score'],
+                'answers' => $state['review'], 'started_at' => $run['started_at'], 'completed_at' => now(),
+            ]);
+            $run['attempt_id'] = $attempt->id;
+        }
         $request->session()->put('bible_runs.'.$token, $run);
 
-        return $this->json($quiz->state($run));
+        return $this->json($this->publicState($quiz, $run));
     }
 
     private function run(Request $request, string $token): array
@@ -78,7 +90,20 @@ class BibleQuizController extends Controller
         $run = $request->session()->get('bible_runs.'.$token);
         abort_if(! is_array($run) || ($run['expires'] ?? 0) <= now()->timestamp, 410, 'Esta partida ha caducado. Empieza una nueva.');
 
+        abort_if(($run['user_id'] ?? null) !== null && $run['user_id'] !== $request->user()?->id, 410, 'Esta partida pertenece a otra sesión. Empieza una nueva.');
+
         return $run;
+    }
+
+    private function publicState(BibleQuiz $quiz, array $run): array
+    {
+        $state = $quiz->state($run);
+        if ($state['finished']) {
+            $state['history_saved'] = isset($run['attempt_id']);
+            $state['history_url'] = isset($run['attempt_id']) ? route('account.attempt', $run['attempt_id']) : null;
+        }
+
+        return $state;
     }
 
     private function json(array $data): JsonResponse

@@ -107,6 +107,14 @@
   text('result-title', percentage === 100 ? '¡Un reto lleno de descubrimientos!' : percentage >= 60 ? '¡Tu fe sigue echando raíces!' : 'Cada descubrimiento es un nuevo comienzo.');
   text('result-score', `${data.score}/${data.total}`); text('result-subtitle', `${percentage}% de aciertos · ${levels[data.difficulty]}. Sigue leyendo, preguntando y creciendo.`);
   $('ring').style.setProperty('--result', `${percentage}%`);
+  const history = $('history-note');
+  history.replaceChildren();
+  if (data.history_saved && data.history_url) {
+   const link = node('a', 'Ver este resultado en mi espacio →'); link.href = data.history_url; link.className = 'text-link';
+   history.append(node('span', 'Tu resultado se ha guardado. '), link);
+  } else {
+   history.textContent = 'Los resultados se guardan en los retos que empiezas con una cuenta verificada y la sesión iniciada.';
+  }
   const review = $('review'); review.replaceChildren();
   data.review.forEach((answer, index) => {
    const details = node('details'); const summary = node('summary');

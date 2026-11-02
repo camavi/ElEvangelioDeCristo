@@ -2044,9 +2044,9 @@
       {
         "lang": "es",
         "title": "Verdadero o falso",
-        "prompt": "Jesús dijo que sus discípulos eran la luz del mundo.",
+        "prompt": "En Mateo 5:14, Jesús dice a sus discípulos: «Vosotros sois la luz del mundo».",
         "answer_text": "Verdadero",
-        "message": "Jesús los llamó a dejar brillar su luz delante de los demás.",
+        "message": "Jesús dice «vosotros sois la luz del mundo» e invita a sus discípulos a dejar que su luz brille delante de los demás (Mateo 5:14-16).",
         "hint": "Busca la respuesta en Mateo 5:14."
       }
     ],
@@ -2071,7 +2071,9 @@
         "answer_variants",
         "difficulty"
       ],
-      "notes": []
+      "notes": [
+        "Redacción en presente y cita de Mateo 5:14 para evitar la ambigüedad del discurso indirecto en pasado."
+      ]
     }
   },
   {

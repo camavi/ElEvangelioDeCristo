@@ -1,0 +1,38 @@
+<?php
+
+use App\Http\Controllers\AccountActivityController;
+use App\Http\Controllers\AccountController;
+use App\Http\Controllers\Auth\EmailVerificationController;
+use App\Http\Controllers\Auth\PasswordRecoveryController;
+use App\Http\Controllers\Auth\RegistrationController;
+use App\Http\Controllers\Auth\SessionController;
+use Illuminate\Support\Facades\Route;
+
+Route::middleware('account.private')->group(function (): void {
+    Route::middleware('guest')->group(function (): void {
+        Route::get('/registro', [RegistrationController::class, 'create'])->name('register');
+        Route::post('/registro', [RegistrationController::class, 'store'])->middleware('throttle:registration')->name('register.store');
+        Route::get('/acceder', [SessionController::class, 'create'])->name('login');
+        Route::post('/acceder', [SessionController::class, 'store'])->middleware('throttle:account-login')->name('login.store');
+        Route::get('/recuperar-contrasena', [PasswordRecoveryController::class, 'request'])->name('password.request');
+        Route::post('/recuperar-contrasena', [PasswordRecoveryController::class, 'email'])->middleware('throttle:password-recovery')->name('password.email');
+        Route::get('/restablecer-contrasena/{token}', [PasswordRecoveryController::class, 'reset'])->name('password.reset');
+        Route::post('/restablecer-contrasena', [PasswordRecoveryController::class, 'update'])->middleware('throttle:10,1,password-update')->name('password.update');
+    });
+    Route::middleware(['auth', 'auth.session'])->group(function (): void {
+        Route::post('/salir', [SessionController::class, 'destroy'])->name('logout');
+        Route::get('/verificar-correo', [EmailVerificationController::class, 'notice'])->name('verification.notice');
+        Route::get('/verificar-correo/{id}/{hash}', [EmailVerificationController::class, 'verify'])->middleware(['signed', 'throttle:6,1,verify-email'])->name('verification.verify');
+        Route::post('/verificar-correo', [EmailVerificationController::class, 'resend'])->middleware('throttle:1,1,verify-resend')->name('verification.send');
+        Route::middleware('verified')->group(function (): void {
+            Route::get('/mi-espacio', [AccountController::class, 'show'])->name('dashboard');
+            Route::get('/mi-espacio/retos', [AccountActivityController::class, 'attempts'])->name('account.attempts');
+            Route::get('/mi-espacio/retos/{attempt}', [AccountActivityController::class, 'attempt'])->whereNumber('attempt')->name('account.attempt');
+            Route::get('/mi-espacio/favoritos', [AccountActivityController::class, 'saved'])->name('account.saved');
+            Route::post('/mi-espacio/favoritos', [AccountActivityController::class, 'store'])->middleware('throttle:30,1,save-resource')->name('account.save');
+            Route::delete('/mi-espacio/favoritos/{favorite}', [AccountActivityController::class, 'destroy'])->whereNumber('favorite')->middleware('throttle:30,1,unsave-resource')->name('account.unsave');
+            Route::patch('/mi-espacio/perfil', [AccountController::class, 'profile'])->middleware('throttle:6,1,profile-update')->name('account.profile');
+            Route::put('/mi-espacio/contrasena', [AccountController::class, 'password'])->middleware('throttle:6,1,account-password')->name('account.password');
+        });
+    });
+});

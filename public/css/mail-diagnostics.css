@@ -1,0 +1,29 @@
+.mail-test { max-width: 1080px; }
+.mail-test > .eyebrow { margin-bottom: 16px; }
+.mail-test h1 { font-size: clamp(44px, 5vw, 64px); }
+.mail-test .lead { max-width: 740px; }
+.mail-test-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: start; }
+.mail-test-card { border: 1px solid var(--line); background: #fff9; border-radius: 9px; padding: 30px; }
+.mail-test-card > .eyebrow { font-size: 10px; margin-bottom: 13px; }
+.mail-test-card h2 { font-size: 33px; margin-bottom: 18px; }
+.mail-test-card > p { font-size: 14px; line-height: 1.8; }
+.mail-test-card form { margin: 25px 0 22px; }
+.mail-test-card label { display: block; font-size: 12px; margin-bottom: 8px; }
+.mail-test-card input { background: #f4f0e7; font-size: 14px; }
+.mail-test-card .button { width: 100%; margin-top: 22px; font-size: 14px; }
+.mail-test .mail-small { font-size: 12px; line-height: 1.8; margin-top: 12px; }
+.mail-test-settings dl { margin: 0; }
+.mail-test-settings dl > div { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; padding: 11px 0; border-bottom: 1px solid var(--line); font-size: 12px; }
+.mail-test-settings dt { color: var(--muted); }
+.mail-test-settings dd { margin: 0; overflow-wrap: anywhere; text-align: right; }
+.mail-test .mail-config-note { background: #f8edd7; border-left: 2px solid var(--gold); padding: 15px; font-size: 12px; margin-top: 20px; }
+.mail-status { padding: 24px; border-radius: 7px; margin-bottom: 28px; border: 1px solid; }
+.mail-status h2 { font-size: 30px; margin-bottom: 13px; }
+.mail-status p { font-size: 14px; line-height: 1.8; }
+.mail-status-success { background: #eef4eb; border-color: #c0cebb; }
+.mail-status-error { background: #fbefea; border-color: #d6b2a4; }
+.mail-status .mail-reference { font-size: 11px; margin-top: 12px; overflow-wrap: anywhere; }
+.mail-test-help { margin-top: 32px; padding: 26px 0 0; border-top: 1px solid var(--line); }
+.mail-test-help h2 { font-size: 30px; margin-bottom: 15px; }
+.mail-test-help p { max-width: 800px; font-size: 14px; line-height: 1.8; margin-bottom: 14px; }
+@media (max-width: 760px) { .mail-test-grid { grid-template-columns: 1fr; } .mail-test-card { padding: 24px; } .mail-test-card h2 { font-size: 30px; } .mail-status { padding: 21px; } }
