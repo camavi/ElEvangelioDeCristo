@@ -37,7 +37,10 @@ class BibleQuiz
     {
         $pool = $this->questions($difficulty);
         $reserved = collect();
-        $formats = in_array($difficulty, ['hard', 'ultra'], true) ? ['lectura-atenta', 'who-am-i', 'chronology', 'who-said-it', 'complete-verse'] : ['who-am-i', 'chronology', 'who-said-it', 'complete-verse'];
+        $formats = collect(['who-am-i', 'chronology', 'who-said-it', 'complete-verse', 'matching'])->shuffle()->all();
+        if (in_array($difficulty, ['hard', 'ultra'], true)) {
+            array_unshift($formats, 'lectura-atenta');
+        }
         foreach ($formats as $format) {
             $question = $pool->filter(fn (BibleQuestion $question): bool => in_array($format, $question->tags ?? [], true))->shuffle()->first();
             if ($question !== null) {
@@ -94,6 +97,10 @@ class BibleQuiz
 
         return ['finished' => false, 'total' => $total, 'index' => $run['cursor'] + 1, 'score' => $score, 'difficulty' => $run['difficulty'],
             'question' => ['id' => $question->id, 'type' => $question->qtype, 'prompt' => $translation->prompt, 'hint' => $translation->hint, 'options' => $options,
+                'matching' => $question->qtype === 'matching' ? [
+                    'left' => array_values(array_filter($options, fn (array $option): bool => str_starts_with($option['key'], 'l'))),
+                    'right' => array_values(array_filter($options, fn (array $option): bool => str_starts_with($option['key'], 'r'))),
+                ] : null,
                 'format' => match (true) {
                     in_array('who-am-i', $question->tags ?? [], true) => 'who_am_i',
                     in_array('who-said-it', $question->tags ?? [], true) => 'who_said_it',
@@ -115,7 +122,23 @@ class BibleQuiz
         $question = $this->question($run, $questionId);
         $translation = $question->translations->firstWhere('lang', 'es');
         $answer = trim($answer);
-        if ($question->qtype === 'ordering') {
+        if ($question->qtype === 'matching') {
+            $pairs = json_decode($answer, true);
+            $keys = $question->options->pluck('option_key')->all();
+            $left = array_filter($keys, fn (string $key): bool => str_starts_with($key, 'l'));
+            $right = array_filter($keys, fn (string $key): bool => str_starts_with($key, 'r'));
+            if (! is_array($pairs) || array_is_list($pairs) || count($pairs) !== count($left) || count(array_filter($pairs, is_string(...))) !== count($left) || count(array_unique($pairs)) !== count($right) || array_diff($left, array_keys($pairs)) !== [] || array_diff($right, array_values($pairs)) !== []) {
+                throw ValidationException::withMessages(['answer' => 'Relaciona cada elemento con una alternativa diferente.']);
+            }
+            $expected = json_decode($question->accepted_answers[0]['answer'], true, flags: JSON_THROW_ON_ERROR);
+            ksort($pairs);
+            ksort($expected);
+            $correct = $pairs === $expected;
+            $labels = $question->options->mapWithKeys(fn (BibleQuestionOption $option): array => [$option->option_key => $option->translations['es']])->all();
+            $describe = fn (array $map): string => implode(' · ', collect($map)->map(fn (string $value, string $key): string => $labels[$key].' ↔ '.$labels[$value])->all());
+            $correctText = $describe($expected);
+            $answer = $describe($pairs);
+        } elseif ($question->qtype === 'ordering') {
             $sequence = json_decode($answer, true);
             $keys = $question->options->pluck('option_key')->all();
             if (! is_array($sequence) || ! array_is_list($sequence) || count($sequence) !== count($keys) || count(array_filter($sequence, is_string(...))) !== count($keys) || count(array_unique($sequence)) !== count($keys) || array_diff($keys, $sequence) !== []) {
@@ -150,6 +173,9 @@ class BibleQuiz
         }
         $run['answers'][$questionId] = ['correct' => $correct, 'prompt' => $translation->prompt, 'given' => $question->qtype === 'true_false' ? ($answer === 'true' ? 'Verdadero' : 'Falso') : $answer, 'answer' => $correctText, 'message' => $translation->message, 'verses' => $question->verses];
 
+        if ($question->qtype === 'matching') {
+            $run['answers'][$questionId]['given_pairs'] = $pairs;
+        }
         if ($question->qtype === 'ordering') {
             $run['answers'][$questionId]['given_order'] = $sequence;
         }

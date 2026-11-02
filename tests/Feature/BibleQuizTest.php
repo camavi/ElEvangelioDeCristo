@@ -26,22 +26,22 @@ class BibleQuizTest extends TestCase
     public function test_catalog_import_is_repeatable_and_enables_forty_reviewed_questions_per_level(): void
     {
         $this->seed(BibleQuestionSeeder::class);
-        $this->assertDatabaseCount('bible_questions', 1380);
-        $this->assertDatabaseCount('bible_question_translations', 3780);
+        $this->assertDatabaseCount('bible_questions', 1388);
+        $this->assertDatabaseCount('bible_question_translations', 3788);
         $this->assertSame(0, BibleQuestion::where('review_status', 'pending')->count());
         $this->assertSame(136, BibleQuestion::where('ref', 'like', 'DRAFT_%')->where('review_status', 'approved')->where('is_active', true)->count());
         $this->seed(BibleQuestionSeeder::class);
-        $this->assertDatabaseCount('bible_questions', 1380);
-        $this->assertDatabaseCount('bible_question_translations', 3780);
+        $this->assertDatabaseCount('bible_questions', 1388);
+        $this->assertDatabaseCount('bible_question_translations', 3788);
         $quiz = app(BibleQuiz::class);
-        $this->assertSame(['easy' => 48, 'medium' => 48, 'hard' => 54, 'ultra' => 54], $quiz->availability());
+        $this->assertSame(['easy' => 50, 'medium' => 50, 'hard' => 56, 'ultra' => 56], $quiz->availability());
         foreach (array_keys(BibleQuiz::LEVELS) as $level) {
             $run = $quiz->create($level, 40);
             $this->assertCount(40, array_unique($run['ids']));
             $this->assertSame(40, BibleQuestion::whereIn('id', $run['ids'])->where('review_status', 'approved')->where('is_active', true)->count());
         }
         $this->app->detectEnvironment(fn (): string => 'local');
-        $this->assertSame(['easy' => 48, 'medium' => 48, 'hard' => 54, 'ultra' => 54], $quiz->availability());
+        $this->assertSame(['easy' => 50, 'medium' => 50, 'hard' => 56, 'ultra' => 56], $quiz->availability());
     }
 
     public function test_editorial_answers_accept_valid_alternatives_and_reject_incorrect_ones(): void

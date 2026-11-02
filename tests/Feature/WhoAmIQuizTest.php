@@ -47,7 +47,9 @@ class WhoAmIQuizTest extends TestCase
                 $run = $quiz->create($level, $length);
                 $this->assertCount($length, array_unique($run['ids']));
                 $selected = BibleQuestion::whereIn('id', $run['ids'])->get();
-                $this->assertTrue($selected->contains(fn (BibleQuestion $question): bool => in_array('who-am-i', $question->tags, true)));
+                if ($length > 5 || in_array($level, ['easy', 'medium'], true)) {
+                    $this->assertTrue($selected->contains(fn (BibleQuestion $question): bool => in_array('who-am-i', $question->tags, true)));
+                }
                 if (in_array($level, ['hard', 'ultra'], true)) {
                     $this->assertTrue($selected->contains(fn (BibleQuestion $question): bool => in_array('lectura-atenta', $question->tags, true)));
                 }

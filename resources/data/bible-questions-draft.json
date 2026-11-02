@@ -14775,5 +14775,1157 @@
         "Se omite una sola palabra del texto de Reina-Valera 1909, indicada explícitamente en la pregunta. La explicación muestra el fragmento completo."
       ]
     }
+  },
+  {
+    "ref": "MATCH_EASY_001",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "matching",
+      "difficulty": "easy",
+      "category": "Bible",
+      "testament": "OT",
+      "verses": "Génesis 6:14; 21:3; 32:28; 37:3",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "Relaciona las parejas",
+        "prompt": "Relaciona cada personaje con el detalle que le corresponde en Génesis.",
+        "answer_text": "Noé ↔ Recibe la orden de construir el arca · Abraham ↔ Es el padre de Isaac · Jacob ↔ Recibe el nombre de Israel · José ↔ Recibe de su padre una ropa de diversos colores",
+        "message": "Las asociaciones distinguen las historias de Noé, Abraham, Jacob y José. Cada detalle aparece en los pasajes citados.",
+        "hint": "Lee cada elemento antes de elegir. Cada alternativa se utiliza una sola vez."
+      }
+    ],
+    "bible_matching_answer": {
+      "l9f7f70d": "rd3ca576",
+      "l930274c": "r441c19d",
+      "lb5a044f": "red9222c",
+      "l642205d": "ra06397a"
+    },
+    "bible_mcq_options": [
+      {
+        "option_key": "l9f7f70d",
+        "is_correct": 0,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Noé"
+          }
+        ]
+      },
+      {
+        "option_key": "l930274c",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Abraham"
+          }
+        ]
+      },
+      {
+        "option_key": "lb5a044f",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Jacob"
+          }
+        ]
+      },
+      {
+        "option_key": "l642205d",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "José"
+          }
+        ]
+      },
+      {
+        "option_key": "rd3ca576",
+        "is_correct": 0,
+        "sort_order": 5,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Recibe la orden de construir el arca"
+          }
+        ]
+      },
+      {
+        "option_key": "r441c19d",
+        "is_correct": 0,
+        "sort_order": 6,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Es el padre de Isaac"
+          }
+        ]
+      },
+      {
+        "option_key": "red9222c",
+        "is_correct": 0,
+        "sort_order": 7,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Recibe el nombre de Israel"
+          }
+        ]
+      },
+      {
+        "option_key": "ra06397a",
+        "is_correct": 0,
+        "sort_order": 8,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Recibe de su padre una ropa de diversos colores"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "matching"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "matching"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/01GENRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "pairing",
+        "difficulty"
+      ],
+      "notes": [
+        "Cuatro parejas verificadas en los pasajes citados; identificadores opacos independientes para las dos columnas. Un punto si las cuatro parejas son correctas."
+      ]
+    }
+  },
+  {
+    "ref": "MATCH_EASY_002",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "matching",
+      "difficulty": "easy",
+      "category": "Bible",
+      "testament": "NT",
+      "verses": "Mateo 2:11,14; 3:13; 26:14-15",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "Relaciona las parejas",
+        "prompt": "Relaciona cada personaje o grupo con su acción en Mateo.",
+        "answer_text": "Los magos ↔ Ofrecen oro, incienso y mirra al niño · José, esposo de María ↔ Lleva al niño y a su madre a Egipto · Juan el Bautista ↔ Bautiza a Jesús en el Jordán · Judas Iscariote ↔ Acuerda entregar a Jesús por treinta piezas de plata",
+        "message": "Mateo atribuye los regalos a los magos, la salida hacia Egipto a José, el bautismo a Juan y el acuerdo de entrega a Judas.",
+        "hint": "Lee cada elemento antes de elegir. Cada alternativa se utiliza una sola vez."
+      }
+    ],
+    "bible_matching_answer": {
+      "l55eee21": "r76464a2",
+      "l3c4f1a0": "re5b99c2",
+      "l1db1f5c": "r2dca972",
+      "lddb2f16": "rc3e1170"
+    },
+    "bible_mcq_options": [
+      {
+        "option_key": "l55eee21",
+        "is_correct": 0,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Los magos"
+          }
+        ]
+      },
+      {
+        "option_key": "l3c4f1a0",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "José, esposo de María"
+          }
+        ]
+      },
+      {
+        "option_key": "l1db1f5c",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Juan el Bautista"
+          }
+        ]
+      },
+      {
+        "option_key": "lddb2f16",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Judas Iscariote"
+          }
+        ]
+      },
+      {
+        "option_key": "r76464a2",
+        "is_correct": 0,
+        "sort_order": 5,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Ofrecen oro, incienso y mirra al niño"
+          }
+        ]
+      },
+      {
+        "option_key": "re5b99c2",
+        "is_correct": 0,
+        "sort_order": 6,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Lleva al niño y a su madre a Egipto"
+          }
+        ]
+      },
+      {
+        "option_key": "r2dca972",
+        "is_correct": 0,
+        "sort_order": 7,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Bautiza a Jesús en el Jordán"
+          }
+        ]
+      },
+      {
+        "option_key": "rc3e1170",
+        "is_correct": 0,
+        "sort_order": 8,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Acuerda entregar a Jesús por treinta piezas de plata"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "matching"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "matching"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/40MATRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "pairing",
+        "difficulty"
+      ],
+      "notes": [
+        "Cuatro parejas verificadas en los pasajes citados; identificadores opacos independientes para las dos columnas. Un punto si las cuatro parejas son correctas."
+      ]
+    }
+  },
+  {
+    "ref": "MATCH_MEDIUM_001",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "matching",
+      "difficulty": "medium",
+      "category": "Bible",
+      "testament": "NT",
+      "verses": "Marcos 2:1-4; 5:1-13; 8:22-25; 10:46-52",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "Relaciona las parejas",
+        "prompt": "Relaciona cada lugar con el episodio que Marcos sitúa allí.",
+        "answer_text": "Capernaum ↔ El paralítico es bajado por una abertura en el techo · Región de los gadarenos ↔ Jesús libera al hombre que responde con el nombre Legión · Betsaida ↔ Un ciego recupera la vista por etapas · Jericó ↔ Bartimeo recibe la vista",
+        "message": "Los relatos de Marcos distinguen al paralítico de Capernaum, al hombre de la región de los gadarenos y a los dos ciegos de Betsaida y Jericó.",
+        "hint": "Lee cada elemento antes de elegir. Cada alternativa se utiliza una sola vez."
+      }
+    ],
+    "bible_matching_answer": {
+      "lb4f9846": "r6cece8d",
+      "l8068232": "rf293b3b",
+      "lff5e8e8": "rda971cf",
+      "lbf5102a": "rbb8c0f8"
+    },
+    "bible_mcq_options": [
+      {
+        "option_key": "lb4f9846",
+        "is_correct": 0,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Capernaum"
+          }
+        ]
+      },
+      {
+        "option_key": "l8068232",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Región de los gadarenos"
+          }
+        ]
+      },
+      {
+        "option_key": "lff5e8e8",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Betsaida"
+          }
+        ]
+      },
+      {
+        "option_key": "lbf5102a",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Jericó"
+          }
+        ]
+      },
+      {
+        "option_key": "r6cece8d",
+        "is_correct": 0,
+        "sort_order": 5,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "El paralítico es bajado por una abertura en el techo"
+          }
+        ]
+      },
+      {
+        "option_key": "rf293b3b",
+        "is_correct": 0,
+        "sort_order": 6,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Jesús libera al hombre que responde con el nombre Legión"
+          }
+        ]
+      },
+      {
+        "option_key": "rda971cf",
+        "is_correct": 0,
+        "sort_order": 7,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Un ciego recupera la vista por etapas"
+          }
+        ]
+      },
+      {
+        "option_key": "rbb8c0f8",
+        "is_correct": 0,
+        "sort_order": 8,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Bartimeo recibe la vista"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "matching"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "matching"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/41MRKRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "pairing",
+        "difficulty"
+      ],
+      "notes": [
+        "Cuatro parejas verificadas en los pasajes citados; identificadores opacos independientes para las dos columnas. Un punto si las cuatro parejas son correctas."
+      ]
+    }
+  },
+  {
+    "ref": "MATCH_MEDIUM_002",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "matching",
+      "difficulty": "medium",
+      "category": "Bible",
+      "testament": "NT",
+      "verses": "Hechos 4:36; 7:59; 8:35-38; 9:17",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "Relaciona las parejas",
+        "prompt": "Relaciona cada personaje de Hechos con el dato que le corresponde.",
+        "answer_text": "Bernabé ↔ Su sobrenombre se interpreta como Hijo de consolación · Esteban ↔ Es apedreado mientras invoca al Señor Jesús · Felipe ↔ Anuncia a Jesús y bautiza al eunuco · Ananías ↔ Impone las manos a Saulo en Damasco",
+        "message": "Estos pasajes presentan cuatro personas con actuaciones distintas. Ananías no es quien bautiza al eunuco; esa acción corresponde a Felipe.",
+        "hint": "Lee cada elemento antes de elegir. Cada alternativa se utiliza una sola vez."
+      }
+    ],
+    "bible_matching_answer": {
+      "l6c0f1ab": "rde192f2",
+      "l4ad19d4": "r0763edc",
+      "lecda8ad": "r47a6894",
+      "la9ed073": "re47643e"
+    },
+    "bible_mcq_options": [
+      {
+        "option_key": "l6c0f1ab",
+        "is_correct": 0,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Bernabé"
+          }
+        ]
+      },
+      {
+        "option_key": "l4ad19d4",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Esteban"
+          }
+        ]
+      },
+      {
+        "option_key": "lecda8ad",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Felipe"
+          }
+        ]
+      },
+      {
+        "option_key": "la9ed073",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Ananías"
+          }
+        ]
+      },
+      {
+        "option_key": "rde192f2",
+        "is_correct": 0,
+        "sort_order": 5,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Su sobrenombre se interpreta como Hijo de consolación"
+          }
+        ]
+      },
+      {
+        "option_key": "r0763edc",
+        "is_correct": 0,
+        "sort_order": 6,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Es apedreado mientras invoca al Señor Jesús"
+          }
+        ]
+      },
+      {
+        "option_key": "r47a6894",
+        "is_correct": 0,
+        "sort_order": 7,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Anuncia a Jesús y bautiza al eunuco"
+          }
+        ]
+      },
+      {
+        "option_key": "re47643e",
+        "is_correct": 0,
+        "sort_order": 8,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Impone las manos a Saulo en Damasco"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "matching"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "matching"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/44ACTRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "pairing",
+        "difficulty"
+      ],
+      "notes": [
+        "Cuatro parejas verificadas en los pasajes citados; identificadores opacos independientes para las dos columnas. Un punto si las cuatro parejas son correctas."
+      ]
+    }
+  },
+  {
+    "ref": "MATCH_HARD_001",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "matching",
+      "difficulty": "hard",
+      "category": "Bible",
+      "testament": "OT",
+      "verses": "Génesis 11:27; 24:15; 29:16",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "Relaciona las parejas",
+        "prompt": "Relaciona cada padre con el hijo o la hija que se menciona en Génesis.",
+        "answer_text": "Taré ↔ Abram · Harán ↔ Lot · Betuel ↔ Rebeca · Labán ↔ Raquel",
+        "message": "Taré es padre de Abram y de Harán, mientras que Harán es padre de Lot. Betuel es padre de Rebeca y Labán es padre de Raquel.",
+        "hint": "Lee cada elemento antes de elegir. Cada alternativa se utiliza una sola vez."
+      }
+    ],
+    "bible_matching_answer": {
+      "le4b03c6": "rf70e886",
+      "lf549766": "r6d0332d",
+      "le601067": "r59e81eb",
+      "l3e036d5": "r6d4dc08"
+    },
+    "bible_mcq_options": [
+      {
+        "option_key": "le4b03c6",
+        "is_correct": 0,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Taré"
+          }
+        ]
+      },
+      {
+        "option_key": "lf549766",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Harán"
+          }
+        ]
+      },
+      {
+        "option_key": "le601067",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Betuel"
+          }
+        ]
+      },
+      {
+        "option_key": "l3e036d5",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Labán"
+          }
+        ]
+      },
+      {
+        "option_key": "rf70e886",
+        "is_correct": 0,
+        "sort_order": 5,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Abram"
+          }
+        ]
+      },
+      {
+        "option_key": "r6d0332d",
+        "is_correct": 0,
+        "sort_order": 6,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Lot"
+          }
+        ]
+      },
+      {
+        "option_key": "r59e81eb",
+        "is_correct": 0,
+        "sort_order": 7,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Rebeca"
+          }
+        ]
+      },
+      {
+        "option_key": "r6d4dc08",
+        "is_correct": 0,
+        "sort_order": 8,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Raquel"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "matching"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "matching"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/01GENRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "pairing",
+        "difficulty"
+      ],
+      "notes": [
+        "Cuatro parejas verificadas en los pasajes citados; identificadores opacos independientes para las dos columnas. Un punto si las cuatro parejas son correctas."
+      ]
+    }
+  },
+  {
+    "ref": "MATCH_HARD_002",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "matching",
+      "difficulty": "hard",
+      "category": "Bible",
+      "testament": "NT",
+      "verses": "Juan 6:35; 8:12; 10:11; 11:25",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "Relaciona las parejas",
+        "prompt": "Relaciona cada imagen de Jesús con la expresión que la acompaña en Juan (Reina-Valera 1909).",
+        "answer_text": "Pan de vida ↔ El que á mí viene, nunca tendrá hambre · Luz del mundo ↔ El que me sigue, no andará en tinieblas · Buen pastor ↔ Su vida da por las ovejas · Resurrección y vida ↔ El que cree en mí, aunque esté muerto, vivirá",
+        "message": "Cada continuación pertenece a una declaración concreta de Jesús. Las imágenes del pan, la luz, el pastor y la resurrección aparecen en los versículos citados.",
+        "hint": "Lee cada elemento antes de elegir. Cada alternativa se utiliza una sola vez."
+      }
+    ],
+    "bible_matching_answer": {
+      "l93ab714": "raa97388",
+      "lbdf9a2c": "r588f079",
+      "led80094": "r20e2982",
+      "l62b9694": "rcddb9e2"
+    },
+    "bible_mcq_options": [
+      {
+        "option_key": "l93ab714",
+        "is_correct": 0,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Pan de vida"
+          }
+        ]
+      },
+      {
+        "option_key": "lbdf9a2c",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Luz del mundo"
+          }
+        ]
+      },
+      {
+        "option_key": "led80094",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Buen pastor"
+          }
+        ]
+      },
+      {
+        "option_key": "l62b9694",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Resurrección y vida"
+          }
+        ]
+      },
+      {
+        "option_key": "raa97388",
+        "is_correct": 0,
+        "sort_order": 5,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "El que á mí viene, nunca tendrá hambre"
+          }
+        ]
+      },
+      {
+        "option_key": "r588f079",
+        "is_correct": 0,
+        "sort_order": 6,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "El que me sigue, no andará en tinieblas"
+          }
+        ]
+      },
+      {
+        "option_key": "r20e2982",
+        "is_correct": 0,
+        "sort_order": 7,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Su vida da por las ovejas"
+          }
+        ]
+      },
+      {
+        "option_key": "rcddb9e2",
+        "is_correct": 0,
+        "sort_order": 8,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "El que cree en mí, aunque esté muerto, vivirá"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "matching"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "matching"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/43JHNRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "pairing",
+        "difficulty"
+      ],
+      "notes": [
+        "Cuatro parejas verificadas en los pasajes citados; identificadores opacos independientes para las dos columnas. Un punto si las cuatro parejas son correctas."
+      ]
+    }
+  },
+  {
+    "ref": "MATCH_ULTRA_001",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "matching",
+      "difficulty": "ultra",
+      "category": "Bible",
+      "testament": "OT",
+      "verses": "Jueces 10:1; 12:8,11,13",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "Relaciona las parejas",
+        "prompt": "Relaciona cada juez con el lugar o la tribu que el relato le atribuye.",
+        "answer_text": "Tola ↔ De Isacar · Ibzán ↔ De Belén · Elón ↔ Zabulonita · Abdón ↔ De Piratón",
+        "message": "Jueces identifica a Tola con Isacar, a Ibzán con Belén, a Elón como zabulonita y a Abdón como piratonita. No se deben intercambiar estos datos.",
+        "hint": "Lee cada elemento antes de elegir. Cada alternativa se utiliza una sola vez."
+      }
+    ],
+    "bible_matching_answer": {
+      "l3703398": "rb70e595",
+      "l8c048fd": "redae9e6",
+      "l7867756": "ra315e4e",
+      "ld6cb6d9": "re33da04"
+    },
+    "bible_mcq_options": [
+      {
+        "option_key": "l3703398",
+        "is_correct": 0,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Tola"
+          }
+        ]
+      },
+      {
+        "option_key": "l8c048fd",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Ibzán"
+          }
+        ]
+      },
+      {
+        "option_key": "l7867756",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Elón"
+          }
+        ]
+      },
+      {
+        "option_key": "ld6cb6d9",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Abdón"
+          }
+        ]
+      },
+      {
+        "option_key": "rb70e595",
+        "is_correct": 0,
+        "sort_order": 5,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "De Isacar"
+          }
+        ]
+      },
+      {
+        "option_key": "redae9e6",
+        "is_correct": 0,
+        "sort_order": 6,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "De Belén"
+          }
+        ]
+      },
+      {
+        "option_key": "ra315e4e",
+        "is_correct": 0,
+        "sort_order": 7,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Zabulonita"
+          }
+        ]
+      },
+      {
+        "option_key": "re33da04",
+        "is_correct": 0,
+        "sort_order": 8,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "De Piratón"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "matching"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "matching"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/07JDGRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "pairing",
+        "difficulty"
+      ],
+      "notes": [
+        "Cuatro parejas verificadas en los pasajes citados; identificadores opacos independientes para las dos columnas. Un punto si las cuatro parejas son correctas."
+      ]
+    }
+  },
+  {
+    "ref": "MATCH_ULTRA_002",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "matching",
+      "difficulty": "ultra",
+      "category": "Bible",
+      "testament": "NT",
+      "verses": "Hechos 16:1; 20:4",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "Relaciona las parejas",
+        "prompt": "Relaciona cada colaborador de Pablo con el dato que Hechos da sobre él.",
+        "answer_text": "Sópater ↔ De Berea · Aristarco ↔ De Tesalónica · Tíquico ↔ De Asia · Timoteo ↔ Hijo de una mujer judía creyente y de padre griego",
+        "message": "Hechos 20:4 da las procedencias de Sópater, Aristarco y Tíquico; Hechos 16:1 presenta el origen familiar de Timoteo.",
+        "hint": "Lee cada elemento antes de elegir. Cada alternativa se utiliza una sola vez."
+      }
+    ],
+    "bible_matching_answer": {
+      "lefd23bd": "ra7ddec3",
+      "l24e011e": "r7ca7456",
+      "l596fd2a": "rf24cc37",
+      "l985b349": "rc6401ba"
+    },
+    "bible_mcq_options": [
+      {
+        "option_key": "lefd23bd",
+        "is_correct": 0,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Sópater"
+          }
+        ]
+      },
+      {
+        "option_key": "l24e011e",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Aristarco"
+          }
+        ]
+      },
+      {
+        "option_key": "l596fd2a",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Tíquico"
+          }
+        ]
+      },
+      {
+        "option_key": "l985b349",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Timoteo"
+          }
+        ]
+      },
+      {
+        "option_key": "ra7ddec3",
+        "is_correct": 0,
+        "sort_order": 5,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "De Berea"
+          }
+        ]
+      },
+      {
+        "option_key": "r7ca7456",
+        "is_correct": 0,
+        "sort_order": 6,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "De Tesalónica"
+          }
+        ]
+      },
+      {
+        "option_key": "rf24cc37",
+        "is_correct": 0,
+        "sort_order": 7,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "De Asia"
+          }
+        ]
+      },
+      {
+        "option_key": "rc6401ba",
+        "is_correct": 0,
+        "sort_order": 8,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Hijo de una mujer judía creyente y de padre griego"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "matching"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "matching"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/44ACTRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "pairing",
+        "difficulty"
+      ],
+      "notes": [
+        "Cuatro parejas verificadas en los pasajes citados; identificadores opacos independientes para las dos columnas. Un punto si las cuatro parejas son correctas."
+      ]
+    }
   }
 ]
