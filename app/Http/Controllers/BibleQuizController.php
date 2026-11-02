@@ -5,6 +5,7 @@ namespace App\Http\Controllers;
 use App\BibleQuiz;
 use App\Models\BibleQuestion;
 use App\Models\QuizAttempt;
+use App\ResultShare;
 use Illuminate\Contracts\View\View;
 use Illuminate\Database\QueryException;
 use Illuminate\Http\JsonResponse;
@@ -107,6 +108,7 @@ class BibleQuizController extends Controller
     {
         $state = $quiz->state($run);
         if ($state['finished']) {
+            $state['share'] = app(ResultShare::class)->forScore('reto', $run['difficulty'], $state['score'], $state['total']);
             $state['challenge'] = $run['challenge'] ?? null;
             $state['history_saved'] = isset($run['attempt_id']);
             $state['history_url'] = isset($run['attempt_id']) ? route('account.attempt', $run['attempt_id']) : null;

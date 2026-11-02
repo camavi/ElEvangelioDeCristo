@@ -1,9 +1,11 @@
 <?php
 
 use App\Http\Controllers\BibleQuizController;
+use App\Http\Controllers\LiveQuizController;
 use App\Http\Controllers\MailDiagnosticsController;
 use App\Http\Controllers\MusicController;
 use App\Http\Controllers\QuizChallengeController;
+use App\Http\Controllers\SharedResultController;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Route;
 
@@ -27,6 +29,16 @@ Route::get('/praise/{id}/{slug?}', [MusicController::class, 'show'])->whereNumbe
 Route::view('/nosotros', 'about')->name('about');
 
 Route::get('/reto/{challenge}', [QuizChallengeController::class, 'show'])->whereUuid('challenge')->name('quiz.challenge');
+
+Route::get('/resultado/{mode}/{difficulty}/{score}/{total}', [SharedResultController::class, 'show'])->where('mode', 'reto|batalla')->whereNumber('score')->whereNumber('total')->middleware('signed:fbclid,utm_source,utm_medium,utm_campaign,utm_content,utm_term')->name('result.shared');
+
+Route::get('/reto-en-vivo', [LiveQuizController::class, 'index'])->name('live.index');
+Route::post('/reto-en-vivo', [LiveQuizController::class, 'create'])->middleware(['auth', 'auth.session', 'verified', 'throttle:3,1,live-create'])->block()->name('live.create');
+Route::get('/reto-en-vivo/{code}', [LiveQuizController::class, 'show'])->whereUuid('code')->name('live.show');
+Route::get('/reto-en-vivo/{code}/estado', [LiveQuizController::class, 'state'])->whereUuid('code')->middleware(['auth.session', 'throttle:live-state'])->name('live.state');
+Route::post('/reto-en-vivo/{code}/entrar', [LiveQuizController::class, 'join'])->whereUuid('code')->middleware(['auth.session', 'throttle:10,1,live-join'])->block()->name('live.join');
+Route::post('/reto-en-vivo/{code}/iniciar', [LiveQuizController::class, 'start'])->whereUuid('code')->middleware(['auth.session', 'throttle:10,1,live-start'])->block()->name('live.start');
+Route::post('/reto-en-vivo/{code}/respuesta', [LiveQuizController::class, 'answer'])->whereUuid('code')->middleware(['auth.session', 'throttle:90,1,live-answer'])->block()->name('live.answer');
 
 Route::get('/preguntas-biblicas', [BibleQuizController::class, 'index'])->name('quiz');
 Route::permanentRedirect('/question', '/preguntas-biblicas');

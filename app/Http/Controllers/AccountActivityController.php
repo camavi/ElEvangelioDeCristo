@@ -3,6 +3,7 @@
 namespace App\Http\Controllers;
 
 use App\BibleQuiz;
+use App\ResultShare;
 use App\SavedContent;
 use Illuminate\Contracts\View\View;
 use Illuminate\Http\RedirectResponse;
@@ -24,7 +25,7 @@ class AccountActivityController extends Controller
     {
         $result = $request->user()->quizAttempts()->findOrFail($attempt);
 
-        return view('account.attempt', ['attempt' => $result, 'levels' => BibleQuiz::LEVELS]);
+        return view('account.attempt', ['attempt' => $result, 'share' => app(ResultShare::class)->forScore('reto', $result->difficulty, $result->score, $result->question_count), 'levels' => BibleQuiz::LEVELS]);
     }
 
     public function saved(Request $request, SavedContent $content): View

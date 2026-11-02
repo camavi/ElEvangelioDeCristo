@@ -34,6 +34,7 @@ class AppServiceProvider extends ServiceProvider
 
             return [Limit::perMinute(30)->by('login-ip:'.$request->ip()), Limit::perMinute(5)->by('login:'.$key)];
         });
+        RateLimiter::for('live-state', fn (Request $request): array => [Limit::perMinute(90)->by('live-session:'.$request->session()->getId()), Limit::perMinute(600)->by('live-ip:'.$request->ip())]);
         RateLimiter::for('registration', fn (Request $request) => Limit::perMinute(3)->by('register:'.$request->ip()));
         RateLimiter::for('password-recovery', fn (Request $request) => Limit::perMinute(3)->by('recovery:'.$request->ip()));
     }

@@ -6,6 +6,7 @@
 @section('content')
 <section class="container page-section activity-page"><a class="text-link" href="{{ route('account.attempts') }}">← Mis retos</a><p class="eyebrow activity-eyebrow">{{ $levels[$attempt->difficulty] ?? $attempt->difficulty }}</p><div class="attempt-detail-heading"><div><h1>Un paso más en tu camino</h1><p class="lead">{{ $attempt->score }} de {{ $attempt->question_count }} respuestas correctas · {{ $attempt->completed_at->timezone('Europe/Rome')->format('d/m/Y · H:i T') }}</p></div><div class="attempt-detail-score">{{ $attempt->percentage() }}<span>%</span></div></div>
 @if($attempt->challenge_opponent)<p class="account-message account-message-success">{{ $attempt->score > $attempt->challenge_opponent['score'] ? '¡Has superado el reto!' : ($attempt->score === $attempt->challenge_opponent['score'] ? '¡Habéis empatado!' : '¡Gracias por aceptar el reto!') }} Tú: {{ $attempt->score }}/{{ $attempt->question_count }} · {{ $attempt->challenge_opponent['name'] }}: {{ $attempt->challenge_opponent['score'] }}/{{ $attempt->question_count }}.</p>@endif
+@include('partials.result-share')
 <section id="retar-amigo" class="activity-next challenge-panel" aria-labelledby="challenge-heading"><p class="eyebrow">Comparte el descubrimiento</p><h2 id="challenge-heading">Reta a un amigo</h2>
 @include('auth.messages')
 @if($attempt->question_snapshot)

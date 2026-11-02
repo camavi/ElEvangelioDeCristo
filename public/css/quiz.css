@@ -4,3 +4,5 @@
 @media(prefers-reduced-motion:reduce){.question-enter,.results-spark,.results-ring{animation:none}.quiz-progress>div,.level-card,.length-card,.answer-option{transition:none}}
 
 .level-difficulty{font-size:9px;text-transform:uppercase;letter-spacing:1.3px;color:var(--gold);margin-bottom:7px}.quiz-editorial a{text-decoration:underline;text-underline-offset:3px;margin-left:5px}
+
+.live-invite-banner{margin-top:0;margin-bottom:38px;border:1px solid #ab8446;box-shadow:0 8px 25px #1024360a}.live-invite-banner .button{min-height:52px;padding:16px 24px;font-size:15px}.live-invite-banner h2{font-size:clamp(30px,3.5vw,40px)}.live-invite-banner p:not(.eyebrow){line-height:1.7}

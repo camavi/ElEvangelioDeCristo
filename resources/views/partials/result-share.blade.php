@@ -1,0 +1,7 @@
+@push('styles')<link rel="stylesheet" href="{{ asset('css/result-share.css') }}">@endpush
+@push('scripts')<script src="{{ asset('js/result-share.js') }}" defer></script>@endpush
+<section class="result-share" data-result-share @if(!isset($share)) hidden @endif @isset($share) data-url="{{ $share['url'] }}" data-text="{{ $share['text'] }}" @endisset aria-label="Compartir tu resultado">
+<p class="eyebrow">La alegría también se comparte</p><h3>¡Invita a alguien a descubrir la Biblia!</h3><p>Comparte tu puntuación y anima a tus amigos a jugar.</p>
+<div class="result-share-actions"><a class="button" data-result-facebook target="_blank" rel="noopener noreferrer" @isset($share) href="https://www.facebook.com/sharer/sharer.php?u={{ rawurlencode($share['url']) }}" @endisset>Facebook</a><a class="button button-outline" data-result-whatsapp target="_blank" rel="noopener noreferrer" @isset($share) href="https://wa.me/?text={{ rawurlencode($share['text'].' '.$share['url']) }}" @endisset>WhatsApp</a><a class="button button-outline" data-result-telegram target="_blank" rel="noopener noreferrer" @isset($share) href="https://t.me/share/url?url={{ rawurlencode($share['url']) }}&text={{ rawurlencode($share['text']) }}" @endisset>Telegram</a><button type="button" class="button button-outline" data-result-native>Más opciones / copiar enlace ↗</button></div>
+<p class="result-share-privacy">El enlace muestra solo la puntuación, el nivel y la modalidad. Tu nombre, correo y respuestas no se comparten.</p><p data-result-share-status role="status"></p>
+</section>

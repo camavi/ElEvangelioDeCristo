@@ -106,6 +106,9 @@
  }
  function results(data) {
   view('results'); saveToken(null);
+  const sharePanel = document.querySelector('[data-result-share]');
+  if (sharePanel) sharePanel.dataset.payload = JSON.stringify(data.share || null);
+  document.dispatchEvent(new CustomEvent('quiz:result-share', { detail: data.share || null }));
   const percentage = Math.round(data.score / data.total * 100);
   text('result-title', percentage === 100 ? '¡Un reto lleno de descubrimientos!' : percentage >= 60 ? '¡Tu fe sigue echando raíces!' : 'Cada descubrimiento es un nuevo comienzo.');
   text('result-score', `${data.score}/${data.total}`); text('result-subtitle', `${percentage}% de aciertos · ${levels[data.difficulty]}. Sigue leyendo, preguntando y creciendo.`);
