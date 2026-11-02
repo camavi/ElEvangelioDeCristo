@@ -28,14 +28,14 @@ class MatchingQuizTest extends TestCase
         return $question->load(['translations', 'options']);
     }
 
-    public function test_catalog_has_eight_pairing_questions_and_grades_without_exposing_the_mapping(): void
+    public function test_catalog_pairing_questions_and_grades_without_exposing_the_mapping(): void
     {
         $this->seed(BibleQuestionSeeder::class);
         $quiz = app(BibleQuiz::class);
         $questions = BibleQuestion::where('qtype', 'matching')->with(['translations', 'options'])->get();
-        $this->assertCount(8, $questions);
+        $this->assertCount(142, $questions);
         foreach (array_keys(BibleQuiz::LEVELS) as $level) {
-            $this->assertCount(2, $questions->where('difficulty', $level));
+            $this->assertCount(in_array($level, ['easy', 'medium'], true) ? 26 : 45, $questions->where('difficulty', $level));
         }
         foreach ($questions as $question) {
             $expected = json_decode($question->accepted_answers[0]['answer'], true);

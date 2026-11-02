@@ -14,7 +14,7 @@ class CompleteVerseQuizTest extends TestCase
 {
     use RefreshDatabase;
 
-    public function test_verses_show_the_edition_and_one_blank_with_one_correct_word(): void
+    public function test_verses_show_one_blank_and_reference_without_the_edition_label(): void
     {
         $this->seed(BibleQuestionSeeder::class);
         $quiz = app(BibleQuiz::class);
@@ -26,7 +26,7 @@ class CompleteVerseQuizTest extends TestCase
             $state = $quiz->state($run);
             $this->assertSame('complete_verse', $state['question']['format']);
             $this->assertSame(1, substr_count($state['question']['prompt'], '____'));
-            $this->assertStringContainsString('Reina-Valera 1909', $state['question']['prompt']);
+            $this->assertStringNotContainsString('Reina-Valera 1909', $state['question']['prompt']);
             $this->assertStringContainsString($question->verses, $state['question']['prompt']);
             $this->assertCount(4, $state['question']['options']);
             $this->assertCount(1, $question->options->where('is_correct', true));
@@ -51,8 +51,8 @@ class CompleteVerseQuizTest extends TestCase
         $this->seed(BibleQuestionSeeder::class);
         $quiz = app(BibleQuiz::class);
         foreach (array_keys(BibleQuiz::LEVELS) as $level) {
-            $ids = BibleQuestion::where('difficulty', $level)->where('ref', 'like', 'VERSE_%')->pluck('id')->all();
-            $this->assertCount(2, $ids);
+            $ids = BibleQuestion::where('difficulty', $level)->whereJsonContains('tags', 'complete-verse')->pluck('id')->all();
+            $this->assertCount(in_array($level, ['easy', 'medium'], true) ? 41 : 80, $ids);
             foreach (BibleQuiz::LENGTHS as $length) {
                 $run = $quiz->create($level, $length);
                 if ($length > 5) {

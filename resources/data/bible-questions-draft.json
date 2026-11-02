@@ -10765,9 +10765,9 @@
       {
         "lang": "es",
         "title": "Lee con atención",
-        "prompt": "En Jonás 2:1 de la Reina-Valera 1909, ¿cómo se describe al animal que tragó a Jonás?",
+        "prompt": "En Jonás 2:1, ¿cómo se describe al animal que tragó a Jonás?",
         "answer_text": "Un gran pez, sin identificar su especie",
-        "message": "La Reina-Valera 1909 sitúa aquí el pasaje del gran pez. El texto no identifica una especie; afirmar una concreta va más allá de su descripción.",
+        "message": "El pasaje habla de un gran pez. El texto no identifica una especie; afirmar una concreta va más allá de su descripción.",
         "hint": "La pregunta pide la descripción del pasaje, no identificar una especie."
       }
     ],
@@ -13649,7 +13649,7 @@
       {
         "lang": "es",
         "title": "¿Quién lo dijo?",
-        "prompt": "En Juan 18:38 de la Reina-Valera 1909, ¿quién pregunta «¿Qué cosa es verdad?»?",
+        "prompt": "En Juan 18:38, ¿quién pregunta «¿Qué cosa es verdad?»?",
         "answer_text": "Poncio Pilato",
         "message": "Es Pilato quien formula la pregunta durante su diálogo con Jesús. Después sale a hablar con los judíos y declara que no encuentra delito en él.",
         "hint": "La pregunta forma parte del interrogatorio de Jesús."
@@ -14033,7 +14033,7 @@
       {
         "lang": "es",
         "title": "Completa el versículo",
-        "prompt": "Completa Juan 3:16 (Reina-Valera 1909): «Porque de tal manera amó Dios al ____, que ha dado á su Hijo unigénito»",
+        "prompt": "Completa Juan 3:16: «Porque de tal manera amó Dios al ____, que ha dado á su Hijo unigénito»",
         "answer_text": "mundo",
         "message": "El texto dice: «Porque de tal manera amó Dios al mundo, que ha dado á su Hijo unigénito». La frase habla del alcance del amor de Dios.",
         "hint": "La palabra señala a quién amó Dios."
@@ -14128,7 +14128,7 @@
       {
         "lang": "es",
         "title": "Completa el versículo",
-        "prompt": "Completa Génesis 1:1 (Reina-Valera 1909): «En el principio crió Dios los cielos y la ____.»",
+        "prompt": "Completa Génesis 1:1: «En el principio crió Dios los cielos y la ____.»",
         "answer_text": "tierra",
         "message": "El texto dice: «En el principio crió Dios los cielos y la tierra». El primer versículo presenta a Dios como creador de los cielos y la tierra.",
         "hint": "Piensa en lo que se menciona junto a los cielos."
@@ -14223,7 +14223,7 @@
       {
         "lang": "es",
         "title": "Completa el versículo",
-        "prompt": "Completa Mateo 5:14 (Reina-Valera 1909): «Vosotros sois la ____ del mundo»",
+        "prompt": "Completa Mateo 5:14: «Vosotros sois la ____ del mundo»",
         "answer_text": "luz",
         "message": "El texto dice: «Vosotros sois la luz del mundo». Jesús usa la imagen de la luz en este versículo. La sal aparece en el versículo anterior; no hay que confundir las dos imágenes.",
         "hint": "Distingue esta imagen de la que aparece en Mateo 5:13."
@@ -14318,7 +14318,7 @@
       {
         "lang": "es",
         "title": "Completa el versículo",
-        "prompt": "Completa Juan 15:5 (Reina-Valera 1909): «Yo soy la ____, vosotros los pámpanos»",
+        "prompt": "Completa Juan 15:5: «Yo soy la ____, vosotros los pámpanos»",
         "answer_text": "vid",
         "message": "El texto dice: «Yo soy la vid, vosotros los pámpanos». Jesús se presenta como la vid y a sus discípulos como los pámpanos, unidos a él para llevar fruto.",
         "hint": "La imagen compara a Jesús con una planta y a los discípulos con sus ramas."
@@ -14413,7 +14413,7 @@
       {
         "lang": "es",
         "title": "Completa el versículo",
-        "prompt": "Completa Juan 1:47 (Reina-Valera 1909): «He aquí un verdadero Israelita, en el cual no hay ____.»",
+        "prompt": "Completa Juan 1:47: «He aquí un verdadero Israelita, en el cual no hay ____.»",
         "answer_text": "engaño",
         "message": "El texto dice: «He aquí un verdadero Israelita, en el cual no hay engaño». Jesús dice estas palabras de Natanael. La descripción señala su sinceridad; el versículo no dice que no tuviera pecado.",
         "hint": "La palabra se relaciona con la sinceridad."
@@ -14508,7 +14508,7 @@
       {
         "lang": "es",
         "title": "Completa el versículo",
-        "prompt": "Completa Mateo 12:20 (Reina-Valera 1909): «La caña cascada no quebrará, y el pábilo que humea no ____»",
+        "prompt": "Completa Mateo 12:20: «La caña cascada no quebrará, y el pábilo que humea no ____»",
         "answer_text": "apagará",
         "message": "El texto dice: «La caña cascada no quebrará, y el pábilo que humea no apagará». El pasaje presenta dos acciones que no hará: quebrar la caña cascada y apagar el pábilo que humea.",
         "hint": "Observa el paralelismo entre la caña dañada y la llama débil."
@@ -14603,7 +14603,7 @@
       {
         "lang": "es",
         "title": "Completa el versículo",
-        "prompt": "Completa Génesis 49:10 (Reina-Valera 1909): «No será quitado el ____ de Judá»",
+        "prompt": "Completa Génesis 49:10: «No será quitado el ____ de Judá»",
         "answer_text": "cetro",
         "message": "El texto dice: «No será quitado el cetro de Judá». La palabra empleada es cetro, un símbolo de autoridad. No se debe sustituir por otro objeto de forma parecida.",
         "hint": "Se trata de un símbolo de autoridad real."
@@ -14698,7 +14698,7 @@
       {
         "lang": "es",
         "title": "Completa el versículo",
-        "prompt": "Completa Hechos 24:16 (Reina-Valera 1909): «Y por esto, procuro yo tener siempre ____ sin remordimiento acerca de Dios y acerca de los hombres.»",
+        "prompt": "Completa Hechos 24:16: «Y por esto, procuro yo tener siempre ____ sin remordimiento acerca de Dios y acerca de los hombres.»",
         "answer_text": "conciencia",
         "message": "El texto dice: «Y por esto, procuro yo tener siempre conciencia sin remordimiento acerca de Dios y acerca de los hombres». Pablo habla de su conciencia durante su defensa ante Félix. La palabra identifica su responsabilidad moral delante de Dios y de los hombres.",
         "hint": "Se refiere al juicio moral sobre sus propios actos."
@@ -15513,7 +15513,7 @@
       {
         "lang": "es",
         "title": "Relaciona las parejas",
-        "prompt": "Relaciona cada imagen de Jesús con la expresión que la acompaña en Juan (Reina-Valera 1909).",
+        "prompt": "Relaciona cada imagen de Jesús con la expresión que la acompaña en Juan.",
         "answer_text": "Pan de vida ↔ El que á mí viene, nunca tendrá hambre · Luz del mundo ↔ El que me sigue, no andará en tinieblas · Buen pastor ↔ Su vida da por las ovejas · Resurrección y vida ↔ El que cree en mí, aunque esté muerto, vivirá",
         "message": "Cada continuación pertenece a una declaración concreta de Jesús. Las imágenes del pan, la luz, el pastor y la resurrección aparecen en los versículos citados.",
         "hint": "Lee cada elemento antes de elegir. Cada alternativa se utiliza una sola vez."

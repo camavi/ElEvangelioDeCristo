@@ -33,9 +33,9 @@ class OrderingQuizTest extends TestCase
         $this->seed(BibleQuestionSeeder::class);
         $quiz = app(BibleQuiz::class);
         $questions = BibleQuestion::where('qtype', 'ordering')->with(['translations', 'options'])->get();
-        $this->assertCount(8, $questions);
+        $this->assertCount(42, $questions);
         foreach (array_keys(BibleQuiz::LEVELS) as $level) {
-            $this->assertCount(2, $questions->where('difficulty', $level));
+            $this->assertCount(in_array($level, ['easy', 'medium'], true) ? 11 : 10, $questions->where('difficulty', $level));
             foreach (BibleQuiz::LENGTHS as $length) {
                 $run = $quiz->create($level, $length);
                 if ($length > 5) {

@@ -5,18 +5,24 @@ namespace App\Http\Controllers;
 use App\BibleQuiz;
 use App\Models\BibleQuestion;
 use App\Models\QuizAttempt;
+use App\QuizLearning;
 use App\ResultShare;
 use Illuminate\Contracts\View\View;
 use Illuminate\Database\QueryException;
 use Illuminate\Http\JsonResponse;
+use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
 use Illuminate\Support\Str;
 use Illuminate\Validation\Rule;
+use Illuminate\Validation\ValidationException;
 
 class BibleQuizController extends Controller
 {
-    public function index(BibleQuiz $quiz): View
+    public function index(Request $request, BibleQuiz $quiz): View|RedirectResponse
     {
+        if ($request->filled('repaso') && ! $request->routeIs('account.practice')) {
+            return redirect()->route('account.practice', ['repaso' => $request->input('repaso')]);
+        }
         $ready = true;
         $previewDrafts = false;
         try {
@@ -28,13 +34,20 @@ class BibleQuizController extends Controller
             $ready = false;
         }
 
-        return view('quiz', ['available' => $available, 'ready' => $ready, 'levels' => BibleQuiz::LEVELS, 'lengths' => BibleQuiz::LENGTHS, 'previewDrafts' => $previewDrafts]);
+        $practice = null;
+        if ($request->filled('repaso')) {
+            abort_unless($request->user()?->hasVerifiedEmail(), 403);
+            $data = $request->validate(['repaso' => ['required', Rule::in(array_keys(BibleQuiz::LEVELS))]]);
+            $practice = ['difficulty' => $data['repaso'], 'count' => min(20, count($this->practiceQuestions($request, $data['repaso'])))];
+        }
+
+        return view('quiz', ['available' => $available, 'ready' => $ready, 'levels' => BibleQuiz::LEVELS, 'lengths' => BibleQuiz::LENGTHS, 'previewDrafts' => $previewDrafts, 'practice' => $practice]);
     }
 
     public function review(): View
     {
         abort_unless(app()->environment('local'), 404);
-        $questions = BibleQuestion::where(fn ($query) => $query->where('review_status', 'pending')->orWhere('ref', 'like', 'DRAFT_%')->orWhere('ref', 'like', 'DETAIL_%')->orWhere('ref', 'like', 'WHOAMI_%')->orWhere('ref', 'like', 'ORDER_%')->orWhere('ref', 'like', 'SPEAKER_%')->orWhere('ref', 'like', 'VERSE_%')->orWhere('ref', 'like', 'MATCH_%')->orWhere('ref', 'like', 'ODD_%')->orWhere('ref', 'like', 'WHERE_%')->orWhere('ref', 'like', 'MULTI_%'))->with(['translations', 'options'])->orderBy('difficulty')->orderBy('ref')->get();
+        $questions = BibleQuestion::where(fn ($query) => $query->where('review_status', 'pending')->orWhere('ref', 'like', 'DRAFT_%')->orWhere('ref', 'like', 'DETAIL_%')->orWhere('ref', 'like', 'WHOAMI_%')->orWhere('ref', 'like', 'ORDER_%')->orWhere('ref', 'like', 'SPEAKER_%')->orWhere('ref', 'like', 'VERSE_%')->orWhere('ref', 'like', 'MATCH_%')->orWhere('ref', 'like', 'ODD_%')->orWhere('ref', 'like', 'WHERE_%')->orWhere('ref', 'like', 'MULTI_%')->orWhere('ref', 'like', 'EXPAND_%')->orWhere('ref', 'like', 'GROW_%'))->with(['translations', 'options'])->orderBy('difficulty')->orderBy('ref')->get();
 
         return view('quiz-review', ['questions' => $questions, 'levels' => BibleQuiz::LEVELS]);
     }
@@ -46,9 +59,18 @@ class BibleQuizController extends Controller
             $challenge = QuizAttempt::where('challenge_uuid', $data['challenge'])->whereNotNull('question_snapshot')->firstOrFail();
             $run = $quiz->challengeRun($challenge->question_snapshot, $challenge->difficulty);
             $run['challenge'] = ['name' => $challenge->challenge_name, 'score' => $challenge->score];
+        } elseif ($request->input('mode') === 'practice') {
+            abort_unless($request->user()?->hasVerifiedEmail(), 403);
+            $data = $request->validate(['difficulty' => ['required', Rule::in(array_keys(BibleQuiz::LEVELS))]]);
+            $snapshot = array_slice($this->practiceQuestions($request, $data['difficulty']), 0, 20, true);
+            if ($snapshot === []) {
+                throw ValidationException::withMessages(['difficulty' => 'No tienes preguntas pendientes de repaso en este nivel.']);
+            }
+            $run = $quiz->challengeRun($snapshot, $data['difficulty']);
+            $run['practice'] = true;
         } else {
             $data = $request->validate(['difficulty' => ['required', Rule::in(array_keys(BibleQuiz::LEVELS))], 'length' => ['required', 'integer', Rule::in(BibleQuiz::LENGTHS)]]);
-            $run = $quiz->create($data['difficulty'], (int) $data['length']);
+            $run = $quiz->create($data['difficulty'], (int) $data['length'], app(QuizLearning::class)->seen($request));
         }
         $run['user_id'] = $request->user()?->hasVerifiedEmail() ? $request->user()->id : null;
         $run['started_at'] = now()->toIso8601String();
@@ -119,6 +141,16 @@ class BibleQuizController extends Controller
 
     private function json(array $data): JsonResponse
     {
+        if (isset($data['question']['prompt'])) {
+            app(QuizLearning::class)->remember(request(), $data['question']['prompt']);
+        }
+
         return response()->json($data)->header('Cache-Control', 'no-store, private');
+    }
+
+    private function practiceQuestions(Request $request, string $difficulty): array
+    {
+        return collect(app(QuizLearning::class)->progress($request->user())['pending'])->where('difficulty', $difficulty)
+            ->pluck('question')->keyBy('id')->all();
     }
 }

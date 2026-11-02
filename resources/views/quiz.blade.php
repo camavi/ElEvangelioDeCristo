@@ -1,4 +1,7 @@
 @extends('layout')
+@if($practice ?? null)
+@section('private_page', '1')
+@endif
 @section('title', 'Preguntas bíblicas · Un reto para tu fe · El Evangelio de Cristo')
 @section('description', 'Descubre cuánto conoces de la Biblia con preguntas, pistas y respuestas explicadas. Elige tu nivel y juega a tu ritmo.')
 @isset($challenge)
@@ -9,7 +12,7 @@
 @push('scripts')<script src="{{ asset('js/quiz-multiple.js') }}" defer></script><script src="{{ asset('js/quiz-matching.js') }}" defer></script><script src="{{ asset('js/quiz-ordering.js') }}" defer></script><script src="{{ asset('js/quiz.js') }}" defer></script>@endpush
 @section('content')
 <section class="quiz-hero"><div class="container"><a class="quiz-kicker" href="{{ route('studies') }}">LA PALABRA, UN DESCUBRIMIENTO CADA DÍA</a><h1>¿Cuánto conoces<br>de la <em>Biblia?</em></h1><p>Despierta tu curiosidad. Pon a prueba lo que sabes.<br class="desktop-break"> Y descubre algo nuevo de Dios en cada respuesta.</p><div class="quiz-hero-tags"><span>Sin prisas</span><span>Sin registro</span><span>Con fundamento bíblico</span><span>Personajes y pistas</span></div></div></section>
-<section class="container quiz-workspace" id="bible-quiz" data-start="{{ route('quiz.start') }}" data-base="{{ url('/preguntas-biblicas/partidas') }}" data-available='@json($available)'>
+<section class="container quiz-workspace" id="bible-quiz" data-start="{{ route('quiz.start') }}" data-base="{{ url('/preguntas-biblicas/partidas') }}" data-dashboard="{{ route('dashboard') }}" data-available='@json($available)'>
     <aside class="quiz-home-banner live-invite-banner" aria-labelledby="live-invite-title"><div><p class="eyebrow">✦ Juega en tiempo real con tus amigos</p><h2 id="live-invite-title">Batalla Bíblica en Vivo</h2><p>Una sala, las mismas preguntas y hasta 8 participantes.<br>Invita a tus amigos y descubre quién consigue más aciertos.</p></div><a class="button" href="{{ route('live.index') }}">Crear una batalla <span aria-hidden="true">→</span></a></aside>
     <div class="quiz-alert" role="alert" data-error hidden></div>
     @if($previewDrafts)<p class="quiz-editorial">Vista previa editorial · Incluye preguntas nuevas pendientes de revisión. Estas preguntas todavía no están publicadas. <a href="{{ route('quiz.review') }}">Revisar preguntas →</a></p>@endif
@@ -18,7 +21,12 @@
         <div class="quiz-section-heading"><div><p class="eyebrow">Tu próximo descubrimiento</p><h2>Un reto a tu medida</h2></div><p>Cada respuesta es una oportunidad<br>para volver a Su Palabra.</p></div>
         <form data-settings>
             @csrf
-            @isset($challenge)
+            @if($practice ?? null)
+            <input type="hidden" name="mode" value="practice">
+            <input type="hidden" name="difficulty" value="{{ $practice['difficulty'] }}">
+            <input type="hidden" name="length" value="{{ $practice['count'] }}">
+            <div class="answer-feedback"><p class="eyebrow">Volver también es avanzar</p><h2>Repasa lo que estás descubriendo</h2><p class="lead">{{ $practice['count'] }} preguntas · {{ $levels[$practice['difficulty']] }}</p><p>Vuelve a intentar tus respuestas pendientes, con las mismas preguntas y nuevas oportunidades para aprender.</p><a class="text-link" href="{{ route('dashboard') }}">Volver a mi espacio →</a></div>
+            @elseif(isset($challenge))
             <input type="hidden" name="challenge" value="{{ $challenge->challenge_uuid }}">
             <input type="hidden" name="difficulty" value="{{ $challenge->difficulty }}">
             <input type="hidden" name="length" value="{{ $challenge->question_count }}">
@@ -28,7 +36,7 @@
             @foreach($levels as $value => $label)<label class="level-card level-{{ $value }}"><input type="radio" name="difficulty" value="{{ $value }}" @checked($loop->first)><span class="level-visual" aria-hidden="true">@for($star = 0; $star <= $loop->index; $star++)<span>✦</span>@endfor</span><span class="level-difficulty">{{ ['easy' => 'Fácil', 'medium' => 'Intermedio', 'hard' => 'Difícil', 'ultra' => 'Experto'][$value] }}</span><span class="level-name">{{ $label }}</span><span class="level-caption">{{ ['easy' => 'Comienza con los grandes relatos.', 'medium' => 'Conecta historias y enseñanzas.', 'hard' => 'Explora los detalles de la Palabra.', 'ultra' => 'Atrévete a ir un poco más allá.'][$value] }}</span><span class="level-check" aria-hidden="true">✓</span></label>@endforeach
             </div></fieldset>
             <fieldset class="quiz-fieldset"><legend><span class="step-number">02</span> ¿Cuántas preguntas?</legend><div class="length-grid">@foreach($lengths as $length)<label class="length-card"><input type="radio" name="length" value="{{ $length }}" @checked($loop->first)><strong>{{ $length }}</strong><span>preguntas</span><small>{{ [5 => 'Un momento de inspiración', 10 => 'Una pausa con propósito', 20 => 'Un recorrido por la Biblia', 40 => 'El gran desafío'][$length] }}</small></label>@endforeach</div><p class="quiz-availability" data-availability></p></fieldset>
-            @endisset
+            @endif
             <div class="quiz-launch"><p><span aria-hidden="true">✧</span> No necesitas saberlo todo.<br><strong>Solo tener ganas de descubrir.</strong></p><button class="button quiz-start" type="submit">Comenzar mi reto <span aria-hidden="true">→</span></button></div>
         </form>
     </div>

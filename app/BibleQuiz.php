@@ -33,22 +33,24 @@ class BibleQuiz
         return collect(self::LEVELS)->map(fn (string $label, string $level): int => $this->questions($level)->count())->all();
     }
 
-    public function create(string $difficulty, int $length): array
+    public function create(string $difficulty, int $length, array $seen = []): array
     {
         $pool = $this->questions($difficulty);
+        $learning = app(QuizLearning::class);
+        $exposure = fn (BibleQuestion $question): int => $seen[$learning->fingerprint($question->translations->first()->prompt)] ?? 0;
         $reserved = collect();
         $formats = collect(['who-am-i', 'chronology', 'who-said-it', 'complete-verse', 'matching', 'odd-one-out', 'where-event', 'multi-select', 'true_false'])->shuffle()->all();
         if (in_array($difficulty, ['hard', 'ultra'], true)) {
             array_unshift($formats, 'lectura-atenta');
         }
         foreach ($formats as $format) {
-            $question = $pool->filter(fn (BibleQuestion $question): bool => $format === 'true_false' ? $question->qtype === 'true_false' : in_array($format, $question->tags ?? [], true))->shuffle()->first();
+            $question = $pool->filter(fn (BibleQuestion $question): bool => $format === 'true_false' ? $question->qtype === 'true_false' : in_array($format, $question->tags ?? [], true))->shuffle()->sortBy($exposure)->first();
             if ($question !== null) {
                 $reserved->push($question);
             }
         }
         $reserved = $reserved->unique('id')->take($length);
-        $questions = $pool->whereNotIn('id', $reserved->pluck('id'))->shuffle()->take($length - $reserved->count())->merge($reserved)->shuffle();
+        $questions = $pool->whereNotIn('id', $reserved->pluck('id'))->shuffle()->sortBy($exposure)->take($length - $reserved->count())->merge($reserved)->shuffle();
         if ($questions->count() < $length) {
             throw ValidationException::withMessages(['length' => 'Todavía no hay suficientes preguntas diferentes para esta selección.']);
         }

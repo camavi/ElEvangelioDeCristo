@@ -2,8 +2,10 @@
 
 namespace App\Providers;
 
+use App\Models\User;
 use Illuminate\Cache\RateLimiting\Limit;
 use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Gate;
 use Illuminate\Support\Facades\RateLimiter;
 use Illuminate\Support\Facades\URL;
 use Illuminate\Support\ServiceProvider;
@@ -24,6 +26,7 @@ class AppServiceProvider extends ServiceProvider
      */
     public function boot(): void
     {
+        Gate::define('review-bible-questions', fn (User $user): bool => $user->hasVerifiedEmail() && Str::lower($user->email) === 'ccamavi@gmail.com');
         if ($this->app->environment('production')) {
             URL::forceRootUrl(config('app.url'));
             URL::forceScheme(parse_url(config('app.url'), PHP_URL_SCHEME) ?: 'https');

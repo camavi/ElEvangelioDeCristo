@@ -8,7 +8,8 @@
  const types = { free: 'Escribe tu respuesta', true_false: 'Verdadero o falso', mcq: 'Elige una respuesta', ordering: 'Ordena la historia', matching: 'Relaciona las parejas', multi_select: 'Selecciona todas las respuestas correctas' };
  const available = JSON.parse(root.dataset.available);
  const challenge = settings.elements.challenge?.value;
- const storageKey = `bible-quiz-token${challenge ? ':' + challenge : ''}`;
+ const practice = settings.elements.mode?.value === 'practice';
+ const storageKey = `bible-quiz-token${challenge ? ':' + challenge : practice ? ':practice:' + settings.elements.difficulty.value : ''}`;
  const csrf = settings.querySelector('[name="_token"]').value;
  let token = null;
  let state = null;
@@ -24,6 +25,7 @@
  const text = (name, value) => { $(name).textContent = value || ''; };
  function availability() {
   if (challenge) return;
+  if (practice) { root.querySelector('.quiz-start').disabled = Number(settings.elements.namedItem('length').value) === 0; return; }
   const level = settings.elements.difficulty.value;
   const maximum = available[level] || 0;
   settings.querySelectorAll('[name="length"]').forEach(input => {
@@ -141,6 +143,7 @@
  }
  function results(data) {
   view('results'); saveToken(null);
+  if (practice) text('again', 'Volver a mi espacio →');
   const sharePanel = document.querySelector('[data-result-share]');
   if (sharePanel) sharePanel.dataset.payload = JSON.stringify(data.share || null);
   document.dispatchEvent(new CustomEvent('quiz:result-share', { detail: data.share || null }));
@@ -173,7 +176,7 @@
   }); $('results').focus();
  }
  settings.addEventListener('submit', event => { event.preventDefault(); action(async () => {
-  const values = new FormData(settings); const data = await api(root.dataset.start, { difficulty: values.get('difficulty'), length: Number(values.get('length')), ...(challenge ? { challenge } : {}) });
+  const values = new FormData(settings); const data = await api(root.dataset.start, { difficulty: values.get('difficulty'), length: Number(values.get('length')), ...(challenge ? { challenge } : {}), ...(practice ? { mode: 'practice' } : {}) });
   token = data.token; saveToken(token); render(data);
  }); });
  $('answer-form').addEventListener('submit', event => { event.preventDefault(); const values = new FormData($('answer-form')); action(async () => {
@@ -182,7 +185,7 @@
  $('next').addEventListener('click', () => action(async () => { render(await api(`${root.dataset.base}/${token}/siguiente`, { question_id: state.question.id })); }));
  $('hint-button').addEventListener('click', () => { if (state?.question.format === 'who_am_i') { clueCursor = Math.min(clueCursor + 1, state.question.clues.length); revealClues(); return; } $('hint').hidden = !$('hint').hidden; $('hint-button').setAttribute('aria-expanded', String(!$('hint').hidden)); });
  $('exit').addEventListener('click', () => { if (confirm('¿Quieres dejar este reto y elegir uno nuevo?')) { token = null; state = null; saveToken(null); view('setup'); (settings.querySelector('[name="difficulty"]:checked') || settings.querySelector('button')).focus(); } });
- $('again').addEventListener('click', () => { token = null; state = null; error(''); view('setup'); (settings.querySelector('[name="difficulty"]:checked') || settings.querySelector('button')).focus(); });
+ $('again').addEventListener('click', () => { if (practice) { window.location.assign(root.dataset.dashboard); return; } token = null; state = null; error(''); view('setup'); (settings.querySelector('[name="difficulty"]:checked') || settings.querySelector('button')).focus(); });
  let saved; try { saved = sessionStorage.getItem(storageKey); } catch {}
  if (saved) action(async () => { token = saved; render(await api(`${root.dataset.base}/${token}`), false); });
 })();

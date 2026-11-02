@@ -4,6 +4,7 @@ namespace App\Http\Controllers;
 
 use App\AccountPasswordRules;
 use App\BibleQuiz;
+use App\QuizLearning;
 use App\SavedContent;
 use Illuminate\Contracts\View\View;
 use Illuminate\Http\RedirectResponse;
@@ -28,7 +29,9 @@ class AccountController extends Controller
         $recent = $user->quizAttempts()->orderByDesc('completed_at')->orderByDesc('id')->limit(5)->get();
         $saved = $user->savedResources()->latest('id')->limit(4)->get()->map(fn ($item): array => ['saved' => $item, 'content' => $content->resolve($item->resource_type, $item->resource_key)]);
 
-        return view('account.dashboard', ['stats' => $stats, 'perLevel' => $perLevel, 'recent' => $recent, 'saved' => $saved, 'levels' => BibleQuiz::LEVELS]);
+        $learning = app(QuizLearning::class)->progress($user);
+
+        return view('account.dashboard', ['stats' => $stats, 'perLevel' => $perLevel, 'recent' => $recent, 'saved' => $saved, 'levels' => BibleQuiz::LEVELS, 'learning' => $learning, 'formats' => QuizLearning::FORMATS]);
     }
 
     public function profile(Request $request): RedirectResponse

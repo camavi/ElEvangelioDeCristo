@@ -6,6 +6,7 @@ use App\BibleQuiz;
 use App\LiveQuiz;
 use App\Models\LiveQuizRoom;
 use App\Models\User;
+use App\QuizLearning;
 use Illuminate\Contracts\View\View;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\RedirectResponse;
@@ -37,7 +38,7 @@ class LiveQuizController extends Controller
     {
         $data = $request->validate(['name' => ['required', 'string', 'max:40'], 'difficulty' => ['required', Rule::in(array_keys(BibleQuiz::LEVELS))],
             'length' => ['required', 'integer', Rule::in(BibleQuiz::LENGTHS)], 'capacity' => ['required', 'integer', 'between:2,8'], 'seconds' => ['required', 'integer', Rule::in([15, 30, 45, 60])]]);
-        $run = $quiz->create($data['difficulty'], (int) $data['length']);
+        $run = $quiz->create($data['difficulty'], (int) $data['length'], app(QuizLearning::class)->seen($request));
         $member = (string) Str::uuid();
         $room = DB::transaction(function () use ($request, $data, $run, $member): LiveQuizRoom {
             User::whereKey($request->user()->id)->lockForUpdate()->firstOrFail();
@@ -142,6 +143,10 @@ class LiveQuizController extends Controller
 
     private function json(array $state): JsonResponse
     {
+        if (isset($state['question']['prompt'])) {
+            app(QuizLearning::class)->remember(request(), $state['question']['prompt']);
+        }
+
         return response()->json($state)->header('Cache-Control', 'no-store, private')->header('X-Robots-Tag', 'noindex, nofollow');
     }
 }

@@ -6,6 +6,8 @@ use App\Http\Controllers\Auth\EmailVerificationController;
 use App\Http\Controllers\Auth\PasswordRecoveryController;
 use App\Http\Controllers\Auth\RegistrationController;
 use App\Http\Controllers\Auth\SessionController;
+use App\Http\Controllers\BibleQuizController;
+use App\Http\Controllers\QuestionReviewController;
 use App\Http\Controllers\QuizChallengeController;
 use Illuminate\Support\Facades\Route;
 
@@ -27,6 +29,9 @@ Route::middleware('account.private')->group(function (): void {
         Route::post('/verificar-correo', [EmailVerificationController::class, 'resend'])->middleware('throttle:1,1,verify-resend')->name('verification.send');
         Route::middleware('verified')->group(function (): void {
             Route::get('/mi-espacio', [AccountController::class, 'show'])->name('dashboard');
+            Route::get('/mi-espacio/preguntas', [QuestionReviewController::class, 'index'])->middleware('can:review-bible-questions')->name('account.questions');
+            Route::patch('/mi-espacio/preguntas/{question}', [QuestionReviewController::class, 'update'])->whereNumber('question')->middleware(['can:review-bible-questions', 'throttle:60,1'])->block()->name('account.questions.update');
+            Route::get('/mi-espacio/repaso', [BibleQuizController::class, 'index'])->name('account.practice');
             Route::post('/mi-espacio/retos/{attempt}/compartir', [QuizChallengeController::class, 'store'])->whereNumber('attempt')->middleware('throttle:10,1,challenge-create')->name('account.challenge');
             Route::get('/mi-espacio/retos', [AccountActivityController::class, 'attempts'])->name('account.attempts');
             Route::get('/mi-espacio/retos/{attempt}', [AccountActivityController::class, 'attempt'])->whereNumber('attempt')->name('account.attempt');

@@ -50,8 +50,8 @@ class WhoSaidItQuizTest extends TestCase
         $this->seed(BibleQuestionSeeder::class);
         $quiz = app(BibleQuiz::class);
         foreach (array_keys(BibleQuiz::LEVELS) as $level) {
-            $ids = BibleQuestion::where('difficulty', $level)->where('ref', 'like', 'SPEAKER_%')->pluck('id')->all();
-            $this->assertCount(2, $ids);
+            $ids = BibleQuestion::where('difficulty', $level)->whereJsonContains('tags', 'who-said-it')->pluck('id')->all();
+            $this->assertCount(in_array($level, ['easy', 'medium'], true) ? 11 : 10, $ids);
             foreach (BibleQuiz::LENGTHS as $length) {
                 $run = $quiz->create($level, $length);
                 if ($length > 5) {

@@ -2,6 +2,7 @@
 
 namespace Database\Seeders;
 
+use App\BibleQuestionReview;
 use App\Models\BibleQuestion;
 use Illuminate\Database\Seeder;
 use Illuminate\Support\Facades\DB;
@@ -15,7 +16,9 @@ class BibleQuestionSeeder extends Seeder
     {
         $items = json_decode(file_get_contents(resource_path('data/bible-questions.json')), true, flags: JSON_THROW_ON_ERROR);
         $drafts = json_decode(file_get_contents(resource_path('data/bible-questions-draft.json')), true, flags: JSON_THROW_ON_ERROR);
-        $items = array_merge($items, $drafts);
+        $expansion = json_decode(file_get_contents(resource_path('data/bible-questions-expansion.json')), true, flags: JSON_THROW_ON_ERROR);
+        $growth = json_decode(file_get_contents(resource_path('data/bible-questions-growth.json')), true, flags: JSON_THROW_ON_ERROR);
+        $items = array_merge($items, $drafts, $expansion, $growth);
         if (! is_array($items) || $items === [] || count($items) !== count(array_unique(array_column($items, 'ref')))) {
             throw new RuntimeException('Question data is empty or has duplicate references.');
         }
@@ -80,6 +83,7 @@ class BibleQuestionSeeder extends Seeder
                         default => $item['bible_free_answers'] ?? [],
                     },
                     'tags' => array_values(array_unique($item['bible_tags'] ?? [])),
+                    'editorial_content_hash' => app(BibleQuestionReview::class)->importHash($item),
                 ]);
                 foreach ($item['bible_question_translations'] as $translation) {
                     $question->translations()->updateOrCreate(['lang' => $translation['lang']], collect($translation)->only(['title', 'prompt', 'answer_text', 'message', 'hint'])->all());

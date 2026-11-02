@@ -31,7 +31,7 @@ class MultipleSelectionQuizTest extends TestCase
     {
         $this->seed(BibleQuestionSeeder::class);
         $quiz = app(BibleQuiz::class);
-        $questions = BibleQuestion::where('qtype', 'multi_select')->with(['translations', 'options'])->get();
+        $questions = BibleQuestion::where('qtype', 'multi_select')->where('ref', 'like', 'MULTI_%')->with(['translations', 'options'])->get();
         $expectedKeys = ['MULTI_EASY_001' => ['A', 'C'], 'MULTI_EASY_002' => ['B', 'D'], 'MULTI_MEDIUM_001' => ['A', 'C', 'D'], 'MULTI_MEDIUM_002' => ['A', 'B'], 'MULTI_HARD_001' => ['B', 'C', 'D'], 'MULTI_HARD_002' => ['A', 'C'], 'MULTI_ULTRA_001' => ['A', 'B'], 'MULTI_ULTRA_002' => ['A', 'C']];
         $this->assertCount(8, $questions);
         foreach (array_keys(BibleQuiz::LEVELS) as $level) {

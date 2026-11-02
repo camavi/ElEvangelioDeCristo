@@ -4,6 +4,7 @@
   create(container, initialOptions) {
    const options = initialOptions.map(option => ({ ...option }));
    let locked = false;
+   let moving = false;
    const group = document.createElement('fieldset'); group.className = 'ordering-control';
    const legend = document.createElement('legend'); legend.textContent = 'Del primero al último';
    const note = document.createElement('p'); note.className = 'ordering-note'; note.textContent = 'Usa las flechas para ordenar los cuatro acontecimientos. Un punto si toda la secuencia es correcta.';
@@ -23,13 +24,30 @@
       button.setAttribute('aria-label', `${direction === -1 ? 'Subir' : 'Bajar'}: ${option.text}`);
       button.disabled = locked || index + direction < 0 || index + direction >= options.length;
       button.addEventListener('click', () => {
-       if (locked) return;
+       if (locked || moving) return;
        const next = index + direction;
        if (next < 0 || next >= options.length) return;
+       const positions = new Map(options.map((entry, position) => [entry.key, list.children[position].getBoundingClientRect().top]));
        [options[index], options[next]] = [options[next], options[index]];
        draw(); status.textContent = `${option.text}. Posición ${next + 1} de ${options.length}.`;
        const buttons = Array.from(list.children[next].querySelectorAll('button'));
-       (buttons.find(candidate => candidate.textContent === button.textContent && !candidate.disabled) || buttons.find(candidate => !candidate.disabled))?.focus();
+       (buttons.find(candidate => candidate.textContent === button.textContent && !candidate.disabled) || buttons.find(candidate => !candidate.disabled))?.focus({ preventScroll: true });
+       if (window.matchMedia?.('(prefers-reduced-motion: reduce)').matches || !list.children[next].animate) return;
+       moving = true;
+       const animations = [];
+       options.forEach((entry, position) => {
+        const row = list.children[position];
+        const distance = positions.get(entry.key) - row.getBoundingClientRect().top;
+        if (!distance) return;
+        const highlighted = entry.key === option.key;
+        if (highlighted) row.classList.add('ordering-moving');
+        const animation = row.animate([
+         { transform: `translateY(${distance}px)`, backgroundColor: highlighted ? '#f0e3c9' : '#fffdf9' },
+         { transform: 'translateY(0)', backgroundColor: '#fffdf9' }
+        ], { duration: 480, easing: 'cubic-bezier(.22, 1, .36, 1)' });
+        animations.push(animation.finished.finally(() => row.classList.remove('ordering-moving')));
+       });
+       Promise.allSettled(animations).then(() => { moving = false; });
       });
       actions.append(button);
      });
