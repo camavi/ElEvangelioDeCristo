@@ -4,6 +4,7 @@ namespace App\Http\Controllers;
 
 use App\BibleQuiz;
 use App\Models\BibleQuestion;
+use App\Models\QuizAttempt;
 use Illuminate\Contracts\View\View;
 use Illuminate\Database\QueryException;
 use Illuminate\Http\JsonResponse;
@@ -39,8 +40,15 @@ class BibleQuizController extends Controller
 
     public function start(Request $request, BibleQuiz $quiz): JsonResponse
     {
-        $data = $request->validate(['difficulty' => ['required', Rule::in(array_keys(BibleQuiz::LEVELS))], 'length' => ['required', 'integer', Rule::in(BibleQuiz::LENGTHS)]]);
-        $run = $quiz->create($data['difficulty'], (int) $data['length']);
+        if ($request->filled('challenge')) {
+            $data = $request->validate(['challenge' => ['required', 'uuid']]);
+            $challenge = QuizAttempt::where('challenge_uuid', $data['challenge'])->whereNotNull('question_snapshot')->firstOrFail();
+            $run = $quiz->challengeRun($challenge->question_snapshot, $challenge->difficulty);
+            $run['challenge'] = ['name' => $challenge->challenge_name, 'score' => $challenge->score];
+        } else {
+            $data = $request->validate(['difficulty' => ['required', Rule::in(array_keys(BibleQuiz::LEVELS))], 'length' => ['required', 'integer', Rule::in(BibleQuiz::LENGTHS)]]);
+            $run = $quiz->create($data['difficulty'], (int) $data['length']);
+        }
         $run['user_id'] = $request->user()?->hasVerifiedEmail() ? $request->user()->id : null;
         $run['started_at'] = now()->toIso8601String();
         $token = (string) Str::uuid();
@@ -76,7 +84,7 @@ class BibleQuizController extends Controller
         if ($state['finished'] && ($run['user_id'] ?? null) !== null && $request->user()?->hasVerifiedEmail()) {
             $attempt = $request->user()->quizAttempts()->firstOrCreate(['run_uuid' => $token], [
                 'difficulty' => $run['difficulty'], 'question_count' => $state['total'], 'score' => $state['score'],
-                'answers' => $state['review'], 'started_at' => $run['started_at'], 'completed_at' => now(),
+                'challenge_opponent' => $run['challenge'] ?? null, 'question_snapshot' => $run['snapshot'] ?? null, 'answers' => $state['review'], 'started_at' => $run['started_at'], 'completed_at' => now(),
             ]);
             $run['attempt_id'] = $attempt->id;
         }
@@ -99,6 +107,7 @@ class BibleQuizController extends Controller
     {
         $state = $quiz->state($run);
         if ($state['finished']) {
+            $state['challenge'] = $run['challenge'] ?? null;
             $state['history_saved'] = isset($run['attempt_id']);
             $state['history_url'] = isset($run['attempt_id']) ? route('account.attempt', $run['attempt_id']) : null;
         }

@@ -3,6 +3,7 @@
 use App\Http\Controllers\BibleQuizController;
 use App\Http\Controllers\MailDiagnosticsController;
 use App\Http\Controllers\MusicController;
+use App\Http\Controllers\QuizChallengeController;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Route;
 
@@ -24,6 +25,8 @@ Route::get('/alabanzas', [MusicController::class, 'index'])->name('music');
 Route::permanentRedirect('/listPraise', '/alabanzas');
 Route::get('/praise/{id}/{slug?}', [MusicController::class, 'show'])->whereNumber('id')->name('praise');
 Route::view('/nosotros', 'about')->name('about');
+
+Route::get('/reto/{challenge}', [QuizChallengeController::class, 'show'])->whereUuid('challenge')->name('quiz.challenge');
 
 Route::get('/preguntas-biblicas', [BibleQuizController::class, 'index'])->name('quiz');
 Route::permanentRedirect('/question', '/preguntas-biblicas');

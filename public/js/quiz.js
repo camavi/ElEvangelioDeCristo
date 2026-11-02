@@ -7,15 +7,18 @@
  const levels = { easy: 'Primeros pasos', medium: 'En el camino', hard: 'Raíces profundas', ultra: 'Gran desafío' };
  const types = { free: 'Escribe tu respuesta', true_false: 'Verdadero o falso', mcq: 'Elige una respuesta' };
  const available = JSON.parse(root.dataset.available);
+ const challenge = settings.elements.challenge?.value;
+ const storageKey = `bible-quiz-token${challenge ? ':' + challenge : ''}`;
  const csrf = settings.querySelector('[name="_token"]').value;
  let token = null;
  let state = null;
  let busy = false;
- const saveToken = value => { try { value ? sessionStorage.setItem('bible-quiz-token', value) : sessionStorage.removeItem('bible-quiz-token'); } catch {} };
+ const saveToken = value => { try { value ? sessionStorage.setItem(storageKey, value) : sessionStorage.removeItem(storageKey); } catch {} };
  const error = message => { $('error').textContent = message; $('error').hidden = !message; };
  const view = name => ['setup', 'game', 'results'].forEach(panel => { $(panel).hidden = name !== panel; });
  const text = (name, value) => { $(name).textContent = value || ''; };
  function availability() {
+  if (challenge) return;
   const level = settings.elements.difficulty.value;
   const maximum = available[level] || 0;
   settings.querySelectorAll('[name="length"]').forEach(input => {
@@ -106,11 +109,20 @@
   const percentage = Math.round(data.score / data.total * 100);
   text('result-title', percentage === 100 ? '¡Un reto lleno de descubrimientos!' : percentage >= 60 ? '¡Tu fe sigue echando raíces!' : 'Cada descubrimiento es un nuevo comienzo.');
   text('result-score', `${data.score}/${data.total}`); text('result-subtitle', `${percentage}% de aciertos · ${levels[data.difficulty]}. Sigue leyendo, preguntando y creciendo.`);
+  if (data.challenge) {
+   const difference = data.score - data.challenge.score;
+   text('result-title', difference > 0 ? '¡Has superado el reto!' : difference === 0 ? '¡Un empate lleno de descubrimientos!' : '¡Gracias por aceptar el reto!');
+   text('result-subtitle', `Tú: ${data.score}/${data.total} · ${data.challenge.name}: ${data.challenge.score}/${data.total}. Cada respuesta nos acerca a Su Palabra.`);
+  }
   $('ring').style.setProperty('--result', `${percentage}%`);
   const history = $('history-note');
   history.replaceChildren();
+  const challengeLink = $('challenge-link');
+  challengeLink.hidden = !(data.history_saved && data.history_url);
+  challengeLink.removeAttribute('href');
+  if (!challengeLink.hidden) challengeLink.href = `${data.history_url}#retar-amigo`;
   if (data.history_saved && data.history_url) {
-   const link = node('a', 'Ver este resultado en mi espacio →'); link.href = data.history_url; link.className = 'text-link';
+   const link = node('a', 'Ver mi resultado →'); link.href = data.history_url; link.className = 'text-link';
    history.append(node('span', 'Tu resultado se ha guardado. '), link);
   } else {
    history.textContent = 'Los resultados se guardan en los retos que empiezas con una cuenta verificada y la sesión iniciada.';
@@ -123,7 +135,7 @@
   }); $('results').focus();
  }
  settings.addEventListener('submit', event => { event.preventDefault(); action(async () => {
-  const values = new FormData(settings); const data = await api(root.dataset.start, { difficulty: values.get('difficulty'), length: Number(values.get('length')) });
+  const values = new FormData(settings); const data = await api(root.dataset.start, { difficulty: values.get('difficulty'), length: Number(values.get('length')), ...(challenge ? { challenge } : {}) });
   token = data.token; saveToken(token); render(data);
  }); });
  $('answer-form').addEventListener('submit', event => { event.preventDefault(); action(async () => {
@@ -131,8 +143,8 @@
  }); });
  $('next').addEventListener('click', () => action(async () => { render(await api(`${root.dataset.base}/${token}/siguiente`, { question_id: state.question.id })); }));
  $('hint-button').addEventListener('click', () => { $('hint').hidden = !$('hint').hidden; $('hint-button').setAttribute('aria-expanded', String(!$('hint').hidden)); });
- $('exit').addEventListener('click', () => { if (confirm('¿Quieres dejar este reto y elegir uno nuevo?')) { token = null; state = null; saveToken(null); view('setup'); settings.querySelector('[name="difficulty"]:checked').focus(); } });
- $('again').addEventListener('click', () => { token = null; state = null; error(''); view('setup'); settings.querySelector('[name="difficulty"]:checked').focus(); });
- let saved; try { saved = sessionStorage.getItem('bible-quiz-token'); } catch {}
+ $('exit').addEventListener('click', () => { if (confirm('¿Quieres dejar este reto y elegir uno nuevo?')) { token = null; state = null; saveToken(null); view('setup'); (settings.querySelector('[name="difficulty"]:checked') || settings.querySelector('button')).focus(); } });
+ $('again').addEventListener('click', () => { token = null; state = null; error(''); view('setup'); (settings.querySelector('[name="difficulty"]:checked') || settings.querySelector('button')).focus(); });
+ let saved; try { saved = sessionStorage.getItem(storageKey); } catch {}
  if (saved) action(async () => { token = saved; render(await api(`${root.dataset.base}/${token}`), false); });
 })();

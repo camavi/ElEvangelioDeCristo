@@ -3,6 +3,8 @@
 namespace App;
 
 use App\Models\BibleQuestion;
+use App\Models\BibleQuestionOption;
+use App\Models\BibleQuestionTranslation;
 use Illuminate\Support\Collection;
 use Illuminate\Support\Str;
 use Illuminate\Validation\ValidationException;
@@ -38,8 +40,27 @@ class BibleQuiz
             throw ValidationException::withMessages(['length' => 'Todavía no hay suficientes preguntas diferentes para esta selección.']);
         }
 
-        return ['ids' => $questions->pluck('id')->all(), 'difficulty' => $difficulty, 'cursor' => 0, 'answers' => [], 'expires' => now()->addHours(2)->timestamp,
+        return ['snapshot' => $questions->keyBy('id')->toArray(), 'ids' => $questions->pluck('id')->all(), 'difficulty' => $difficulty, 'cursor' => 0, 'answers' => [], 'expires' => now()->addHours(2)->timestamp,
             'option_orders' => $questions->mapWithKeys(fn (BibleQuestion $question): array => [$question->id => $question->options->pluck('option_key')->shuffle()->all()])->all()];
+    }
+
+    public function challengeRun(array $snapshot, string $difficulty): array
+    {
+        return ['snapshot' => $snapshot, 'ids' => collect(array_keys($snapshot))->map(fn ($id): int => (int) $id)->shuffle()->all(), 'difficulty' => $difficulty, 'cursor' => 0, 'answers' => [], 'expires' => now()->addHours(2)->timestamp,
+            'option_orders' => collect($snapshot)->map(fn (array $question): array => collect($question['options'])->pluck('option_key')->shuffle()->all())->all()];
+    }
+
+    private function question(array $run, int $id): BibleQuestion
+    {
+        if (! isset($run['snapshot'][$id])) {
+            return BibleQuestion::with(['translations', 'options'])->findOrFail($id);
+        }
+        $data = $run['snapshot'][$id];
+        $question = (new BibleQuestion)->forceFill(collect($data)->except(['translations', 'options'])->all());
+        $question->setRelation('translations', (new BibleQuestionTranslation)->newCollection(array_map(fn (array $row): BibleQuestionTranslation => (new BibleQuestionTranslation)->forceFill($row), $data['translations'])));
+        $question->setRelation('options', (new BibleQuestionOption)->newCollection(array_map(fn (array $row): BibleQuestionOption => (new BibleQuestionOption)->forceFill($row), $data['options'])));
+
+        return $question;
     }
 
     public function state(array $run): array
@@ -49,7 +70,7 @@ class BibleQuiz
         if ($run['cursor'] >= $total) {
             return ['finished' => true, 'total' => $total, 'score' => $score, 'difficulty' => $run['difficulty'], 'review' => array_values($run['answers'])];
         }
-        $question = BibleQuestion::with(['translations', 'options'])->findOrFail($run['ids'][$run['cursor']]);
+        $question = $this->question($run, $run['ids'][$run['cursor']]);
         $translation = $question->translations->firstWhere('lang', 'es');
         $options = collect($run['option_orders'][$question->id])->map(function (string $key) use ($question): array {
             $option = $question->options->firstWhere('option_key', $key);
@@ -70,7 +91,7 @@ class BibleQuiz
         if (isset($run['answers'][$questionId])) {
             return $run;
         }
-        $question = BibleQuestion::with(['translations', 'options'])->findOrFail($questionId);
+        $question = $this->question($run, $questionId);
         $translation = $question->translations->firstWhere('lang', 'es');
         $answer = trim($answer);
         if ($question->qtype === 'free') {

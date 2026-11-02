@@ -12,11 +12,13 @@ class QuizAttempt extends Model
 
     protected $table = 'eedc_quiz_attempts';
 
+    protected $hidden = ['question_snapshot', 'answers'];
+
     protected $guarded = ['id'];
 
     protected function casts(): array
     {
-        return ['answers' => 'array', 'score' => 'integer', 'question_count' => 'integer', 'started_at' => 'datetime', 'completed_at' => 'datetime'];
+        return ['challenge_opponent' => 'array', 'question_snapshot' => 'array', 'answers' => 'array', 'score' => 'integer', 'question_count' => 'integer', 'started_at' => 'datetime', 'completed_at' => 'datetime'];
     }
 
     public function user(): BelongsTo
