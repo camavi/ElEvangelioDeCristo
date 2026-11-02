@@ -4,7 +4,8 @@
  if (!root) return;
  const $ = name => root.querySelector(`[data-live-${name}]`);
  const csrf = root.querySelector('[name="_token"]').value;
- let state, roundKey, offset = 0, busy = false, timer, stopped = false, failures = 0, polling = false, actionVersion = 0;
+ let orderingControl = null;
+ let state, roundKey, clueKey, offset = 0, busy = false, timer, stopped = false, failures = 0, polling = false, actionVersion = 0;
  const labels = { waiting: 'Esperando amigos', countdown: '¡Preparados!', question: 'Pregunta en curso', review: 'Descubrimos la respuesta', finished: 'Batalla terminada', expired: 'Sala cerrada' };
  const text = (name, value) => { $(name).textContent = value; };
  const node = (tag, value) => { const element = document.createElement(tag); if (value !== undefined) element.textContent = value; return element; };
@@ -39,16 +40,30 @@
   if (playing) {
    const key = `${data.index}:${data.question.id}`;
    if (roundKey !== key) {
-    roundKey = key; text('prompt', data.question.prompt); text('progress', `Pregunta ${data.index + 1} de ${data.total}`);
+    roundKey = key; text('prompt', data.question.prompt); text('progress', `Pregunta ${data.index + 1} de ${data.total}${({ who_said_it: ' · ¿Quién lo dijo?', complete_verse: ' · Completa el versículo' })[data.question.format] || ''}`);
     const controls = $('controls'); controls.replaceChildren(node('legend', 'Tu respuesta'));
-    if (data.question.type === 'free') { const input = node('input'); input.name = 'answer'; input.required = true; input.maxLength = 300; input.autocomplete = 'off'; input.setAttribute('aria-label', 'Tu respuesta'); controls.append(input); }
+    orderingControl = null;
+    if (data.question.type === 'ordering') orderingControl = window.EEDCOrdering.create(controls, data.question.options);
+    else if (data.question.type === 'free') { const input = node('input'); input.name = 'answer'; input.required = true; input.maxLength = 300; input.autocomplete = 'off'; input.setAttribute('aria-label', 'Tu respuesta'); controls.append(input); }
     else {
      const options = data.question.type === 'true_false' ? [{ key: 'true', text: 'Verdadero' }, { key: 'false', text: 'Falso' }] : data.question.options;
      options.forEach(option => { const label = node('label'); const input = node('input'); input.type = 'radio'; input.name = 'answer'; input.value = option.key; input.required = true; label.append(input, node('span', option.text)); controls.append(label); });
     }
     $('prompt').focus();
    }
+   const isWho = data.question.format === 'who_am_i';
+   $('clues').hidden = !isWho;
+   if (isWho) {
+    const nextClueKey = `${key}:${JSON.stringify(data.question.clues)}`;
+    if (clueKey !== nextClueKey) {
+     clueKey = nextClueKey;
+     const list = node('ol'); list.className = 'quiz-clue-list'; list.start = 2;
+     data.question.clues.forEach((clue, index) => { const item = node('li'); item.append(node('strong', `Pista ${index + 2}`), node('span', clue)); list.append(item); });
+     $('clues').replaceChildren(node('p', `¿Quién soy? · ${data.question.clues.length + 1} de 3 pistas. Las pistas se revelan para todos al mismo tiempo.`), list);
+    }
+   }
    const locked = data.answered || data.status !== 'question';
+   orderingControl?.setDisabled(locked || busy);
    $('controls').disabled = locked; $('submit').disabled = locked || busy;
    text('answer-status', data.answered ? 'Respuesta recibida. Espera a que cierre la pregunta.' : data.status === 'review' ? 'El tiempo ha terminado.' : 'Tu primera respuesta será definitiva.');
    $('feedback').hidden = !data.feedback;
@@ -79,10 +94,10 @@
  }
  async function action(path, body) {
   if (busy) return;
-  busy = true; actionVersion++; error(''); $('start').disabled = true; $('submit').disabled = true; $('join').querySelector('button').disabled = true;
+  busy = true; orderingControl?.setDisabled(true); actionVersion++; error(''); $('start').disabled = true; $('submit').disabled = true; $('join').querySelector('button').disabled = true;
   try { render(await api(path, body)); }
   catch (failure) { error(failure.message || 'No pudimos enviar tu respuesta. Comprueba tu conexión.'); }
-  finally { busy = false; $('join').querySelector('button').disabled = false; if (state) { $('start').disabled = state.players.length < 2; $('submit').disabled = state.answered || state.status !== 'question'; clock(); } }
+  finally { busy = false; orderingControl?.setDisabled(!!state?.answered || state?.status !== 'question'); $('join').querySelector('button').disabled = false; if (state) { $('start').disabled = state.players.length < 2; $('submit').disabled = state.answered || state.status !== 'question'; clock(); } }
  }
  $('join').addEventListener('submit', event => { event.preventDefault(); action('entrar', { name: new FormData(event.currentTarget).get('name') }); });
  $('start').addEventListener('click', () => action('iniciar', {}));

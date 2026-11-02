@@ -5,7 +5,7 @@
  const $ = selector => root.querySelector(`[data-${selector}]`);
  const settings = $('settings');
  const levels = { easy: 'Primeros pasos', medium: 'En el camino', hard: 'Raíces profundas', ultra: 'Gran desafío' };
- const types = { free: 'Escribe tu respuesta', true_false: 'Verdadero o falso', mcq: 'Elige una respuesta' };
+ const types = { free: 'Escribe tu respuesta', true_false: 'Verdadero o falso', mcq: 'Elige una respuesta', ordering: 'Ordena la historia' };
  const available = JSON.parse(root.dataset.available);
  const challenge = settings.elements.challenge?.value;
  const storageKey = `bible-quiz-token${challenge ? ':' + challenge : ''}`;
@@ -13,6 +13,9 @@
  let token = null;
  let state = null;
  let busy = false;
+ let orderingControl = null;
+ let clueCursor = 0;
+ let clueQuestion = null;
  const saveToken = value => { try { value ? sessionStorage.setItem(storageKey, value) : sessionStorage.removeItem(storageKey); } catch {} };
  const error = message => { $('error').textContent = message; $('error').hidden = !message; };
  const view = name => ['setup', 'game', 'results'].forEach(panel => { $(panel).hidden = name !== panel; });
@@ -59,6 +62,7 @@
    busy = false; root.removeAttribute('aria-busy');
    root.querySelectorAll('button').forEach(button => { button.disabled = false; });
    if (state && !state.finished && !$('game').hidden) $('check').disabled = !!state.feedback;
+   orderingControl?.setDisabled(!!state?.feedback);
    availability();
   }
  }
@@ -68,15 +72,29 @@
   if (className) element.className = className;
   return element;
  }
+ function revealClues() {
+  const clues = state.question.clues || [];
+  const list = node('ol'); list.className = 'quiz-clue-list'; list.start = 2;
+  clues.slice(0, clueCursor).forEach((clue, index) => {
+   const item = node('li'); item.append(node('strong', `Pista ${index + 2}`), node('span', clue)); list.append(item);
+  });
+  $('hint').replaceChildren(list); $('hint').hidden = clueCursor === 0;
+  $('hint-button').hidden = clueCursor >= clues.length || !!state.feedback;
+  $('hint-button').setAttribute('aria-expanded', String(clueCursor > 0));
+  text('hint-button', `✧ Descubrir pista ${Math.min(clues.length + 1, clueCursor + 2)} de ${clues.length + 1}`);
+ }
  function render(data, focus = true) {
   state = data;
   if (data.finished) { results(data); return; }
   view('game'); text('level', levels[data.difficulty]); text('index', data.index); text('total', data.total); text('score', data.score);
   const progress = Math.round((data.index - 1 + (data.feedback ? 1 : 0)) / data.total * 100);
   $('progress').style.width = `${progress}%`; root.querySelector('[role="progressbar"]').setAttribute('aria-valuenow', progress);
-  text('type', types[data.question.type]); text('prompt', data.question.prompt);
-  const controls = $('answer-controls'); controls.replaceChildren();
-  if (data.question.type === 'free') {
+  text('type', ({ who_am_i: '¿Quién soy? · Descubre al personaje', who_said_it: '¿Quién lo dijo? · Reconoce la voz del relato', complete_verse: 'Completa el versículo · Elige la palabra que falta' })[data.question.format] || types[data.question.type]); text('prompt', data.question.prompt);
+  const controls = $('answer-controls'); controls.replaceChildren(); orderingControl = null;
+  if (data.question.type === 'ordering') {
+   const options = data.feedback?.given_order ? data.feedback.given_order.map(key => data.question.options.find(option => option.key === key)).filter(Boolean) : data.question.options;
+   orderingControl = window.EEDCOrdering.create(controls, options); orderingControl.setDisabled(!!data.feedback);
+  } else if (data.question.type === 'free') {
    const label = node('label', 'Tu respuesta'); label.htmlFor = 'quiz-free-answer'; label.className = 'free-answer-label';
    const input = node('input'); input.id = 'quiz-free-answer'; input.name = 'answer'; input.required = true; input.maxLength = 300; input.autocomplete = 'off'; input.placeholder = 'Escribe lo que recuerdas…';
    if (data.feedback) input.value = data.feedback.given;
@@ -93,7 +111,14 @@
    }); controls.append(group);
   }
   controls.querySelectorAll('input').forEach(input => { input.disabled = !!data.feedback; });
-  $('hint').hidden = true; $('hint-button').setAttribute('aria-expanded', 'false'); text('hint', data.question.hint); $('hint-button').hidden = !data.question.hint || !!data.feedback;
+  const clueKey = `${token}:${data.question.id}`;
+  if (clueQuestion !== clueKey) { clueQuestion = clueKey; clueCursor = 0; }
+  $('clue-note').hidden = data.question.format !== 'who_am_i' || !!data.feedback;
+  if (data.question.format === 'who_am_i') revealClues();
+  else {
+   $('hint').hidden = true; $('hint-button').setAttribute('aria-expanded', 'false'); text('hint', data.question.hint); $('hint-button').hidden = !data.question.hint || !!data.feedback;
+   text('hint-button', '✧ Una pequeña pista');
+  }
   $('check').hidden = !!data.feedback; $('feedback').hidden = !data.feedback;
   if (data.feedback) {
    const feedback = data.feedback; $('feedback').className = `answer-feedback ${feedback.correct ? 'is-correct' : 'is-incorrect'}`;
@@ -145,7 +170,7 @@
   const values = new FormData($('answer-form')); render(await api(`${root.dataset.base}/${token}/respuesta`, { question_id: state.question.id, answer: values.get('answer') }));
  }); });
  $('next').addEventListener('click', () => action(async () => { render(await api(`${root.dataset.base}/${token}/siguiente`, { question_id: state.question.id })); }));
- $('hint-button').addEventListener('click', () => { $('hint').hidden = !$('hint').hidden; $('hint-button').setAttribute('aria-expanded', String(!$('hint').hidden)); });
+ $('hint-button').addEventListener('click', () => { if (state?.question.format === 'who_am_i') { clueCursor = Math.min(clueCursor + 1, state.question.clues.length); revealClues(); return; } $('hint').hidden = !$('hint').hidden; $('hint-button').setAttribute('aria-expanded', String(!$('hint').hidden)); });
  $('exit').addEventListener('click', () => { if (confirm('¿Quieres dejar este reto y elegir uno nuevo?')) { token = null; state = null; saveToken(null); view('setup'); (settings.querySelector('[name="difficulty"]:checked') || settings.querySelector('button')).focus(); } });
  $('again').addEventListener('click', () => { token = null; state = null; error(''); view('setup'); (settings.querySelector('[name="difficulty"]:checked') || settings.querySelector('button')).focus(); });
  let saved; try { saved = sessionStorage.getItem(storageKey); } catch {}

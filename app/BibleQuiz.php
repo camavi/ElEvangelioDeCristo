@@ -35,7 +35,17 @@ class BibleQuiz
 
     public function create(string $difficulty, int $length): array
     {
-        $questions = $this->questions($difficulty)->shuffle()->take($length);
+        $pool = $this->questions($difficulty);
+        $reserved = collect();
+        $formats = in_array($difficulty, ['hard', 'ultra'], true) ? ['lectura-atenta', 'who-am-i', 'chronology', 'who-said-it', 'complete-verse'] : ['who-am-i', 'chronology', 'who-said-it', 'complete-verse'];
+        foreach ($formats as $format) {
+            $question = $pool->filter(fn (BibleQuestion $question): bool => in_array($format, $question->tags ?? [], true))->shuffle()->first();
+            if ($question !== null) {
+                $reserved->push($question);
+            }
+        }
+        $reserved = $reserved->unique('id')->take($length);
+        $questions = $pool->whereNotIn('id', $reserved->pluck('id'))->shuffle()->take($length - $reserved->count())->merge($reserved)->shuffle();
         if ($questions->count() < $length) {
             throw ValidationException::withMessages(['length' => 'Todavía no hay suficientes preguntas diferentes para esta selección.']);
         }
@@ -72,14 +82,25 @@ class BibleQuiz
         }
         $question = $this->question($run, $run['ids'][$run['cursor']]);
         $translation = $question->translations->firstWhere('lang', 'es');
-        $options = collect($run['option_orders'][$question->id])->map(function (string $key) use ($question): array {
+        $order = $run['option_orders'][$question->id];
+        if ($question->qtype === 'ordering' && $order === json_decode($question->accepted_answers[0]['answer'], true)) {
+            $order = array_merge(array_slice($order, 1), [$order[0]]);
+        }
+        $options = collect($order)->map(function (string $key) use ($question): array {
             $option = $question->options->firstWhere('option_key', $key);
 
             return ['key' => $key, 'text' => $option->translations['es']];
         })->all();
 
         return ['finished' => false, 'total' => $total, 'index' => $run['cursor'] + 1, 'score' => $score, 'difficulty' => $run['difficulty'],
-            'question' => ['id' => $question->id, 'type' => $question->qtype, 'prompt' => $translation->prompt, 'hint' => $translation->hint, 'options' => $options],
+            'question' => ['id' => $question->id, 'type' => $question->qtype, 'prompt' => $translation->prompt, 'hint' => $translation->hint, 'options' => $options,
+                'format' => match (true) {
+                    in_array('who-am-i', $question->tags ?? [], true) => 'who_am_i',
+                    in_array('who-said-it', $question->tags ?? [], true) => 'who_said_it',
+                    in_array('complete-verse', $question->tags ?? [], true) => 'complete_verse',
+                    default => $question->qtype,
+                },
+                'clues' => in_array('who-am-i', $question->tags ?? [], true) ? array_values(array_filter(explode("\n", (string) $translation->hint))) : []],
             'feedback' => $run['answers'][$question->id] ?? null];
     }
 
@@ -94,7 +115,18 @@ class BibleQuiz
         $question = $this->question($run, $questionId);
         $translation = $question->translations->firstWhere('lang', 'es');
         $answer = trim($answer);
-        if ($question->qtype === 'free') {
+        if ($question->qtype === 'ordering') {
+            $sequence = json_decode($answer, true);
+            $keys = $question->options->pluck('option_key')->all();
+            if (! is_array($sequence) || ! array_is_list($sequence) || count($sequence) !== count($keys) || count(array_filter($sequence, is_string(...))) !== count($keys) || count(array_unique($sequence)) !== count($keys) || array_diff($keys, $sequence) !== []) {
+                throw ValidationException::withMessages(['answer' => 'Ordena todos los acontecimientos una sola vez.']);
+            }
+            $expected = json_decode($question->accepted_answers[0]['answer'], true, flags: JSON_THROW_ON_ERROR);
+            $correct = $sequence === $expected;
+            $labels = $question->options->mapWithKeys(fn (BibleQuestionOption $option): array => [$option->option_key => $option->translations['es']])->all();
+            $correctText = implode(' → ', array_map(fn (string $key): string => $labels[$key], $expected));
+            $answer = implode(' → ', array_map(fn (string $key): string => $labels[$key], $sequence));
+        } elseif ($question->qtype === 'free') {
             $accepted = array_column($question->accepted_answers, 'answer');
             if ($translation->answer_text) {
                 $accepted[] = $translation->answer_text;
@@ -117,6 +149,10 @@ class BibleQuiz
             $answer = $selected->translations['es'];
         }
         $run['answers'][$questionId] = ['correct' => $correct, 'prompt' => $translation->prompt, 'given' => $question->qtype === 'true_false' ? ($answer === 'true' ? 'Verdadero' : 'Falso') : $answer, 'answer' => $correctText, 'message' => $translation->message, 'verses' => $question->verses];
+
+        if ($question->qtype === 'ordering') {
+            $run['answers'][$questionId]['given_order'] = $sequence;
+        }
 
         return $run;
     }

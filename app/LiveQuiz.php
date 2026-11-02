@@ -42,12 +42,19 @@ class LiveQuiz
             $run = $room->run;
             $run['cursor'] = $phase['index'];
             $state['question'] = $this->quiz->state($run)['question'];
+            if (($state['question']['format'] ?? null) === 'who_am_i') {
+                $elapsed = max(0, now()->timestamp - ($room->starts_at->timestamp + $phase['index'] * ($room->seconds + 5)));
+                $revealed = $phase['status'] === 'review' ? 2 : min(2, (int) floor($elapsed / ($room->seconds / 3)));
+                $state['question']['clues'] = array_slice($state['question']['clues'], 0, $revealed);
+                $state['question']['hint'] = null;
+            }
             $state['answered'] = isset($room->players[$member]['answers'][$phase['index']]);
             if ($phase['status'] === 'review') {
                 $id = $run['ids'][$run['cursor']];
                 $question = $run['snapshot'][$id];
                 $placeholder = match ($question['qtype']) {
                     'true_false' => 'true',
+                    'ordering' => json_encode(array_column($question['options'], 'option_key'), JSON_THROW_ON_ERROR),
                     'mcq' => $question['options'][0]['option_key'],
                     default => '—',
                 };

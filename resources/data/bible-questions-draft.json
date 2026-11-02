@@ -3,7 +3,7 @@
     "ref": "DRAFT_EASY_001",
     "review_status": "approved",
     "bible_questions": {
-      "qtype": "free",
+      "qtype": "mcq",
       "difficulty": "easy",
       "category": "Bible",
       "testament": "OT",
@@ -54,7 +54,53 @@
         "Revisados: verses",
         "Variantes de respuesta aceptadas explícitamente."
       ]
-    }
+    },
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Adán"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Noé"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Abraham"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Moisés"
+          }
+        ]
+      }
+    ]
   },
   {
     "ref": "DRAFT_EASY_002",
@@ -139,7 +185,7 @@
     "ref": "DRAFT_EASY_003",
     "review_status": "approved",
     "bible_questions": {
-      "qtype": "free",
+      "qtype": "mcq",
       "difficulty": "easy",
       "category": "Bible",
       "testament": "OT",
@@ -183,7 +229,53 @@
         "difficulty"
       ],
       "notes": []
-    }
+    },
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Noé"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Abraham"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Moisés"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Josué"
+          }
+        ]
+      }
+    ]
   },
   {
     "ref": "DRAFT_EASY_004",
@@ -268,7 +360,7 @@
     "ref": "DRAFT_EASY_005",
     "review_status": "approved",
     "bible_questions": {
-      "qtype": "free",
+      "qtype": "mcq",
       "difficulty": "easy",
       "category": "Bible",
       "testament": "NT",
@@ -312,7 +404,53 @@
         "difficulty"
       ],
       "notes": []
-    }
+    },
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "María"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Elisabet"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Marta"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Débora"
+          }
+        ]
+      }
+    ]
   },
   {
     "ref": "DRAFT_EASY_006",
@@ -397,7 +535,7 @@
     "ref": "DRAFT_EASY_007",
     "review_status": "approved",
     "bible_questions": {
-      "qtype": "free",
+      "qtype": "mcq",
       "difficulty": "easy",
       "category": "Bible",
       "testament": "NT",
@@ -451,7 +589,53 @@
       "notes": [
         "Variantes de respuesta aceptadas explícitamente."
       ]
-    }
+    },
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Juan el Bautista"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Pedro"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Andrés"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Santiago"
+          }
+        ]
+      }
+    ]
   },
   {
     "ref": "DRAFT_EASY_008",
@@ -536,7 +720,7 @@
     "ref": "DRAFT_EASY_009",
     "review_status": "approved",
     "bible_questions": {
-      "qtype": "free",
+      "qtype": "mcq",
       "difficulty": "easy",
       "category": "Bible",
       "testament": "NT",
@@ -594,7 +778,53 @@
       "notes": [
         "Variantes de respuesta aceptadas explícitamente."
       ]
-    }
+    },
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Doce"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Siete"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Diez"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Cuarenta"
+          }
+        ]
+      }
+    ]
   },
   {
     "ref": "DRAFT_EASY_010",
@@ -679,7 +909,7 @@
     "ref": "DRAFT_EASY_011",
     "review_status": "approved",
     "bible_questions": {
-      "qtype": "free",
+      "qtype": "mcq",
       "difficulty": "easy",
       "category": "Bible",
       "testament": "NT",
@@ -737,7 +967,53 @@
       "notes": [
         "Variantes de respuesta aceptadas explícitamente."
       ]
-    }
+    },
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Pescadores"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Carpinteros"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Pastores"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Recaudadores de impuestos"
+          }
+        ]
+      }
+    ]
   },
   {
     "ref": "DRAFT_EASY_012",
@@ -822,7 +1098,7 @@
     "ref": "DRAFT_EASY_013",
     "review_status": "approved",
     "bible_questions": {
-      "qtype": "free",
+      "qtype": "mcq",
       "difficulty": "easy",
       "category": "Bible",
       "testament": "OT",
@@ -866,7 +1142,53 @@
         "difficulty"
       ],
       "notes": []
-    }
+    },
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "David"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Saúl"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Salomón"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Samuel"
+          }
+        ]
+      }
+    ]
   },
   {
     "ref": "DRAFT_EASY_014",
@@ -951,7 +1273,7 @@
     "ref": "DRAFT_EASY_015",
     "review_status": "approved",
     "bible_questions": {
-      "qtype": "free",
+      "qtype": "mcq",
       "difficulty": "easy",
       "category": "Bible",
       "testament": "OT",
@@ -995,7 +1317,53 @@
         "difficulty"
       ],
       "notes": []
-    }
+    },
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Daniel"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "David"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "José"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Jeremías"
+          }
+        ]
+      }
+    ]
   },
   {
     "ref": "DRAFT_EASY_016",
@@ -1080,7 +1448,7 @@
     "ref": "DRAFT_EASY_017",
     "review_status": "approved",
     "bible_questions": {
-      "qtype": "free",
+      "qtype": "mcq",
       "difficulty": "easy",
       "category": "Bible",
       "testament": "OT",
@@ -1124,7 +1492,53 @@
         "difficulty"
       ],
       "notes": []
-    }
+    },
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "José"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Benjamín"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Judá"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Rubén"
+          }
+        ]
+      }
+    ]
   },
   {
     "ref": "DRAFT_EASY_018",
@@ -1211,7 +1625,7 @@
     "ref": "DRAFT_EASY_019",
     "review_status": "approved",
     "bible_questions": {
-      "qtype": "free",
+      "qtype": "mcq",
       "difficulty": "easy",
       "category": "Bible",
       "testament": "OT",
@@ -1255,7 +1669,53 @@
         "difficulty"
       ],
       "notes": []
-    }
+    },
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Aarón"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Josué"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Caleb"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Samuel"
+          }
+        ]
+      }
+    ]
   },
   {
     "ref": "DRAFT_EASY_020",
@@ -1340,7 +1800,7 @@
     "ref": "DRAFT_EASY_021",
     "review_status": "approved",
     "bible_questions": {
-      "qtype": "free",
+      "qtype": "mcq",
       "difficulty": "easy",
       "category": "Bible",
       "testament": "NT",
@@ -1384,7 +1844,53 @@
         "difficulty"
       ],
       "notes": []
-    }
+    },
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Zaqueo"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Nicodemo"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Bartimeo"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Jairo"
+          }
+        ]
+      }
+    ]
   },
   {
     "ref": "DRAFT_EASY_022",
@@ -1471,7 +1977,7 @@
     "ref": "DRAFT_EASY_023",
     "review_status": "approved",
     "bible_questions": {
-      "qtype": "free",
+      "qtype": "mcq",
       "difficulty": "easy",
       "category": "Bible",
       "testament": "NT",
@@ -1515,7 +2021,53 @@
         "difficulty"
       ],
       "notes": []
-    }
+    },
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "María"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Rut"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Ester"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Salomé"
+          }
+        ]
+      }
+    ]
   },
   {
     "ref": "DRAFT_EASY_024",
@@ -2080,7 +2632,7 @@
     "ref": "DRAFT_MEDIUM_001",
     "review_status": "approved",
     "bible_questions": {
-      "qtype": "free",
+      "qtype": "mcq",
       "difficulty": "medium",
       "category": "Bible",
       "testament": "OT",
@@ -2124,7 +2676,53 @@
         "difficulty"
       ],
       "notes": []
-    }
+    },
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Abraham"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Isaac"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Jacob"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Lot"
+          }
+        ]
+      }
+    ]
   },
   {
     "ref": "DRAFT_MEDIUM_002",
@@ -2209,7 +2807,7 @@
     "ref": "DRAFT_MEDIUM_003",
     "review_status": "approved",
     "bible_questions": {
-      "qtype": "free",
+      "qtype": "mcq",
       "difficulty": "medium",
       "category": "Bible",
       "testament": "OT",
@@ -2253,7 +2851,53 @@
         "difficulty"
       ],
       "notes": []
-    }
+    },
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Josué"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Aarón"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Gedeón"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Samuel"
+          }
+        ]
+      }
+    ]
   },
   {
     "ref": "DRAFT_MEDIUM_004",
@@ -2340,7 +2984,7 @@
     "ref": "DRAFT_MEDIUM_005",
     "review_status": "approved",
     "bible_questions": {
-      "qtype": "free",
+      "qtype": "mcq",
       "difficulty": "medium",
       "category": "Bible",
       "testament": "OT",
@@ -2390,7 +3034,53 @@
       "notes": [
         "Variantes de respuesta aceptadas explícitamente."
       ]
-    }
+    },
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Rahab"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Rut"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Débora"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Ester"
+          }
+        ]
+      }
+    ]
   },
   {
     "ref": "DRAFT_MEDIUM_006",
@@ -2475,7 +3165,7 @@
     "ref": "DRAFT_MEDIUM_007",
     "review_status": "approved",
     "bible_questions": {
-      "qtype": "free",
+      "qtype": "mcq",
       "difficulty": "medium",
       "category": "Bible",
       "testament": "OT",
@@ -2525,7 +3215,53 @@
       "notes": [
         "Variantes de respuesta aceptadas explícitamente."
       ]
-    }
+    },
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Booz"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Elimelec"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Quelión"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Mahlón"
+          }
+        ]
+      }
+    ]
   },
   {
     "ref": "DRAFT_MEDIUM_008",
@@ -2610,7 +3346,7 @@
     "ref": "DRAFT_MEDIUM_009",
     "review_status": "approved",
     "bible_questions": {
-      "qtype": "free",
+      "qtype": "mcq",
       "difficulty": "medium",
       "category": "Bible",
       "testament": "OT",
@@ -2661,7 +3397,53 @@
         "Revisados: verses",
         "Variantes de respuesta aceptadas explícitamente."
       ]
-    }
+    },
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Saúl"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "David"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Salomón"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Samuel"
+          }
+        ]
+      }
+    ]
   },
   {
     "ref": "DRAFT_MEDIUM_010",
@@ -2746,7 +3528,7 @@
     "ref": "DRAFT_MEDIUM_011",
     "review_status": "approved",
     "bible_questions": {
-      "qtype": "free",
+      "qtype": "mcq",
       "difficulty": "medium",
       "category": "Bible",
       "testament": "OT",
@@ -2790,7 +3572,53 @@
         "difficulty"
       ],
       "notes": []
-    }
+    },
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Elías"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Eliseo"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Isaías"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Jeremías"
+          }
+        ]
+      }
+    ]
   },
   {
     "ref": "DRAFT_MEDIUM_012",
@@ -2877,7 +3705,7 @@
     "ref": "DRAFT_MEDIUM_013",
     "review_status": "approved",
     "bible_questions": {
-      "qtype": "free",
+      "qtype": "mcq",
       "difficulty": "medium",
       "category": "Bible",
       "testament": "OT",
@@ -2927,7 +3755,53 @@
       "notes": [
         "Variantes de respuesta aceptadas explícitamente."
       ]
-    }
+    },
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Ester"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Vasti"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Jezabel"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Atalía"
+          }
+        ]
+      }
+    ]
   },
   {
     "ref": "DRAFT_MEDIUM_014",
@@ -3012,7 +3886,7 @@
     "ref": "DRAFT_MEDIUM_015",
     "review_status": "approved",
     "bible_questions": {
-      "qtype": "free",
+      "qtype": "mcq",
       "difficulty": "medium",
       "category": "Bible",
       "testament": "NT",
@@ -3056,7 +3930,53 @@
         "difficulty"
       ],
       "notes": []
-    }
+    },
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Mateo"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Pedro"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Juan"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Andrés"
+          }
+        ]
+      }
+    ]
   },
   {
     "ref": "DRAFT_MEDIUM_016",
@@ -3141,7 +4061,7 @@
     "ref": "DRAFT_MEDIUM_017",
     "review_status": "approved",
     "bible_questions": {
-      "qtype": "free",
+      "qtype": "mcq",
       "difficulty": "medium",
       "category": "Bible",
       "testament": "NT",
@@ -3207,7 +4127,53 @@
       "notes": [
         "Variantes de respuesta aceptadas explícitamente."
       ]
-    }
+    },
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Cinco"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Dos"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Siete"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Doce"
+          }
+        ]
+      }
+    ]
   },
   {
     "ref": "DRAFT_MEDIUM_018",
@@ -3292,7 +4258,7 @@
     "ref": "DRAFT_MEDIUM_019",
     "review_status": "approved",
     "bible_questions": {
-      "qtype": "free",
+      "qtype": "mcq",
       "difficulty": "medium",
       "category": "Bible",
       "testament": "NT",
@@ -3354,7 +4320,53 @@
       "notes": [
         "Variantes de respuesta aceptadas explícitamente."
       ]
-    }
+    },
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Simón de Cirene"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Simón Pedro"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "José de Arimatea"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Nicodemo"
+          }
+        ]
+      }
+    ]
   },
   {
     "ref": "DRAFT_MEDIUM_020",
@@ -3439,7 +4451,7 @@
     "ref": "DRAFT_MEDIUM_021",
     "review_status": "approved",
     "bible_questions": {
-      "qtype": "free",
+      "qtype": "mcq",
       "difficulty": "medium",
       "category": "Bible",
       "testament": "NT",
@@ -3483,7 +4495,53 @@
         "difficulty"
       ],
       "notes": []
-    }
+    },
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Tomás"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Felipe"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Andrés"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Santiago"
+          }
+        ]
+      }
+    ]
   },
   {
     "ref": "DRAFT_MEDIUM_022",
@@ -3568,7 +4626,7 @@
     "ref": "DRAFT_MEDIUM_023",
     "review_status": "approved",
     "bible_questions": {
-      "qtype": "free",
+      "qtype": "mcq",
       "difficulty": "medium",
       "category": "Bible",
       "testament": "NT",
@@ -3612,7 +4670,53 @@
         "difficulty"
       ],
       "notes": []
-    }
+    },
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Esteban"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Pedro"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Lucas"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Bernabé"
+          }
+        ]
+      }
+    ]
   },
   {
     "ref": "DRAFT_MEDIUM_024",
@@ -4173,7 +5277,7 @@
     "ref": "DRAFT_HARD_001",
     "review_status": "approved",
     "bible_questions": {
-      "qtype": "free",
+      "qtype": "mcq",
       "difficulty": "hard",
       "category": "Bible",
       "testament": "OT",
@@ -4231,7 +5335,53 @@
       "notes": [
         "Variantes de respuesta aceptadas explícitamente."
       ]
-    }
+    },
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Melquisedec"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Abimelec"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Balac"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Og"
+          }
+        ]
+      }
+    ]
   },
   {
     "ref": "DRAFT_HARD_002",
@@ -4316,7 +5466,7 @@
     "ref": "DRAFT_HARD_003",
     "review_status": "approved",
     "bible_questions": {
-      "qtype": "free",
+      "qtype": "mcq",
       "difficulty": "hard",
       "category": "Bible",
       "testament": "OT",
@@ -4366,7 +5516,53 @@
       "notes": [
         "Variantes de respuesta aceptadas explícitamente."
       ]
-    }
+    },
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Betuel"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Labán"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Nacor"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Taré"
+          }
+        ]
+      }
+    ]
   },
   {
     "ref": "DRAFT_HARD_004",
@@ -4453,7 +5649,7 @@
     "ref": "DRAFT_HARD_005",
     "review_status": "approved",
     "bible_questions": {
-      "qtype": "free",
+      "qtype": "mcq",
       "difficulty": "hard",
       "category": "Bible",
       "testament": "OT",
@@ -4504,7 +5700,53 @@
         "Revisados: prompt",
         "Variantes de respuesta aceptadas explícitamente."
       ]
-    }
+    },
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Bezaleel"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Aholiab"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Hiram"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Hur"
+          }
+        ]
+      }
+    ]
   },
   {
     "ref": "DRAFT_HARD_006",
@@ -4589,7 +5831,7 @@
     "ref": "DRAFT_HARD_007",
     "review_status": "approved",
     "bible_questions": {
-      "qtype": "free",
+      "qtype": "mcq",
       "difficulty": "hard",
       "category": "Bible",
       "testament": "OT",
@@ -4633,7 +5875,53 @@
         "difficulty"
       ],
       "notes": []
-    }
+    },
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Gedeón"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Sansón"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Jefté"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Barac"
+          }
+        ]
+      }
+    ]
   },
   {
     "ref": "DRAFT_HARD_008",
@@ -4718,7 +6006,7 @@
     "ref": "DRAFT_HARD_009",
     "review_status": "approved",
     "bible_questions": {
-      "qtype": "free",
+      "qtype": "mcq",
       "difficulty": "hard",
       "category": "Bible",
       "testament": "OT",
@@ -4769,7 +6057,53 @@
         "Revisados: verses",
         "Variantes de respuesta aceptadas explícitamente."
       ]
-    }
+    },
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Jonatán"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Absalón"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Adonías"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Is-boset"
+          }
+        ]
+      }
+    ]
   },
   {
     "ref": "DRAFT_HARD_010",
@@ -4854,7 +6188,7 @@
     "ref": "DRAFT_HARD_011",
     "review_status": "approved",
     "bible_questions": {
-      "qtype": "free",
+      "qtype": "mcq",
       "difficulty": "hard",
       "category": "Bible",
       "testament": "OT",
@@ -4898,7 +6232,53 @@
         "difficulty"
       ],
       "notes": []
-    }
+    },
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Hulda"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Débora"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Miriam"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Ana"
+          }
+        ]
+      }
+    ]
   },
   {
     "ref": "DRAFT_HARD_012",
@@ -4985,7 +6365,7 @@
     "ref": "DRAFT_HARD_013",
     "review_status": "approved",
     "bible_questions": {
-      "qtype": "free",
+      "qtype": "mcq",
       "difficulty": "hard",
       "category": "Bible",
       "testament": "OT",
@@ -5029,7 +6409,53 @@
         "difficulty"
       ],
       "notes": []
-    }
+    },
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Ezequiel"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Daniel"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Zacarías"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Amós"
+          }
+        ]
+      }
+    ]
   },
   {
     "ref": "DRAFT_HARD_014",
@@ -5114,7 +6540,7 @@
     "ref": "DRAFT_HARD_015",
     "review_status": "approved",
     "bible_questions": {
-      "qtype": "free",
+      "qtype": "mcq",
       "difficulty": "hard",
       "category": "Bible",
       "testament": "NT",
@@ -5158,7 +6584,53 @@
         "difficulty"
       ],
       "notes": []
-    }
+    },
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Zacarías"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "José"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Simeón"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Joaquín"
+          }
+        ]
+      }
+    ]
   },
   {
     "ref": "DRAFT_HARD_016",
@@ -5243,7 +6715,7 @@
     "ref": "DRAFT_HARD_017",
     "review_status": "approved",
     "bible_questions": {
-      "qtype": "free",
+      "qtype": "mcq",
       "difficulty": "hard",
       "category": "Bible",
       "testament": "NT",
@@ -5287,7 +6759,53 @@
         "difficulty"
       ],
       "notes": []
-    }
+    },
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Felipe"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Andrés"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Pedro"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Tomás"
+          }
+        ]
+      }
+    ]
   },
   {
     "ref": "DRAFT_HARD_018",
@@ -5532,7 +7050,7 @@
     "ref": "DRAFT_HARD_021",
     "review_status": "approved",
     "bible_questions": {
-      "qtype": "free",
+      "qtype": "mcq",
       "difficulty": "hard",
       "category": "Bible",
       "testament": "NT",
@@ -5578,7 +7096,53 @@
       "notes": [
         "Revisados: verses"
       ]
-    }
+    },
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Lidia"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Priscila"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Febe"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Dorcas"
+          }
+        ]
+      }
+    ]
   },
   {
     "ref": "DRAFT_HARD_022",
@@ -5663,7 +7227,7 @@
     "ref": "DRAFT_HARD_023",
     "review_status": "approved",
     "bible_questions": {
-      "qtype": "free",
+      "qtype": "mcq",
       "difficulty": "hard",
       "category": "Bible",
       "testament": "NT",
@@ -5714,7 +7278,53 @@
         "Revisados: prompt, message",
         "Variantes de respuesta aceptadas explícitamente."
       ]
-    }
+    },
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Malta"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Creta"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Chipre"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Rodas"
+          }
+        ]
+      }
+    ]
   },
   {
     "ref": "DRAFT_HARD_024",
@@ -6277,7 +7887,7 @@
     "ref": "DRAFT_ULTRA_001",
     "review_status": "approved",
     "bible_questions": {
-      "qtype": "free",
+      "qtype": "mcq",
       "difficulty": "ultra",
       "category": "Bible",
       "testament": "OT",
@@ -6336,7 +7946,53 @@
         "Revisados: prompt, answer_text, verses",
         "Variantes de respuesta aceptadas explícitamente."
       ]
-    }
+    },
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Cetura"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Sara"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Agar"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Rebeca"
+          }
+        ]
+      }
+    ]
   },
   {
     "ref": "DRAFT_ULTRA_002",
@@ -6423,7 +8079,7 @@
     "ref": "DRAFT_ULTRA_003",
     "review_status": "approved",
     "bible_questions": {
-      "qtype": "free",
+      "qtype": "mcq",
       "difficulty": "ultra",
       "category": "Bible",
       "testament": "OT",
@@ -6482,7 +8138,53 @@
         "Revisados: prompt",
         "Variantes de respuesta aceptadas explícitamente."
       ]
-    }
+    },
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Bitia"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Mical"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Merab"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Abigail"
+          }
+        ]
+      }
+    ]
   },
   {
     "ref": "DRAFT_ULTRA_004",
@@ -6567,7 +8269,7 @@
     "ref": "DRAFT_ULTRA_005",
     "review_status": "approved",
     "bible_questions": {
-      "qtype": "free",
+      "qtype": "mcq",
       "difficulty": "ultra",
       "category": "Bible",
       "testament": "OT",
@@ -6622,7 +8324,53 @@
         "Revisados: verses",
         "Variantes de respuesta aceptadas explícitamente."
       ]
-    }
+    },
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Jefone"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Nun"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Hur"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Cenez"
+          }
+        ]
+      }
+    ]
   },
   {
     "ref": "DRAFT_ULTRA_006",
@@ -6707,7 +8455,7 @@
     "ref": "DRAFT_ULTRA_007",
     "review_status": "approved",
     "bible_questions": {
-      "qtype": "free",
+      "qtype": "mcq",
       "difficulty": "ultra",
       "category": "Bible",
       "testament": "OT",
@@ -6761,7 +8509,53 @@
       "notes": [
         "Variantes de respuesta aceptadas explícitamente."
       ]
-    }
+    },
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Acsa"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Débora"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Noemí"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Abisag"
+          }
+        ]
+      }
+    ]
   },
   {
     "ref": "DRAFT_ULTRA_008",
@@ -6846,7 +8640,7 @@
     "ref": "DRAFT_ULTRA_009",
     "review_status": "approved",
     "bible_questions": {
-      "qtype": "free",
+      "qtype": "mcq",
       "difficulty": "ultra",
       "category": "Bible",
       "testament": "OT",
@@ -6890,7 +8684,53 @@
         "difficulty"
       ],
       "notes": []
-    }
+    },
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Samgar"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Otoniel"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Ehud"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Jair"
+          }
+        ]
+      }
+    ]
   },
   {
     "ref": "DRAFT_ULTRA_010",
@@ -6975,7 +8815,7 @@
     "ref": "DRAFT_ULTRA_011",
     "review_status": "approved",
     "bible_questions": {
-      "qtype": "free",
+      "qtype": "mcq",
       "difficulty": "ultra",
       "category": "Bible",
       "testament": "OT",
@@ -7037,7 +8877,53 @@
       "notes": [
         "Variantes de respuesta aceptadas explícitamente."
       ]
-    }
+    },
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Mefi-boset"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Is-boset"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Absalón"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Adonías"
+          }
+        ]
+      }
+    ]
   },
   {
     "ref": "DRAFT_ULTRA_012",
@@ -7122,7 +9008,7 @@
     "ref": "DRAFT_ULTRA_013",
     "review_status": "approved",
     "bible_questions": {
-      "qtype": "free",
+      "qtype": "mcq",
       "difficulty": "ultra",
       "category": "Bible",
       "testament": "OT",
@@ -7180,7 +9066,53 @@
       "notes": [
         "Variantes de respuesta aceptadas explícitamente."
       ]
-    }
+    },
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Querit"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Cedrón"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Cisón"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Jaboc"
+          }
+        ]
+      }
+    ]
   },
   {
     "ref": "DRAFT_ULTRA_014",
@@ -7265,7 +9197,7 @@
     "ref": "DRAFT_ULTRA_015",
     "review_status": "approved",
     "bible_questions": {
-      "qtype": "free",
+      "qtype": "mcq",
       "difficulty": "ultra",
       "category": "Bible",
       "testament": "OT",
@@ -7309,7 +9241,53 @@
         "difficulty"
       ],
       "notes": []
-    }
+    },
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Giezi"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Baruc"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Eliaquim"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Seraías"
+          }
+        ]
+      }
+    ]
   },
   {
     "ref": "DRAFT_ULTRA_016",
@@ -7394,7 +9372,7 @@
     "ref": "DRAFT_ULTRA_017",
     "review_status": "approved",
     "bible_questions": {
-      "qtype": "free",
+      "qtype": "mcq",
       "difficulty": "ultra",
       "category": "Bible",
       "testament": "OT",
@@ -7444,7 +9422,53 @@
       "notes": [
         "Variantes de respuesta aceptadas explícitamente."
       ]
-    }
+    },
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Baruc"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Esdras"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Safán"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Sadoc"
+          }
+        ]
+      }
+    ]
   },
   {
     "ref": "DRAFT_ULTRA_018",
@@ -7529,7 +9553,7 @@
     "ref": "DRAFT_ULTRA_019",
     "review_status": "approved",
     "bible_questions": {
-      "qtype": "free",
+      "qtype": "mcq",
       "difficulty": "ultra",
       "category": "Bible",
       "testament": "OT",
@@ -7575,7 +9599,53 @@
       "notes": [
         "Revisados: prompt"
       ]
-    }
+    },
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Amós"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Oseas"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Miqueas"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Nahúm"
+          }
+        ]
+      }
+    ]
   },
   {
     "ref": "DRAFT_ULTRA_020",
@@ -7660,7 +9730,7 @@
     "ref": "DRAFT_ULTRA_021",
     "review_status": "approved",
     "bible_questions": {
-      "qtype": "free",
+      "qtype": "mcq",
       "difficulty": "ultra",
       "category": "Bible",
       "testament": "NT",
@@ -7710,7 +9780,53 @@
       "notes": [
         "Variantes de respuesta aceptadas explícitamente."
       ]
-    }
+    },
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Cleofas"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Natanael"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Bartolomé"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Matías"
+          }
+        ]
+      }
+    ]
   },
   {
     "ref": "DRAFT_ULTRA_022",
@@ -7795,7 +9911,7 @@
     "ref": "DRAFT_ULTRA_023",
     "review_status": "approved",
     "bible_questions": {
-      "qtype": "free",
+      "qtype": "mcq",
       "difficulty": "ultra",
       "category": "Bible",
       "testament": "NT",
@@ -7839,7 +9955,53 @@
         "difficulty"
       ],
       "notes": []
-    }
+    },
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Trófimo"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Tíquico"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Epafras"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Aristarco"
+          }
+        ]
+      }
+    ]
   },
   {
     "ref": "DRAFT_ULTRA_024",
@@ -8396,6 +10558,4222 @@
         "difficulty"
       ],
       "notes": []
+    }
+  },
+  {
+    "ref": "DETAIL_HARD_001",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "mcq",
+      "difficulty": "hard",
+      "category": "Bible",
+      "testament": "NT",
+      "verses": "Mateo 2:1-11",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "Lee con atención",
+        "prompt": "¿Cuántos magos dice Mateo 2:1-11 que visitaron a Jesús?",
+        "answer_text": "El pasaje no indica cuántos eran",
+        "message": "Mateo enumera tres clases de regalos, pero no da el número de magos. Contar los regalos no permite contar a los visitantes.",
+        "hint": "Distingue lo que cuenta el relato de lo que suele aparecer en las representaciones."
+      }
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "El pasaje no indica cuántos eran"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Exactamente tres"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Exactamente doce"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Exactamente dos"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "lectura-atenta"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "lectura-atenta"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/40MATRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "distractors",
+        "difficulty"
+      ],
+      "notes": [
+        "Se distingue explícitamente el detalle preguntado de otros episodios o de datos que el texto no especifica."
+      ]
+    }
+  },
+  {
+    "ref": "DETAIL_HARD_002",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "mcq",
+      "difficulty": "hard",
+      "category": "Bible",
+      "testament": "OT",
+      "verses": "Génesis 3:2-6",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "Lee con atención",
+        "prompt": "¿Qué especie de fruto identifica expresamente Génesis 3:2-6 como el que comieron la mujer y su marido?",
+        "answer_text": "El pasaje no identifica la especie",
+        "message": "El relato habla del fruto del árbol, pero no identifica su especie. Llamarlo manzana añade un detalle que estos versículos no dan.",
+        "hint": "Lee la descripción del fruto sin añadir detalles de ilustraciones."
+      }
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "El pasaje no identifica la especie"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Una manzana"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Un higo"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Una granada"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "lectura-atenta"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "lectura-atenta"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/01GENRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "distractors",
+        "difficulty"
+      ],
+      "notes": [
+        "Se distingue explícitamente el detalle preguntado de otros episodios o de datos que el texto no especifica."
+      ]
+    }
+  },
+  {
+    "ref": "DETAIL_HARD_003",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "mcq",
+      "difficulty": "hard",
+      "category": "Bible",
+      "testament": "OT",
+      "verses": "Jonás 2:1",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "Lee con atención",
+        "prompt": "En Jonás 2:1 de la Reina-Valera 1909, ¿cómo se describe al animal que tragó a Jonás?",
+        "answer_text": "Un gran pez, sin identificar su especie",
+        "message": "La Reina-Valera 1909 sitúa aquí el pasaje del gran pez. El texto no identifica una especie; afirmar una concreta va más allá de su descripción.",
+        "hint": "La pregunta pide la descripción del pasaje, no identificar una especie."
+      }
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Un gran pez, sin identificar su especie"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Una ballena, identificada expresamente"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Un tiburón, identificado expresamente"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Un cocodrilo, identificado expresamente"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "lectura-atenta"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "lectura-atenta"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/32JONRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "distractors",
+        "difficulty"
+      ],
+      "notes": [
+        "Se distingue explícitamente el detalle preguntado de otros episodios o de datos que el texto no especifica."
+      ]
+    }
+  },
+  {
+    "ref": "DETAIL_HARD_004",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "mcq",
+      "difficulty": "hard",
+      "category": "Bible",
+      "testament": "OT",
+      "verses": "Josué 2:18",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "Lee con atención",
+        "prompt": "¿Qué señal debía atar Rahab a la ventana según Josué 2:18?",
+        "answer_text": "Un cordón de grana",
+        "message": "Los espías indicaron un cordón de grana. La señal estaba en la ventana; no era una marca en la puerta ni una lámpara.",
+        "hint": "Fíjate en el objeto y en su color."
+      }
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Un cordón de grana"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Una cinta blanca"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Una rama de olivo"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Una lámpara encendida"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "lectura-atenta"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "lectura-atenta"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/06JOSRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "distractors",
+        "difficulty"
+      ],
+      "notes": [
+        "Se distingue explícitamente el detalle preguntado de otros episodios o de datos que el texto no especifica."
+      ]
+    }
+  },
+  {
+    "ref": "DETAIL_HARD_005",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "mcq",
+      "difficulty": "hard",
+      "category": "Bible",
+      "testament": "OT",
+      "verses": "1 Samuel 3:4-6",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "Lee con atención",
+        "prompt": "Aunque era Jehová quien llamaba, ¿a quién acudió Samuel al oír las primeras llamadas?",
+        "answer_text": "A Elí",
+        "message": "El lector sabe que llamaba Jehová, pero Samuel corrió a Elí porque creyó que él lo había llamado. La pregunta pide a quién acudió, no quién lo llamaba.",
+        "hint": "Distingue al que llama de aquel a quien Samuel va a buscar."
+      }
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "A Elí"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "A Saúl"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "A David"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "A su madre Ana"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "lectura-atenta"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "lectura-atenta"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/091SARV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "distractors",
+        "difficulty"
+      ],
+      "notes": [
+        "Se distingue explícitamente el detalle preguntado de otros episodios o de datos que el texto no especifica."
+      ]
+    }
+  },
+  {
+    "ref": "DETAIL_HARD_006",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "mcq",
+      "difficulty": "hard",
+      "category": "Bible",
+      "testament": "NT",
+      "verses": "Marcos 6:43-44",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "Lee con atención",
+        "prompt": "Después de alimentar a los cinco mil hombres en Marcos 6, ¿cuántos cestos llenos de sobras se recogieron?",
+        "answer_text": "Doce",
+        "message": "En Marcos 6 se recogen doce cestos después de alimentar a cinco mil hombres. Las siete espuertas pertenecen a la alimentación de los cuatro mil en Marcos 8.",
+        "hint": "No confundas este episodio con la alimentación de los cuatro mil."
+      }
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Doce"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Siete"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Cinco"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Cuatro"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "lectura-atenta"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "lectura-atenta"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/41MRKRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "distractors",
+        "difficulty"
+      ],
+      "notes": [
+        "Se distingue explícitamente el detalle preguntado de otros episodios o de datos que el texto no especifica."
+      ]
+    }
+  },
+  {
+    "ref": "DETAIL_ULTRA_001",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "mcq",
+      "difficulty": "ultra",
+      "category": "Bible",
+      "testament": "NT",
+      "verses": "Marcos 8:8-9",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "Lee con atención",
+        "prompt": "En la alimentación de los cuatro mil de Marcos 8, ¿cuántas espuertas de sobras se recogieron?",
+        "answer_text": "Siete",
+        "message": "Marcos 8 indica siete espuertas. Doce es la cantidad asociada a los cinco mil de Marcos 6; son dos episodios distintos.",
+        "hint": "Comprueba qué multitud menciona la pregunta."
+      }
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Siete"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Doce"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Cuatro"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Cinco"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "lectura-atenta"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "lectura-atenta"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/41MRKRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "distractors",
+        "difficulty"
+      ],
+      "notes": [
+        "Se distingue explícitamente el detalle preguntado de otros episodios o de datos que el texto no especifica."
+      ]
+    }
+  },
+  {
+    "ref": "DETAIL_ULTRA_002",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "mcq",
+      "difficulty": "ultra",
+      "category": "Bible",
+      "testament": "NT",
+      "verses": "Juan 4:2",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "Lee con atención",
+        "prompt": "Según la aclaración de Juan 4:2, ¿quiénes realizaban los bautismos, aunque se hablaba de la actividad de Jesús?",
+        "answer_text": "Los discípulos de Jesús",
+        "message": "Juan aclara que Jesús no bautizaba personalmente, sino sus discípulos. La precisión del versículo evita atribuirle esa acción directamente.",
+        "hint": "Presta atención a la aclaración entre paréntesis."
+      }
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Los discípulos de Jesús"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Jesús personalmente"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Solo Juan el Bautista"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Solo los sacerdotes del templo"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "lectura-atenta"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "lectura-atenta"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/43JHNRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "distractors",
+        "difficulty"
+      ],
+      "notes": [
+        "Se distingue explícitamente el detalle preguntado de otros episodios o de datos que el texto no especifica."
+      ]
+    }
+  },
+  {
+    "ref": "DETAIL_ULTRA_003",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "mcq",
+      "difficulty": "ultra",
+      "category": "Bible",
+      "testament": "NT",
+      "verses": "Hechos 12:13-16",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "Lee con atención",
+        "prompt": "Al reconocer la voz de Pedro, ¿qué hizo primero Rode según Hechos 12:14?",
+        "answer_text": "Corrió a avisar adentro sin abrirle",
+        "message": "Rode reconoció la voz de Pedro, pero de alegría corrió a avisar sin abrir. Pedro siguió llamando hasta que le abrieron.",
+        "hint": "La reacción de alegría no fue la que Pedro necesitaba para entrar."
+      }
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Corrió a avisar adentro sin abrirle"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Abrió inmediatamente la puerta"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Fue a buscar a los guardias"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Salió a acompañarlo por la calle"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "lectura-atenta"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "lectura-atenta"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/44ACTRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "distractors",
+        "difficulty"
+      ],
+      "notes": [
+        "Se distingue explícitamente el detalle preguntado de otros episodios o de datos que el texto no especifica."
+      ]
+    }
+  },
+  {
+    "ref": "DETAIL_ULTRA_004",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "mcq",
+      "difficulty": "ultra",
+      "category": "Bible",
+      "testament": "NT",
+      "verses": "Hechos 18:24-26",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "Lee con atención",
+        "prompt": "Antes de que Priscila y Aquila lo instruyeran más exactamente, ¿qué bautismo conocía Apolos según Hechos 18:25?",
+        "answer_text": "Solamente el bautismo de Juan",
+        "message": "Apolos era elocuente y conocía las Escrituras, pero el pasaje precisa que conocía solamente el bautismo de Juan. Su conocimiento tenía un límite concreto.",
+        "hint": "Distingue su conocimiento de las Escrituras de lo que sabía acerca del bautismo."
+      }
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Solamente el bautismo de Juan"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Solamente el bautismo de Moisés"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Los bautismos de Juan y de Jesús por igual"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "El pasaje dice que no conocía ningún bautismo"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "lectura-atenta"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "lectura-atenta"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/44ACTRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "distractors",
+        "difficulty"
+      ],
+      "notes": [
+        "Se distingue explícitamente el detalle preguntado de otros episodios o de datos que el texto no especifica."
+      ]
+    }
+  },
+  {
+    "ref": "DETAIL_ULTRA_005",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "mcq",
+      "difficulty": "ultra",
+      "category": "Bible",
+      "testament": "NT",
+      "verses": "Judas 1:9",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "Lee con atención",
+        "prompt": "¿Quién disputó con el diablo sobre el cuerpo de Moisés y dijo que el Señor lo reprendiera?",
+        "answer_text": "El arcángel Miguel",
+        "message": "Judas identifica al arcángel Miguel. Es fácil confundir los nombres de los ángeles, pero el pasaje da uno concreto y menciona el cuerpo de Moisés.",
+        "hint": "Fíjate tanto en el nombre como en aquello sobre lo que discutían."
+      }
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "El arcángel Miguel"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "El ángel Gabriel"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "El profeta Elías"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "El apóstol Pedro"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "lectura-atenta"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "lectura-atenta"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/65JUDRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "distractors",
+        "difficulty"
+      ],
+      "notes": [
+        "Se distingue explícitamente el detalle preguntado de otros episodios o de datos que el texto no especifica."
+      ]
+    }
+  },
+  {
+    "ref": "DETAIL_ULTRA_006",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "mcq",
+      "difficulty": "ultra",
+      "category": "Bible",
+      "testament": "NT",
+      "verses": "Juan 21:11",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "Lee con atención",
+        "prompt": "Según Juan 21:11, ¿qué ocurrió con la red llena de ciento cincuenta y tres peces grandes?",
+        "answer_text": "La red no se rompió",
+        "message": "El detalle sorprendente no es solo el número de peces: Juan señala que, a pesar de ser tantos, la red no se rompió.",
+        "hint": "El versículo contrasta la abundancia de peces con el estado de la red."
+      }
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "La red no se rompió"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "La red se rompió por el peso"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "La mitad de los peces escapó por una rotura"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Pedro tuvo que abandonar la red en el agua"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "lectura-atenta"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "lectura-atenta"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/43JHNRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "distractors",
+        "difficulty"
+      ],
+      "notes": [
+        "Se distingue explícitamente el detalle preguntado de otros episodios o de datos que el texto no especifica."
+      ]
+    }
+  },
+  {
+    "ref": "WHOAMI_EASY_001",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "mcq",
+      "difficulty": "easy",
+      "category": "Bible",
+      "testament": "OT",
+      "verses": "1 Samuel 17:12,34,49",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "¿Quién soy?",
+        "prompt": "¿Quién soy? Mi padre se llamaba Isaí.",
+        "answer_text": "David",
+        "message": "David era hijo de Isaí, cuidaba las ovejas de su padre y derrotó al filisteo con una honda y una piedra.",
+        "hint": "Antes de ser rey, cuidaba las ovejas de mi padre.\nVencí al filisteo con una honda y una piedra."
+      }
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "David"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Saúl"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Salomón"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Samuel"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "who-am-i"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "who-am-i"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/091SARV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "clues",
+        "distractors",
+        "difficulty"
+      ],
+      "notes": [
+        "Tres pistas progresivas basadas en los pasajes citados. Un punto por respuesta correcta, con independencia de las pistas consultadas."
+      ]
+    }
+  },
+  {
+    "ref": "WHOAMI_EASY_002",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "mcq",
+      "difficulty": "easy",
+      "category": "Bible",
+      "testament": "OT",
+      "verses": "Génesis 6:8,14,18",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "¿Quién soy?",
+        "prompt": "¿Quién soy? Hallé gracia ante los ojos de Jehová.",
+        "answer_text": "Noé",
+        "message": "Noé recibió las instrucciones para construir el arca y entrar en ella con su familia.",
+        "hint": "Dios me mandó construir un arca de madera.\nEntré en el arca con mi mujer, mis hijos y las mujeres de mis hijos."
+      }
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Noé"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Abraham"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Moisés"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Josué"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "who-am-i"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "who-am-i"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/01GENRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "clues",
+        "distractors",
+        "difficulty"
+      ],
+      "notes": [
+        "Tres pistas progresivas basadas en los pasajes citados. Un punto por respuesta correcta, con independencia de las pistas consultadas."
+      ]
+    }
+  },
+  {
+    "ref": "WHOAMI_MEDIUM_001",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "mcq",
+      "difficulty": "medium",
+      "category": "Bible",
+      "testament": "OT",
+      "verses": "Jueces 6:15,37; 7:7",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "¿Quién soy?",
+        "prompt": "¿Quién soy? Mi familia era pobre en Manasés, y yo era el menor de la casa de mi padre.",
+        "answer_text": "Gedeón",
+        "message": "Gedeón se presentó como el menor de su familia, pidió la señal del vellón y recibió la promesa de victoria con trescientos hombres.",
+        "hint": "Pedí una señal con un vellón de lana y el rocío.\nDios dijo que salvaría a Israel con los trescientos hombres que quedaron conmigo."
+      }
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Gedeón"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Sansón"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Jefté"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Barac"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "who-am-i"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "who-am-i"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/07JDGRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "clues",
+        "distractors",
+        "difficulty"
+      ],
+      "notes": [
+        "Tres pistas progresivas basadas en los pasajes citados. Un punto por respuesta correcta, con independencia de las pistas consultadas."
+      ]
+    }
+  },
+  {
+    "ref": "WHOAMI_MEDIUM_002",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "mcq",
+      "difficulty": "medium",
+      "category": "Bible",
+      "testament": "OT",
+      "verses": "Ester 2:7,17",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "¿Quién soy?",
+        "prompt": "¿Quién soy? Al quedar huérfana, fui criada por Mardoqueo.",
+        "answer_text": "Ester",
+        "message": "Ester, llamada también Hadassa, fue criada por Mardoqueo y llegó a ser reina en lugar de Vasti.",
+        "hint": "El rey me hizo reina en lugar de Vasti.\nTambién me llamaba Hadassa."
+      }
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Ester"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Rut"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Abigail"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Débora"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "who-am-i"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "who-am-i"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/17ESTRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "clues",
+        "distractors",
+        "difficulty"
+      ],
+      "notes": [
+        "Tres pistas progresivas basadas en los pasajes citados. Un punto por respuesta correcta, con independencia de las pistas consultadas."
+      ]
+    }
+  },
+  {
+    "ref": "WHOAMI_HARD_001",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "mcq",
+      "difficulty": "hard",
+      "category": "Bible",
+      "testament": "NT",
+      "verses": "Hechos 10:1-6",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "¿Quién soy?",
+        "prompt": "¿Quién soy? Vivía en Cesarea y oraba a Dios.",
+        "answer_text": "Cornelio",
+        "message": "Cornelio era un centurión de Cesarea. En una visión recibió la indicación de mandar a buscar a Pedro a Jope.",
+        "hint": "Era centurión de la compañía llamada la Italiana.\nRecibí la indicación de mandar a buscar a Pedro en Jope, donde se hospedaba con Simón el curtidor."
+      }
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Cornelio"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Felipe"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Pablo"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Ananías"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "who-am-i"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "who-am-i"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/44ACTRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "clues",
+        "distractors",
+        "difficulty"
+      ],
+      "notes": [
+        "Tres pistas progresivas basadas en los pasajes citados. Un punto por respuesta correcta, con independencia de las pistas consultadas."
+      ]
+    }
+  },
+  {
+    "ref": "WHOAMI_HARD_002",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "mcq",
+      "difficulty": "hard",
+      "category": "Bible",
+      "testament": "NT",
+      "verses": "Hechos 18:2-3,26",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "¿Quién soy?",
+        "prompt": "¿Quién soy? Mi esposo era natural del Ponto.",
+        "answer_text": "Priscila",
+        "message": "Priscila era la esposa de Aquila. Ambos compartían el oficio de Pablo y ayudaron a Apolos a comprender más exactamente el camino de Dios.",
+        "hint": "Trabajábamos haciendo tiendas, el mismo oficio de Pablo.\nJunto con mi esposo Aquila expliqué más exactamente el camino de Dios a Apolos."
+      }
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Priscila"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Lidia"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Febe"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Dorcas"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "who-am-i"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "who-am-i"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/44ACTRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "clues",
+        "distractors",
+        "difficulty"
+      ],
+      "notes": [
+        "Tres pistas progresivas basadas en los pasajes citados. Un punto por respuesta correcta, con independencia de las pistas consultadas."
+      ]
+    }
+  },
+  {
+    "ref": "WHOAMI_ULTRA_001",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "mcq",
+      "difficulty": "ultra",
+      "category": "Bible",
+      "testament": "OT",
+      "verses": "Jeremías 38:7-13",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "¿Quién soy?",
+        "prompt": "¿Quién soy? Servía en la casa del rey y supe que Jeremías había sido echado en una cisterna.",
+        "answer_text": "Ebed-melec",
+        "message": "Ebed-melec intercedió ante el rey por Jeremías. Preparó sogas y trapos para sacarlo de la cisterna sin lastimarlo.",
+        "hint": "Era un hombre etíope y pedí al rey que interviniera a favor del profeta.\nLlevé trapos viejos para proteger sus brazos al sacarlo con sogas."
+      }
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Ebed-melec"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Baruc"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Seraías"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Eliaquim"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "who-am-i"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "who-am-i"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/24JERRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "clues",
+        "distractors",
+        "difficulty"
+      ],
+      "notes": [
+        "Tres pistas progresivas basadas en los pasajes citados. Un punto por respuesta correcta, con independencia de las pistas consultadas."
+      ]
+    }
+  },
+  {
+    "ref": "WHOAMI_ULTRA_002",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "mcq",
+      "difficulty": "ultra",
+      "category": "Bible",
+      "testament": "OT",
+      "verses": "1 Reyes 18:3-4,12",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "¿Quién soy?",
+        "prompt": "¿Quién soy? Era mayordomo del rey Acab.",
+        "answer_text": "Abdías",
+        "message": "Abdías, el mayordomo de Acab, protegió y alimentó a cien profetas durante la persecución de Jezabel.",
+        "hint": "Temía a Jehová desde mi juventud.\nEscondí a cien profetas, de cincuenta en cincuenta en cuevas, y los alimenté con pan y agua."
+      }
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Abdías"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Elías"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Giezi"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Eliseo"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "who-am-i"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "who-am-i"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/111KIRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "clues",
+        "distractors",
+        "difficulty"
+      ],
+      "notes": [
+        "Tres pistas progresivas basadas en los pasajes citados. Un punto por respuesta correcta, con independencia de las pistas consultadas."
+      ]
+    }
+  },
+  {
+    "ref": "ORDER_EASY_001",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "ordering",
+      "difficulty": "easy",
+      "category": "Bible",
+      "testament": "OT",
+      "verses": "Génesis 6:14; 7:7,17; 9:13",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "Ordena la historia",
+        "prompt": "Ordena estos momentos de la historia de Noé.",
+        "answer_text": "Dios manda construir el arca → Noé y su familia entran en el arca → Las aguas del diluvio levantan el arca → Dios establece el arco en las nubes como señal del pacto",
+        "message": "Las instrucciones y la entrada en el arca preceden al diluvio; la señal del pacto viene después.",
+        "hint": "Distingue la preparación, el diluvio y lo que sucede después."
+      }
+    ],
+    "bible_ordering_answer": [
+      "37ed5576",
+      "7ba5e9a1",
+      "d7d19b1e",
+      "3daf7c18"
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "37ed5576",
+        "is_correct": 0,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Dios manda construir el arca"
+          }
+        ]
+      },
+      {
+        "option_key": "7ba5e9a1",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Noé y su familia entran en el arca"
+          }
+        ]
+      },
+      {
+        "option_key": "d7d19b1e",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Las aguas del diluvio levantan el arca"
+          }
+        ]
+      },
+      {
+        "option_key": "3daf7c18",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Dios establece el arco en las nubes como señal del pacto"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "chronology"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "chronology"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/01GENRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "chronology",
+        "difficulty"
+      ],
+      "notes": [
+        "Cuatro acontecimientos con un orden explícito en los pasajes. Un punto si la secuencia completa es correcta."
+      ]
+    }
+  },
+  {
+    "ref": "ORDER_EASY_002",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "ordering",
+      "difficulty": "easy",
+      "category": "Bible",
+      "testament": "NT",
+      "verses": "Mateo 2:1,11,14,23",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "Ordena la historia",
+        "prompt": "Ordena estos acontecimientos de la infancia de Jesús según Mateo 2.",
+        "answer_text": "Jesús nace en Belén → Los magos visitan al niño y le ofrecen regalos → José lleva al niño y a su madre a Egipto → La familia se establece en Nazaret",
+        "message": "Mateo relata el nacimiento y la visita de los magos antes de la huida a Egipto y del establecimiento en Nazaret.",
+        "hint": "Sigue los cambios de lugar del relato."
+      }
+    ],
+    "bible_ordering_answer": [
+      "5962bebb",
+      "768f1e49",
+      "c0ee199f",
+      "9bdd7094"
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "5962bebb",
+        "is_correct": 0,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Jesús nace en Belén"
+          }
+        ]
+      },
+      {
+        "option_key": "768f1e49",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Los magos visitan al niño y le ofrecen regalos"
+          }
+        ]
+      },
+      {
+        "option_key": "c0ee199f",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "José lleva al niño y a su madre a Egipto"
+          }
+        ]
+      },
+      {
+        "option_key": "9bdd7094",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "La familia se establece en Nazaret"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "chronology"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "chronology"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/40MATRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "chronology",
+        "difficulty"
+      ],
+      "notes": [
+        "Cuatro acontecimientos con un orden explícito en los pasajes. Un punto si la secuencia completa es correcta."
+      ]
+    }
+  },
+  {
+    "ref": "ORDER_MEDIUM_001",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "ordering",
+      "difficulty": "medium",
+      "category": "Bible",
+      "testament": "OT",
+      "verses": "Génesis 37:28; 41:14,41; 45:4",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "Ordena la historia",
+        "prompt": "Ordena estos acontecimientos de la vida de José.",
+        "answer_text": "José es vendido y llevado a Egipto → José sale de la cárcel para presentarse ante Faraón → Faraón pone a José sobre la tierra de Egipto → José revela su identidad a sus hermanos",
+        "message": "José llega vendido a Egipto, comparece ante Faraón, recibe autoridad y más tarde revela su identidad a sus hermanos.",
+        "hint": "Su encuentro con Faraón cambia su situación antes de la reunión con sus hermanos."
+      }
+    ],
+    "bible_ordering_answer": [
+      "c72d4355",
+      "45362870",
+      "5a2935a4",
+      "316c4c65"
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "c72d4355",
+        "is_correct": 0,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "José es vendido y llevado a Egipto"
+          }
+        ]
+      },
+      {
+        "option_key": "45362870",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "José sale de la cárcel para presentarse ante Faraón"
+          }
+        ]
+      },
+      {
+        "option_key": "5a2935a4",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Faraón pone a José sobre la tierra de Egipto"
+          }
+        ]
+      },
+      {
+        "option_key": "316c4c65",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "José revela su identidad a sus hermanos"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "chronology"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "chronology"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/01GENRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "chronology",
+        "difficulty"
+      ],
+      "notes": [
+        "Cuatro acontecimientos con un orden explícito en los pasajes. Un punto si la secuencia completa es correcta."
+      ]
+    }
+  },
+  {
+    "ref": "ORDER_MEDIUM_002",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "ordering",
+      "difficulty": "medium",
+      "category": "Bible",
+      "testament": "NT",
+      "verses": "Hechos 12:4,7,10,13",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "Ordena la historia",
+        "prompt": "Ordena estos momentos de la liberación de Pedro en Hechos 12.",
+        "answer_text": "Pedro queda preso bajo custodia de soldados → Un ángel despierta a Pedro y se le caen las cadenas → Pedro sale con el ángel por la puerta de hierro → Pedro llama a la puerta del patio donde lo oye Rode",
+        "message": "El ángel libera a Pedro de las cadenas y lo acompaña fuera; después Pedro llega a la casa y llama a la puerta.",
+        "hint": "No confundas la puerta de hierro de la prisión con la puerta del patio."
+      }
+    ],
+    "bible_ordering_answer": [
+      "8e77dee7",
+      "b344a2ed",
+      "b34c424a",
+      "cc1372f1"
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "8e77dee7",
+        "is_correct": 0,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Pedro queda preso bajo custodia de soldados"
+          }
+        ]
+      },
+      {
+        "option_key": "b344a2ed",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Un ángel despierta a Pedro y se le caen las cadenas"
+          }
+        ]
+      },
+      {
+        "option_key": "b34c424a",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Pedro sale con el ángel por la puerta de hierro"
+          }
+        ]
+      },
+      {
+        "option_key": "cc1372f1",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Pedro llama a la puerta del patio donde lo oye Rode"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "chronology"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "chronology"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/44ACTRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "chronology",
+        "difficulty"
+      ],
+      "notes": [
+        "Cuatro acontecimientos con un orden explícito en los pasajes. Un punto si la secuencia completa es correcta."
+      ]
+    }
+  },
+  {
+    "ref": "ORDER_HARD_001",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "ordering",
+      "difficulty": "hard",
+      "category": "Bible",
+      "testament": "NT",
+      "verses": "Hechos 9:3,8,17-18",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "Ordena la historia",
+        "prompt": "Ordena lo que le sucede a Saulo en el relato de Hechos 9.",
+        "answer_text": "Una luz del cielo rodea a Saulo cerca de Damasco → Lo llevan de la mano a Damasco porque no ve → Ananías entra y le impone las manos → Saulo recupera la vista y es bautizado",
+        "message": "La luz y la pérdida de visión preceden a la llegada de Ananías; la recuperación de la vista y el bautismo vienen después.",
+        "hint": "Fíjate en lo que ocurre en el camino y en lo que ocurre dentro de la casa."
+      }
+    ],
+    "bible_ordering_answer": [
+      "6820ec56",
+      "9773de23",
+      "ca410b25",
+      "842a6645"
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "6820ec56",
+        "is_correct": 0,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Una luz del cielo rodea a Saulo cerca de Damasco"
+          }
+        ]
+      },
+      {
+        "option_key": "9773de23",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Lo llevan de la mano a Damasco porque no ve"
+          }
+        ]
+      },
+      {
+        "option_key": "ca410b25",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Ananías entra y le impone las manos"
+          }
+        ]
+      },
+      {
+        "option_key": "842a6645",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Saulo recupera la vista y es bautizado"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "chronology"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "chronology"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/44ACTRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "chronology",
+        "difficulty"
+      ],
+      "notes": [
+        "Cuatro acontecimientos con un orden explícito en los pasajes. Un punto si la secuencia completa es correcta."
+      ]
+    }
+  },
+  {
+    "ref": "ORDER_HARD_002",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "ordering",
+      "difficulty": "hard",
+      "category": "Bible",
+      "testament": "NT",
+      "verses": "Marcos 9:2,4,7,9",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "Ordena la historia",
+        "prompt": "Ordena estos momentos de la transfiguración según Marcos 9.",
+        "answer_text": "Jesús lleva a Pedro, Jacobo y Juan a un monte y se transfigura → Elías y Moisés aparecen hablando con Jesús → Una voz sale de la nube y manda escuchar al Hijo amado → Al bajar del monte, Jesús manda no contar aún lo que han visto",
+        "message": "Marcos presenta la transfiguración, la aparición de Elías y Moisés, la voz de la nube y finalmente la instrucción al descender.",
+        "hint": "La instrucción de guardar silencio se da al bajar del monte."
+      }
+    ],
+    "bible_ordering_answer": [
+      "66945d0d",
+      "eaecfcb7",
+      "8c7dd9cb",
+      "b3632f5a"
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "66945d0d",
+        "is_correct": 0,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Jesús lleva a Pedro, Jacobo y Juan a un monte y se transfigura"
+          }
+        ]
+      },
+      {
+        "option_key": "eaecfcb7",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Elías y Moisés aparecen hablando con Jesús"
+          }
+        ]
+      },
+      {
+        "option_key": "8c7dd9cb",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Una voz sale de la nube y manda escuchar al Hijo amado"
+          }
+        ]
+      },
+      {
+        "option_key": "b3632f5a",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Al bajar del monte, Jesús manda no contar aún lo que han visto"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "chronology"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "chronology"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/41MRKRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "chronology",
+        "difficulty"
+      ],
+      "notes": [
+        "Cuatro acontecimientos con un orden explícito en los pasajes. Un punto si la secuencia completa es correcta."
+      ]
+    }
+  },
+  {
+    "ref": "ORDER_ULTRA_001",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "ordering",
+      "difficulty": "ultra",
+      "category": "Bible",
+      "testament": "NT",
+      "verses": "Juan 11:6,17,39,43",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "Ordena la historia",
+        "prompt": "Ordena estos detalles del relato de Lázaro en Juan 11.",
+        "answer_text": "Jesús permanece dos días donde está tras recibir la noticia → Jesús llega y encuentra que Lázaro lleva cuatro días en el sepulcro → Jesús manda quitar la piedra → Jesús llama a Lázaro para que salga",
+        "message": "La espera de dos días precede a la llegada; quitar la piedra precede a la llamada dirigida a Lázaro.",
+        "hint": "Separa la demora del viaje de las acciones delante del sepulcro."
+      }
+    ],
+    "bible_ordering_answer": [
+      "4108d84f",
+      "b210f41c",
+      "392f9954",
+      "04e92c1c"
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "4108d84f",
+        "is_correct": 0,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Jesús permanece dos días donde está tras recibir la noticia"
+          }
+        ]
+      },
+      {
+        "option_key": "b210f41c",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Jesús llega y encuentra que Lázaro lleva cuatro días en el sepulcro"
+          }
+        ]
+      },
+      {
+        "option_key": "392f9954",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Jesús manda quitar la piedra"
+          }
+        ]
+      },
+      {
+        "option_key": "04e92c1c",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Jesús llama a Lázaro para que salga"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "chronology"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "chronology"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/43JHNRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "chronology",
+        "difficulty"
+      ],
+      "notes": [
+        "Cuatro acontecimientos con un orden explícito en los pasajes. Un punto si la secuencia completa es correcta."
+      ]
+    }
+  },
+  {
+    "ref": "ORDER_ULTRA_002",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "ordering",
+      "difficulty": "ultra",
+      "category": "Bible",
+      "testament": "NT",
+      "verses": "Hechos 27:27,29,39,41",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "Ordena la historia",
+        "prompt": "Ordena estos detalles de la noche y el amanecer anteriores al naufragio de Pablo.",
+        "answer_text": "En la decimocuarta noche, los marineros sospechan que están cerca de tierra → Echan cuatro anclas desde la popa y esperan el día → Al amanecer, ven una ensenada con playa → La nave encalla y la popa comienza a romperse",
+        "message": "Hechos 27 distingue la sospecha nocturna, el fondeo, el reconocimiento de la costa al amanecer y el encallamiento.",
+        "hint": "La observación de la costa ocurre con la luz del día, después de echar las anclas."
+      }
+    ],
+    "bible_ordering_answer": [
+      "051b0f5f",
+      "57b839c0",
+      "644981d3",
+      "70b277f2"
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "051b0f5f",
+        "is_correct": 0,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "En la decimocuarta noche, los marineros sospechan que están cerca de tierra"
+          }
+        ]
+      },
+      {
+        "option_key": "57b839c0",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Echan cuatro anclas desde la popa y esperan el día"
+          }
+        ]
+      },
+      {
+        "option_key": "644981d3",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Al amanecer, ven una ensenada con playa"
+          }
+        ]
+      },
+      {
+        "option_key": "70b277f2",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "La nave encalla y la popa comienza a romperse"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "chronology"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "chronology"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/44ACTRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "chronology",
+        "difficulty"
+      ],
+      "notes": [
+        "Cuatro acontecimientos con un orden explícito en los pasajes. Un punto si la secuencia completa es correcta."
+      ]
+    }
+  },
+  {
+    "ref": "SPEAKER_EASY_001",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "mcq",
+      "difficulty": "easy",
+      "category": "Bible",
+      "testament": "NT",
+      "verses": "Juan 14:6",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "¿Quién lo dijo?",
+        "prompt": "¿Quién dijo «Yo soy el camino, y la verdad, y la vida»?",
+        "answer_text": "Jesús",
+        "message": "Jesús pronuncia estas palabras al responder a Tomás. El pasaje continúa explicando que nadie viene al Padre sino por él.",
+        "hint": "El personaje está hablando a sus discípulos."
+      }
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Jesús"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Moisés"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Pedro"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Juan el Bautista"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "who-said-it"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "who-said-it"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/43JHNRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "speaker",
+        "context",
+        "distractors",
+        "difficulty"
+      ],
+      "notes": [
+        "La atribución se comprueba en el contexto del pasaje, distinguiendo autor, narrador y personaje que habla."
+      ]
+    }
+  },
+  {
+    "ref": "SPEAKER_EASY_002",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "mcq",
+      "difficulty": "easy",
+      "category": "Bible",
+      "testament": "OT",
+      "verses": "1 Samuel 3:9-10",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "¿Quién lo dijo?",
+        "prompt": "Cuando Jehová volvió a llamarlo, ¿quién respondió «Habla, que tu siervo oye»?",
+        "answer_text": "Samuel",
+        "message": "Elí había enseñado a Samuel cómo responder, pero es Samuel quien pronuncia esta respuesta cuando Jehová vuelve a llamarlo.",
+        "hint": "Distingue a quien da la instrucción de quien después responde al llamado."
+      }
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Samuel"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Elí"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Saúl"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "David"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "who-said-it"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "who-said-it"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/091SARV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "speaker",
+        "context",
+        "distractors",
+        "difficulty"
+      ],
+      "notes": [
+        "La atribución se comprueba en el contexto del pasaje, distinguiendo autor, narrador y personaje que habla."
+      ]
+    }
+  },
+  {
+    "ref": "SPEAKER_MEDIUM_001",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "mcq",
+      "difficulty": "medium",
+      "category": "Bible",
+      "testament": "NT",
+      "verses": "Mateo 16:15-16",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "¿Quién lo dijo?",
+        "prompt": "¿Quién respondió a Jesús «Tú eres el Cristo, el Hijo del Dios viviente»?",
+        "answer_text": "Simón Pedro",
+        "message": "Mateo identifica a Simón Pedro como quien responde cuando Jesús pregunta a sus discípulos quién dicen ellos que es.",
+        "hint": "Es una respuesta a una pregunta de Jesús sobre su identidad."
+      }
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Simón Pedro"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Andrés"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Felipe"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Tomás"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "who-said-it"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "who-said-it"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/40MATRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "speaker",
+        "context",
+        "distractors",
+        "difficulty"
+      ],
+      "notes": [
+        "La atribución se comprueba en el contexto del pasaje, distinguiendo autor, narrador y personaje que habla."
+      ]
+    }
+  },
+  {
+    "ref": "SPEAKER_MEDIUM_002",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "mcq",
+      "difficulty": "medium",
+      "category": "Bible",
+      "testament": "NT",
+      "verses": "Juan 20:28",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "¿Quién lo dijo?",
+        "prompt": "¿Quién dijo a Jesús resucitado «¡Señor mío, y Dios mío!»?",
+        "answer_text": "Tomás",
+        "message": "Juan atribuye esta respuesta a Tomás en su encuentro con Jesús resucitado. No hay que confundirla con la confesión de Pedro en Mateo 16.",
+        "hint": "El encuentro ocurre después de la resurrección."
+      }
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Tomás"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Simón Pedro"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Juan"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Natanael"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "who-said-it"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "who-said-it"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/43JHNRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "speaker",
+        "context",
+        "distractors",
+        "difficulty"
+      ],
+      "notes": [
+        "La atribución se comprueba en el contexto del pasaje, distinguiendo autor, narrador y personaje que habla."
+      ]
+    }
+  },
+  {
+    "ref": "SPEAKER_HARD_001",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "mcq",
+      "difficulty": "hard",
+      "category": "Bible",
+      "testament": "NT",
+      "verses": "Juan 18:38",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "¿Quién lo dijo?",
+        "prompt": "En Juan 18:38 de la Reina-Valera 1909, ¿quién pregunta «¿Qué cosa es verdad?»?",
+        "answer_text": "Poncio Pilato",
+        "message": "Es Pilato quien formula la pregunta durante su diálogo con Jesús. Después sale a hablar con los judíos y declara que no encuentra delito en él.",
+        "hint": "La pregunta forma parte del interrogatorio de Jesús."
+      }
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Poncio Pilato"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Nicodemo"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Herodes"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Caifás"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "who-said-it"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "who-said-it"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/43JHNRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "speaker",
+        "context",
+        "distractors",
+        "difficulty"
+      ],
+      "notes": [
+        "La atribución se comprueba en el contexto del pasaje, distinguiendo autor, narrador y personaje que habla."
+      ]
+    }
+  },
+  {
+    "ref": "SPEAKER_HARD_002",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "mcq",
+      "difficulty": "hard",
+      "category": "Bible",
+      "testament": "NT",
+      "verses": "Juan 3:23,27-30",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "¿Quién lo dijo?",
+        "prompt": "¿Quién dijo, refiriéndose a Jesús, «A él conviene crecer, mas á mí menguar»?",
+        "answer_text": "Juan el Bautista",
+        "message": "El que habla es Juan el Bautista. Que la frase se encuentre en el Evangelio de Juan no convierte al evangelista en el personaje que la pronuncia.",
+        "hint": "Distingue al narrador del Evangelio del personaje que está hablando."
+      }
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Juan el Bautista"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "El apóstol Juan"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Simón Pedro"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Pablo"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "who-said-it"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "who-said-it"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/43JHNRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "speaker",
+        "context",
+        "distractors",
+        "difficulty"
+      ],
+      "notes": [
+        "La atribución se comprueba en el contexto del pasaje, distinguiendo autor, narrador y personaje que habla."
+      ]
+    }
+  },
+  {
+    "ref": "SPEAKER_ULTRA_001",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "mcq",
+      "difficulty": "ultra",
+      "category": "Bible",
+      "testament": "NT",
+      "verses": "Hechos 5:34,38-39",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "¿Quién lo dijo?",
+        "prompt": "¿Quién advirtió al concilio «no seáis tal vez hallados resistiendo á Dios»?",
+        "answer_text": "Gamaliel",
+        "message": "Gamaliel pide prudencia al concilio respecto a los apóstoles. Su razonamiento distingue entre una obra humana y una obra que viene de Dios.",
+        "hint": "El relato lo presenta como un fariseo y doctor de la ley respetado."
+      }
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Gamaliel"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Caifás"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Anás"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Esteban"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "who-said-it"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "who-said-it"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/44ACTRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "speaker",
+        "context",
+        "distractors",
+        "difficulty"
+      ],
+      "notes": [
+        "La atribución se comprueba en el contexto del pasaje, distinguiendo autor, narrador y personaje que habla."
+      ]
+    }
+  },
+  {
+    "ref": "SPEAKER_ULTRA_002",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "mcq",
+      "difficulty": "ultra",
+      "category": "Bible",
+      "testament": "NT",
+      "verses": "Hechos 26:28",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "¿Quién lo dijo?",
+        "prompt": "¿Quién dijo a Pablo «Por poco me persuades á ser Cristiano»?",
+        "answer_text": "Agripa",
+        "message": "Hechos atribuye estas palabras a Agripa. En este episodio también interviene Festo, pero no es él quien pronuncia esta frase.",
+        "hint": "No confundas a los dos personajes que escuchan la defensa de Pablo en este capítulo."
+      }
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Agripa"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Festo"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Félix"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "Galión"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "who-said-it"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "who-said-it"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/44ACTRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "speaker",
+        "context",
+        "distractors",
+        "difficulty"
+      ],
+      "notes": [
+        "La atribución se comprueba en el contexto del pasaje, distinguiendo autor, narrador y personaje que habla."
+      ]
+    }
+  },
+  {
+    "ref": "VERSE_EASY_001",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "mcq",
+      "difficulty": "easy",
+      "category": "Bible",
+      "testament": "NT",
+      "verses": "Juan 3:16",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "Completa el versículo",
+        "prompt": "Completa Juan 3:16 (Reina-Valera 1909): «Porque de tal manera amó Dios al ____, que ha dado á su Hijo unigénito»",
+        "answer_text": "mundo",
+        "message": "El texto dice: «Porque de tal manera amó Dios al mundo, que ha dado á su Hijo unigénito». La frase habla del alcance del amor de Dios.",
+        "hint": "La palabra señala a quién amó Dios."
+      }
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "mundo"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "cielo"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "pueblo"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "templo"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "complete-verse"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "complete-verse"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/43JHNRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "edition",
+        "distractors",
+        "difficulty"
+      ],
+      "notes": [
+        "Se omite una sola palabra del texto de Reina-Valera 1909, indicada explícitamente en la pregunta. La explicación muestra el fragmento completo."
+      ]
+    }
+  },
+  {
+    "ref": "VERSE_EASY_002",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "mcq",
+      "difficulty": "easy",
+      "category": "Bible",
+      "testament": "OT",
+      "verses": "Génesis 1:1",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "Completa el versículo",
+        "prompt": "Completa Génesis 1:1 (Reina-Valera 1909): «En el principio crió Dios los cielos y la ____.»",
+        "answer_text": "tierra",
+        "message": "El texto dice: «En el principio crió Dios los cielos y la tierra». El primer versículo presenta a Dios como creador de los cielos y la tierra.",
+        "hint": "Piensa en lo que se menciona junto a los cielos."
+      }
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "tierra"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "luna"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "luz"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "ciudad"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "complete-verse"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "complete-verse"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/01GENRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "edition",
+        "distractors",
+        "difficulty"
+      ],
+      "notes": [
+        "Se omite una sola palabra del texto de Reina-Valera 1909, indicada explícitamente en la pregunta. La explicación muestra el fragmento completo."
+      ]
+    }
+  },
+  {
+    "ref": "VERSE_MEDIUM_001",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "mcq",
+      "difficulty": "medium",
+      "category": "Bible",
+      "testament": "NT",
+      "verses": "Mateo 5:14",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "Completa el versículo",
+        "prompt": "Completa Mateo 5:14 (Reina-Valera 1909): «Vosotros sois la ____ del mundo»",
+        "answer_text": "luz",
+        "message": "El texto dice: «Vosotros sois la luz del mundo». Jesús usa la imagen de la luz en este versículo. La sal aparece en el versículo anterior; no hay que confundir las dos imágenes.",
+        "hint": "Distingue esta imagen de la que aparece en Mateo 5:13."
+      }
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "luz"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "sal"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "voz"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "fuerza"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "complete-verse"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "complete-verse"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/40MATRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "edition",
+        "distractors",
+        "difficulty"
+      ],
+      "notes": [
+        "Se omite una sola palabra del texto de Reina-Valera 1909, indicada explícitamente en la pregunta. La explicación muestra el fragmento completo."
+      ]
+    }
+  },
+  {
+    "ref": "VERSE_MEDIUM_002",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "mcq",
+      "difficulty": "medium",
+      "category": "Bible",
+      "testament": "NT",
+      "verses": "Juan 15:5",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "Completa el versículo",
+        "prompt": "Completa Juan 15:5 (Reina-Valera 1909): «Yo soy la ____, vosotros los pámpanos»",
+        "answer_text": "vid",
+        "message": "El texto dice: «Yo soy la vid, vosotros los pámpanos». Jesús se presenta como la vid y a sus discípulos como los pámpanos, unidos a él para llevar fruto.",
+        "hint": "La imagen compara a Jesús con una planta y a los discípulos con sus ramas."
+      }
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "vid"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "semilla"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "raíz"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "oliva"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "complete-verse"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "complete-verse"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/43JHNRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "edition",
+        "distractors",
+        "difficulty"
+      ],
+      "notes": [
+        "Se omite una sola palabra del texto de Reina-Valera 1909, indicada explícitamente en la pregunta. La explicación muestra el fragmento completo."
+      ]
+    }
+  },
+  {
+    "ref": "VERSE_HARD_001",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "mcq",
+      "difficulty": "hard",
+      "category": "Bible",
+      "testament": "NT",
+      "verses": "Juan 1:47",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "Completa el versículo",
+        "prompt": "Completa Juan 1:47 (Reina-Valera 1909): «He aquí un verdadero Israelita, en el cual no hay ____.»",
+        "answer_text": "engaño",
+        "message": "El texto dice: «He aquí un verdadero Israelita, en el cual no hay engaño». Jesús dice estas palabras de Natanael. La descripción señala su sinceridad; el versículo no dice que no tuviera pecado.",
+        "hint": "La palabra se relaciona con la sinceridad."
+      }
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "engaño"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "temor"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "pecado"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "tristeza"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "complete-verse"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "complete-verse"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/43JHNRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "edition",
+        "distractors",
+        "difficulty"
+      ],
+      "notes": [
+        "Se omite una sola palabra del texto de Reina-Valera 1909, indicada explícitamente en la pregunta. La explicación muestra el fragmento completo."
+      ]
+    }
+  },
+  {
+    "ref": "VERSE_HARD_002",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "mcq",
+      "difficulty": "hard",
+      "category": "Bible",
+      "testament": "NT",
+      "verses": "Mateo 12:20",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "Completa el versículo",
+        "prompt": "Completa Mateo 12:20 (Reina-Valera 1909): «La caña cascada no quebrará, y el pábilo que humea no ____»",
+        "answer_text": "apagará",
+        "message": "El texto dice: «La caña cascada no quebrará, y el pábilo que humea no apagará». El pasaje presenta dos acciones que no hará: quebrar la caña cascada y apagar el pábilo que humea.",
+        "hint": "Observa el paralelismo entre la caña dañada y la llama débil."
+      }
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "apagará"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "encenderá"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "olvidará"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "levantará"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "complete-verse"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "complete-verse"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/40MATRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "edition",
+        "distractors",
+        "difficulty"
+      ],
+      "notes": [
+        "Se omite una sola palabra del texto de Reina-Valera 1909, indicada explícitamente en la pregunta. La explicación muestra el fragmento completo."
+      ]
+    }
+  },
+  {
+    "ref": "VERSE_ULTRA_001",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "mcq",
+      "difficulty": "ultra",
+      "category": "Bible",
+      "testament": "OT",
+      "verses": "Génesis 49:10",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "Completa el versículo",
+        "prompt": "Completa Génesis 49:10 (Reina-Valera 1909): «No será quitado el ____ de Judá»",
+        "answer_text": "cetro",
+        "message": "El texto dice: «No será quitado el cetro de Judá». La palabra empleada es cetro, un símbolo de autoridad. No se debe sustituir por otro objeto de forma parecida.",
+        "hint": "Se trata de un símbolo de autoridad real."
+      }
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "cetro"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "cayado"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "escudo"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "báculo"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "complete-verse"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "complete-verse"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/01GENRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "edition",
+        "distractors",
+        "difficulty"
+      ],
+      "notes": [
+        "Se omite una sola palabra del texto de Reina-Valera 1909, indicada explícitamente en la pregunta. La explicación muestra el fragmento completo."
+      ]
+    }
+  },
+  {
+    "ref": "VERSE_ULTRA_002",
+    "review_status": "approved",
+    "bible_questions": {
+      "qtype": "mcq",
+      "difficulty": "ultra",
+      "category": "Bible",
+      "testament": "NT",
+      "verses": "Hechos 24:16",
+      "explanation_key": null,
+      "is_active": 1,
+      "created_at": null
+    },
+    "bible_question_translations": [
+      {
+        "lang": "es",
+        "title": "Completa el versículo",
+        "prompt": "Completa Hechos 24:16 (Reina-Valera 1909): «Y por esto, procuro yo tener siempre ____ sin remordimiento acerca de Dios y acerca de los hombres.»",
+        "answer_text": "conciencia",
+        "message": "El texto dice: «Y por esto, procuro yo tener siempre conciencia sin remordimiento acerca de Dios y acerca de los hombres». Pablo habla de su conciencia durante su defensa ante Félix. La palabra identifica su responsabilidad moral delante de Dios y de los hombres.",
+        "hint": "Se refiere al juicio moral sobre sus propios actos."
+      }
+    ],
+    "bible_mcq_options": [
+      {
+        "option_key": "A",
+        "is_correct": 1,
+        "sort_order": 1,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "conciencia"
+          }
+        ]
+      },
+      {
+        "option_key": "B",
+        "is_correct": 0,
+        "sort_order": 2,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "paciencia"
+          }
+        ]
+      },
+      {
+        "option_key": "C",
+        "is_correct": 0,
+        "sort_order": 3,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "esperanza"
+          }
+        ]
+      },
+      {
+        "option_key": "D",
+        "is_correct": 0,
+        "sort_order": 4,
+        "bible_mcq_option_translations": [
+          {
+            "lang": "es",
+            "option_text": "confianza"
+          }
+        ]
+      }
+    ],
+    "bible_tags": [
+      "editorial-reviewed",
+      "complete-verse"
+    ],
+    "bible_question_tags": [
+      "editorial-reviewed",
+      "complete-verse"
+    ],
+    "editorial_review": {
+      "reviewed_on": "2026-11-02",
+      "edition": "Reina-Valera 1909",
+      "source_revision": "84a071324be17c7c66db17dd204d7804e66d728b",
+      "source_url": "https://github.com/BibleAquifer/ReinaValera1909/blob/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/44ACTRV09.SFM",
+      "checks": [
+        "answer",
+        "passage",
+        "wording",
+        "edition",
+        "distractors",
+        "difficulty"
+      ],
+      "notes": [
+        "Se omite una sola palabra del texto de Reina-Valera 1909, indicada explícitamente en la pregunta. La explicación muestra el fragmento completo."
+      ]
     }
   }
 ]

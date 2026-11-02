@@ -24,7 +24,7 @@ class BibleQuestionSeeder extends Seeder
                 Validator::make($item, [
                     'ref' => ['required', 'string', 'max:80'],
                     'review_status' => ['sometimes', Rule::in(['pending', 'approved'])],
-                    'bible_questions.qtype' => ['required', Rule::in(['free', 'true_false', 'mcq'])],
+                    'bible_questions.qtype' => ['required', Rule::in(['free', 'true_false', 'mcq', 'ordering'])],
                     'bible_questions.difficulty' => ['required', Rule::in(['easy', 'medium', 'hard', 'ultra'])],
                     'bible_questions.category' => ['required', 'string', 'max:80'],
                     'bible_questions.testament' => ['required', Rule::in(['OT', 'NT'])],
@@ -37,6 +37,13 @@ class BibleQuestionSeeder extends Seeder
                 $data = $item['bible_questions'];
                 if ($data['qtype'] === 'mcq' && (count($item['bible_mcq_options'] ?? []) < 2 || count(array_filter($item['bible_mcq_options'], fn (array $option): bool => (bool) $option['is_correct'])) !== 1)) {
                     throw new RuntimeException('Invalid multiple-choice answers: '.$item['ref']);
+                }
+                if ($data['qtype'] === 'ordering') {
+                    $keys = array_column($item['bible_mcq_options'] ?? [], 'option_key');
+                    $sequence = $item['bible_ordering_answer'] ?? [];
+                    if (count($keys) < 2 || count($keys) > 8 || count($keys) !== count(array_unique($keys)) || count($sequence) !== count($keys) || array_diff($keys, $sequence) !== [] || count(array_unique($sequence)) !== count($sequence)) {
+                        throw new RuntimeException('Invalid ordering sequence: '.$item['ref']);
+                    }
                 }
                 if ($data['qtype'] === 'free' && empty($item['bible_free_answers'])) {
                     throw new RuntimeException('Missing accepted answers: '.$item['ref']);
@@ -51,7 +58,7 @@ class BibleQuestionSeeder extends Seeder
                     'is_active' => $data['is_active'] ?? true,
                     'review_status' => $item['review_status'] ?? 'approved',
                     'is_true' => $item['bible_true_false_answers']['is_true'] ?? null,
-                    'accepted_answers' => $item['bible_free_answers'] ?? [],
+                    'accepted_answers' => $data['qtype'] === 'ordering' ? [['answer' => json_encode($item['bible_ordering_answer'], JSON_THROW_ON_ERROR), 'is_primary' => 1]] : ($item['bible_free_answers'] ?? []),
                     'tags' => array_values(array_unique($item['bible_tags'] ?? [])),
                 ]);
                 foreach ($item['bible_question_translations'] as $translation) {

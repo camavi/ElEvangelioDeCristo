@@ -34,7 +34,7 @@ class BibleQuizController extends Controller
     public function review(): View
     {
         abort_unless(app()->environment('local'), 404);
-        $questions = BibleQuestion::where(fn ($query) => $query->where('review_status', 'pending')->orWhere('ref', 'like', 'DRAFT_%'))->with(['translations', 'options'])->orderBy('difficulty')->orderBy('ref')->get();
+        $questions = BibleQuestion::where(fn ($query) => $query->where('review_status', 'pending')->orWhere('ref', 'like', 'DRAFT_%')->orWhere('ref', 'like', 'DETAIL_%')->orWhere('ref', 'like', 'WHOAMI_%')->orWhere('ref', 'like', 'ORDER_%')->orWhere('ref', 'like', 'SPEAKER_%')->orWhere('ref', 'like', 'VERSE_%'))->with(['translations', 'options'])->orderBy('difficulty')->orderBy('ref')->get();
 
         return view('quiz-review', ['questions' => $questions, 'levels' => BibleQuiz::LEVELS]);
     }
