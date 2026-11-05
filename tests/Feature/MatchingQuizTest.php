@@ -33,9 +33,9 @@ class MatchingQuizTest extends TestCase
         $this->seed(BibleQuestionSeeder::class);
         $quiz = app(BibleQuiz::class);
         $questions = BibleQuestion::where('qtype', 'matching')->with(['translations', 'options'])->get();
-        $this->assertCount(142, $questions);
+        $this->assertCount(342, $questions);
         foreach (array_keys(BibleQuiz::LEVELS) as $level) {
-            $this->assertCount(in_array($level, ['easy', 'medium'], true) ? 26 : 45, $questions->where('difficulty', $level));
+            $this->assertCount(['easy' => 56, 'medium' => 66, 'hard' => 110, 'ultra' => 110][$level], $questions->where('difficulty', $level));
         }
         foreach ($questions as $question) {
             $expected = json_decode($question->accepted_answers[0]['answer'], true);

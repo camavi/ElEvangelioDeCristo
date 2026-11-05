@@ -88,9 +88,9 @@ class BibleQuestionExpansionTest extends TestCase
         $historical = $quiz->create('hard', 40);
         $publicBeforeImport = $quiz->state($historical);
         $this->artisan('bible:import')
-            ->expectsOutputToContain('2188 question records stored')
-            ->expectsOutputToContain('1000 unique playable questions across all levels.')
-            ->expectsOutputToContain('easy: 204 · medium: 204 · hard: 302 · ultra: 302')
+            ->expectsOutputToContain('3188 question records stored')
+            ->expectsOutputToContain('2000 unique playable questions across all levels.')
+            ->expectsOutputToContain('easy: 354 · medium: 404 · hard: 627 · ultra: 627')
             ->assertSuccessful();
         $this->assertSame($identifiers, BibleQuestion::pluck('id', 'ref')->all());
         $this->assertSame($publicBeforeImport, $quiz->state($historical));

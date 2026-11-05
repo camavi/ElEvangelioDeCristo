@@ -52,7 +52,7 @@ class CompleteVerseQuizTest extends TestCase
         $quiz = app(BibleQuiz::class);
         foreach (array_keys(BibleQuiz::LEVELS) as $level) {
             $ids = BibleQuestion::where('difficulty', $level)->whereJsonContains('tags', 'complete-verse')->pluck('id')->all();
-            $this->assertCount(in_array($level, ['easy', 'medium'], true) ? 41 : 80, $ids);
+            $this->assertCount(['easy' => 76, 'medium' => 96, 'hard' => 185, 'ultra' => 185][$level], $ids);
             foreach (BibleQuiz::LENGTHS as $length) {
                 $run = $quiz->create($level, $length);
                 if ($length > 5) {

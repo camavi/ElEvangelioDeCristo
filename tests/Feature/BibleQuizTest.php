@@ -26,22 +26,22 @@ class BibleQuizTest extends TestCase
     public function test_catalog_import_is_repeatable_and_enables_forty_reviewed_questions_per_level(): void
     {
         $this->seed(BibleQuestionSeeder::class);
-        $this->assertDatabaseCount('bible_questions', 2188);
-        $this->assertDatabaseCount('bible_question_translations', 4588);
+        $this->assertDatabaseCount('bible_questions', 3188);
+        $this->assertDatabaseCount('bible_question_translations', 5588);
         $this->assertSame(0, BibleQuestion::where('review_status', 'pending')->count());
         $this->assertSame(136, BibleQuestion::where('ref', 'like', 'DRAFT_%')->where('review_status', 'approved')->where('is_active', true)->count());
         $this->seed(BibleQuestionSeeder::class);
-        $this->assertDatabaseCount('bible_questions', 2188);
-        $this->assertDatabaseCount('bible_question_translations', 4588);
+        $this->assertDatabaseCount('bible_questions', 3188);
+        $this->assertDatabaseCount('bible_question_translations', 5588);
         $quiz = app(BibleQuiz::class);
-        $this->assertSame(['easy' => 204, 'medium' => 204, 'hard' => 302, 'ultra' => 302], $quiz->availability());
+        $this->assertSame(['easy' => 354, 'medium' => 404, 'hard' => 627, 'ultra' => 627], $quiz->availability());
         foreach (array_keys(BibleQuiz::LEVELS) as $level) {
             $run = $quiz->create($level, 40);
             $this->assertCount(40, array_unique($run['ids']));
             $this->assertSame(40, BibleQuestion::whereIn('id', $run['ids'])->where('review_status', 'approved')->where('is_active', true)->count());
         }
         $this->app->detectEnvironment(fn (): string => 'local');
-        $this->assertSame(['easy' => 204, 'medium' => 204, 'hard' => 302, 'ultra' => 302], $quiz->availability());
+        $this->assertSame(['easy' => 354, 'medium' => 404, 'hard' => 627, 'ultra' => 627], $quiz->availability());
     }
 
     public function test_editorial_answers_accept_valid_alternatives_and_reject_incorrect_ones(): void

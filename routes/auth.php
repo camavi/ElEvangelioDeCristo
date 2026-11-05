@@ -7,6 +7,7 @@ use App\Http\Controllers\Auth\PasswordRecoveryController;
 use App\Http\Controllers\Auth\RegistrationController;
 use App\Http\Controllers\Auth\SessionController;
 use App\Http\Controllers\BibleQuizController;
+use App\Http\Controllers\DailyReadingAdminController;
 use App\Http\Controllers\QuestionReviewController;
 use App\Http\Controllers\QuizChallengeController;
 use Illuminate\Support\Facades\Route;
@@ -29,6 +30,13 @@ Route::middleware('account.private')->group(function (): void {
         Route::post('/verificar-correo', [EmailVerificationController::class, 'resend'])->middleware('throttle:1,1,verify-resend')->name('verification.send');
         Route::middleware('verified')->group(function (): void {
             Route::get('/mi-espacio', [AccountController::class, 'show'])->name('dashboard');
+            Route::middleware('can:manage-daily-readings')->group(function (): void {
+                Route::get('/mi-espacio/palabra', [DailyReadingAdminController::class, 'index'])->name('account.daily');
+                Route::patch('/mi-espacio/palabra/configuracion', [DailyReadingAdminController::class, 'settings'])->middleware('throttle:10,1,daily-settings')->block()->name('account.daily.settings');
+                Route::get('/mi-espacio/palabra/{reading}/editar', [DailyReadingAdminController::class, 'edit'])->whereNumber('reading')->name('account.daily.edit');
+                Route::patch('/mi-espacio/palabra/{reading}', [DailyReadingAdminController::class, 'update'])->whereNumber('reading')->middleware('throttle:30,1,daily-edit')->block()->name('account.daily.update');
+                Route::post('/mi-espacio/palabra/{reading}/aprobar', [DailyReadingAdminController::class, 'approve'])->whereNumber('reading')->middleware('throttle:30,1,daily-approve')->block()->name('account.daily.approve');
+            });
             Route::get('/mi-espacio/preguntas', [QuestionReviewController::class, 'index'])->middleware('can:review-bible-questions')->name('account.questions');
             Route::patch('/mi-espacio/preguntas/{question}', [QuestionReviewController::class, 'update'])->whereNumber('question')->middleware(['can:review-bible-questions', 'throttle:60,1'])->block()->name('account.questions.update');
             Route::get('/mi-espacio/repaso', [BibleQuizController::class, 'index'])->name('account.practice');

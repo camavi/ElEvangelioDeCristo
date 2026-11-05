@@ -4,6 +4,7 @@
 @push('styles')
 <link rel="stylesheet" href="{{ asset('css/account.css') }}">
 @can('review-bible-questions')
+<link rel="stylesheet" href="{{ asset('css/daily-readings.css') }}?v={{ hash_file('sha256', public_path('css/daily-readings.css')) }}">
 <link rel="stylesheet" href="{{ asset('css/question-review.css') }}?v={{ hash_file('sha256', public_path('css/question-review.css')) }}">
 @endcan
 @endpush
@@ -14,6 +15,9 @@
 @include('auth.messages')
 @can('review-bible-questions')
 <aside class="dashboard-panel review-admin-panel"><div><p class="eyebrow">Administración</p><h2>Revisar las preguntas bíblicas</h2><p>Comprueba las respuestas y guarda tu avance en la revisión del catálogo.</p></div><a class="button" href="{{ route('account.questions') }}">Revisar preguntas →</a></aside>
+@endcan
+@can('manage-daily-readings')
+<aside class="daily-admin-link"><div><p class="eyebrow">Una nueva Palabra, cada día</p><h2>Una Palabra para Hoy</h2><p>Prepara las 365 lecturas, prueba el calendario y decide cuándo compartirlas con todos.</p></div><a class="button" href="{{ route('account.daily') }}">Abrir calendario editorial →</a></aside>
 @endcan
 <div class="dashboard-identity"><span class="verified-pill">✓ Correo verificado</span><span>{{ auth()->user()->email }}</span><span>Miembro desde {{ auth()->user()->created_at->format('d/m/Y') }}</span></div>
 <nav class="dashboard-nav" aria-label="Secciones de mi espacio"><a href="#resumen">Mi recorrido</a><a href="{{ route('account.attempts') }}">Mis retos</a><a href="{{ route('account.saved') }}">Mis favoritos</a><a href="#mi-cuenta">Mi cuenta</a></nav>

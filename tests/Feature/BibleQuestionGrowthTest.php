@@ -105,6 +105,6 @@ class BibleQuestionGrowthTest extends TestCase
                 }
             }
         }
-        $this->assertSame(['easy' => 204, 'medium' => 204, 'hard' => 302, 'ultra' => 302], $quiz->availability());
+        $this->assertSame(['easy' => 354, 'medium' => 404, 'hard' => 627, 'ultra' => 627], $quiz->availability());
     }
 }

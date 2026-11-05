@@ -2,6 +2,7 @@
 
 namespace Database\Seeders;
 
+use App\BibleQuestionCatalog;
 use App\BibleQuestionReview;
 use App\Models\BibleQuestion;
 use Illuminate\Database\Seeder;
@@ -14,16 +15,8 @@ class BibleQuestionSeeder extends Seeder
 {
     public function run(): void
     {
-        $items = json_decode(file_get_contents(resource_path('data/bible-questions.json')), true, flags: JSON_THROW_ON_ERROR);
-        $drafts = json_decode(file_get_contents(resource_path('data/bible-questions-draft.json')), true, flags: JSON_THROW_ON_ERROR);
-        $expansion = json_decode(file_get_contents(resource_path('data/bible-questions-expansion.json')), true, flags: JSON_THROW_ON_ERROR);
-        $growth = json_decode(file_get_contents(resource_path('data/bible-questions-growth.json')), true, flags: JSON_THROW_ON_ERROR);
-        $items = array_merge($items, $drafts, $expansion, $growth);
-        if (! is_array($items) || $items === [] || count($items) !== count(array_unique(array_column($items, 'ref')))) {
-            throw new RuntimeException('Question data is empty or has duplicate references.');
-        }
-        DB::transaction(function () use ($items): void {
-            foreach ($items as $item) {
+        DB::transaction(function (): void {
+            foreach (app(BibleQuestionCatalog::class)->items() as $item) {
                 Validator::make($item, [
                     'ref' => ['required', 'string', 'max:80'],
                     'review_status' => ['sometimes', Rule::in(['pending', 'approved'])],

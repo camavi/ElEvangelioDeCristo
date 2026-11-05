@@ -2,12 +2,14 @@
 
 namespace App\Providers;
 
+use App\DailyReadings;
 use App\Models\User;
 use Illuminate\Cache\RateLimiting\Limit;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Gate;
 use Illuminate\Support\Facades\RateLimiter;
 use Illuminate\Support\Facades\URL;
+use Illuminate\Support\Facades\View;
 use Illuminate\Support\ServiceProvider;
 use Illuminate\Support\Str;
 
@@ -27,6 +29,8 @@ class AppServiceProvider extends ServiceProvider
     public function boot(): void
     {
         Gate::define('review-bible-questions', fn (User $user): bool => $user->hasVerifiedEmail() && Str::lower($user->email) === 'ccamavi@gmail.com');
+        Gate::define('manage-daily-readings', fn (User $user): bool => Gate::forUser($user)->allows('review-bible-questions'));
+        View::composer('layout', fn (\Illuminate\Contracts\View\View $view) => $view->with('dailyAvailable', (bool) app(DailyReadings::class)->settings()?->is_public));
         if ($this->app->environment('production')) {
             URL::forceRootUrl(config('app.url'));
             URL::forceScheme(parse_url(config('app.url'), PHP_URL_SCHEME) ?: 'https');

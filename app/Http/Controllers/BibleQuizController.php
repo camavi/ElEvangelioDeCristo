@@ -47,7 +47,7 @@ class BibleQuizController extends Controller
     public function review(): View
     {
         abort_unless(app()->environment('local'), 404);
-        $questions = BibleQuestion::where(fn ($query) => $query->where('review_status', 'pending')->orWhere('ref', 'like', 'DRAFT_%')->orWhere('ref', 'like', 'DETAIL_%')->orWhere('ref', 'like', 'WHOAMI_%')->orWhere('ref', 'like', 'ORDER_%')->orWhere('ref', 'like', 'SPEAKER_%')->orWhere('ref', 'like', 'VERSE_%')->orWhere('ref', 'like', 'MATCH_%')->orWhere('ref', 'like', 'ODD_%')->orWhere('ref', 'like', 'WHERE_%')->orWhere('ref', 'like', 'MULTI_%')->orWhere('ref', 'like', 'EXPAND_%')->orWhere('ref', 'like', 'GROW_%'))->with(['translations', 'options'])->orderBy('difficulty')->orderBy('ref')->get();
+        $questions = BibleQuestion::where(fn ($query) => $query->where('review_status', 'pending')->orWhere('ref', 'like', 'DRAFT_%')->orWhere('ref', 'like', 'DETAIL_%')->orWhere('ref', 'like', 'WHOAMI_%')->orWhere('ref', 'like', 'ORDER_%')->orWhere('ref', 'like', 'SPEAKER_%')->orWhere('ref', 'like', 'VERSE_%')->orWhere('ref', 'like', 'MATCH_%')->orWhere('ref', 'like', 'ODD_%')->orWhere('ref', 'like', 'WHERE_%')->orWhere('ref', 'like', 'MULTI_%')->orWhere('ref', 'like', 'EXPAND_%')->orWhere('ref', 'like', 'GROW_%')->orWhere('ref', 'like', 'FINAL_%'))->with(['translations', 'options'])->orderBy('difficulty')->orderBy('ref')->get();
 
         return view('quiz-review', ['questions' => $questions, 'levels' => BibleQuiz::LEVELS]);
     }

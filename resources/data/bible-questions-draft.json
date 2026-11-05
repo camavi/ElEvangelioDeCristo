@@ -14033,10 +14033,10 @@
       {
         "lang": "es",
         "title": "Completa el versículo",
-        "prompt": "Completa Juan 3:16: «Porque de tal manera amó Dios al ____, que ha dado á su Hijo unigénito»",
+        "prompt": "Completa literalmente Juan 3:16: «Porque de tal manera amó Dios al ____, que ha dado á su Hijo unigénito»",
         "answer_text": "mundo",
         "message": "El texto dice: «Porque de tal manera amó Dios al mundo, que ha dado á su Hijo unigénito». La frase habla del alcance del amor de Dios.",
-        "hint": "La palabra señala a quién amó Dios."
+        "hint": "Recuerda las palabras del fragmento citado; el ejercicio pide su formulación concreta, no un sinónimo."
       }
     ],
     "bible_mcq_options": [
@@ -14108,7 +14108,16 @@
       ],
       "notes": [
         "Se omite una sola palabra del texto de Reina-Valera 1909, indicada explícitamente en la pregunta. La explicación muestra el fragmento completo."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     }
   },
   {
@@ -14128,10 +14137,10 @@
       {
         "lang": "es",
         "title": "Completa el versículo",
-        "prompt": "Completa Génesis 1:1: «En el principio crió Dios los cielos y la ____.»",
+        "prompt": "Completa literalmente Génesis 1:1: «En el principio crió Dios los cielos y la ____.»",
         "answer_text": "tierra",
         "message": "El texto dice: «En el principio crió Dios los cielos y la tierra». El primer versículo presenta a Dios como creador de los cielos y la tierra.",
-        "hint": "Piensa en lo que se menciona junto a los cielos."
+        "hint": "Recuerda las palabras del fragmento citado; el ejercicio pide su formulación concreta, no un sinónimo."
       }
     ],
     "bible_mcq_options": [
@@ -14203,7 +14212,16 @@
       ],
       "notes": [
         "Se omite una sola palabra del texto de Reina-Valera 1909, indicada explícitamente en la pregunta. La explicación muestra el fragmento completo."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     }
   },
   {
@@ -14223,10 +14241,10 @@
       {
         "lang": "es",
         "title": "Completa el versículo",
-        "prompt": "Completa Mateo 5:14: «Vosotros sois la ____ del mundo»",
+        "prompt": "Completa literalmente Mateo 5:14: «Vosotros sois la ____ del mundo»",
         "answer_text": "luz",
         "message": "El texto dice: «Vosotros sois la luz del mundo». Jesús usa la imagen de la luz en este versículo. La sal aparece en el versículo anterior; no hay que confundir las dos imágenes.",
-        "hint": "Distingue esta imagen de la que aparece en Mateo 5:13."
+        "hint": "Recuerda las palabras del fragmento citado; el ejercicio pide su formulación concreta, no un sinónimo."
       }
     ],
     "bible_mcq_options": [
@@ -14298,7 +14316,16 @@
       ],
       "notes": [
         "Se omite una sola palabra del texto de Reina-Valera 1909, indicada explícitamente en la pregunta. La explicación muestra el fragmento completo."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     }
   },
   {
@@ -14318,10 +14345,10 @@
       {
         "lang": "es",
         "title": "Completa el versículo",
-        "prompt": "Completa Juan 15:5: «Yo soy la ____, vosotros los pámpanos»",
+        "prompt": "Completa literalmente Juan 15:5: «Yo soy la ____, vosotros los pámpanos»",
         "answer_text": "vid",
         "message": "El texto dice: «Yo soy la vid, vosotros los pámpanos». Jesús se presenta como la vid y a sus discípulos como los pámpanos, unidos a él para llevar fruto.",
-        "hint": "La imagen compara a Jesús con una planta y a los discípulos con sus ramas."
+        "hint": "Recuerda las palabras del fragmento citado; el ejercicio pide su formulación concreta, no un sinónimo."
       }
     ],
     "bible_mcq_options": [
@@ -14393,7 +14420,16 @@
       ],
       "notes": [
         "Se omite una sola palabra del texto de Reina-Valera 1909, indicada explícitamente en la pregunta. La explicación muestra el fragmento completo."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     }
   },
   {
@@ -14413,10 +14449,10 @@
       {
         "lang": "es",
         "title": "Completa el versículo",
-        "prompt": "Completa Juan 1:47: «He aquí un verdadero Israelita, en el cual no hay ____.»",
+        "prompt": "Completa literalmente Juan 1:47: «He aquí un verdadero Israelita, en el cual no hay ____.»",
         "answer_text": "engaño",
         "message": "El texto dice: «He aquí un verdadero Israelita, en el cual no hay engaño». Jesús dice estas palabras de Natanael. La descripción señala su sinceridad; el versículo no dice que no tuviera pecado.",
-        "hint": "La palabra se relaciona con la sinceridad."
+        "hint": "Recuerda las palabras del fragmento citado; el ejercicio pide su formulación concreta, no un sinónimo."
       }
     ],
     "bible_mcq_options": [
@@ -14488,7 +14524,16 @@
       ],
       "notes": [
         "Se omite una sola palabra del texto de Reina-Valera 1909, indicada explícitamente en la pregunta. La explicación muestra el fragmento completo."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     }
   },
   {
@@ -14508,10 +14553,10 @@
       {
         "lang": "es",
         "title": "Completa el versículo",
-        "prompt": "Completa Mateo 12:20: «La caña cascada no quebrará, y el pábilo que humea no ____»",
+        "prompt": "Completa literalmente Mateo 12:20: «La caña cascada no quebrará, y el pábilo que humea no ____»",
         "answer_text": "apagará",
         "message": "El texto dice: «La caña cascada no quebrará, y el pábilo que humea no apagará». El pasaje presenta dos acciones que no hará: quebrar la caña cascada y apagar el pábilo que humea.",
-        "hint": "Observa el paralelismo entre la caña dañada y la llama débil."
+        "hint": "Recuerda las palabras del fragmento citado; el ejercicio pide su formulación concreta, no un sinónimo."
       }
     ],
     "bible_mcq_options": [
@@ -14583,7 +14628,16 @@
       ],
       "notes": [
         "Se omite una sola palabra del texto de Reina-Valera 1909, indicada explícitamente en la pregunta. La explicación muestra el fragmento completo."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     }
   },
   {
@@ -14603,10 +14657,10 @@
       {
         "lang": "es",
         "title": "Completa el versículo",
-        "prompt": "Completa Génesis 49:10: «No será quitado el ____ de Judá»",
+        "prompt": "Completa literalmente Génesis 49:10: «No será quitado el ____ de Judá»",
         "answer_text": "cetro",
         "message": "El texto dice: «No será quitado el cetro de Judá». La palabra empleada es cetro, un símbolo de autoridad. No se debe sustituir por otro objeto de forma parecida.",
-        "hint": "Se trata de un símbolo de autoridad real."
+        "hint": "Recuerda las palabras del fragmento citado; el ejercicio pide su formulación concreta, no un sinónimo."
       }
     ],
     "bible_mcq_options": [
@@ -14678,7 +14732,16 @@
       ],
       "notes": [
         "Se omite una sola palabra del texto de Reina-Valera 1909, indicada explícitamente en la pregunta. La explicación muestra el fragmento completo."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     }
   },
   {
@@ -14698,10 +14761,10 @@
       {
         "lang": "es",
         "title": "Completa el versículo",
-        "prompt": "Completa Hechos 24:16: «Y por esto, procuro yo tener siempre ____ sin remordimiento acerca de Dios y acerca de los hombres.»",
+        "prompt": "Completa literalmente Hechos 24:16: «Y por esto, procuro yo tener siempre ____ sin remordimiento acerca de Dios y acerca de los hombres.»",
         "answer_text": "conciencia",
         "message": "El texto dice: «Y por esto, procuro yo tener siempre conciencia sin remordimiento acerca de Dios y acerca de los hombres». Pablo habla de su conciencia durante su defensa ante Félix. La palabra identifica su responsabilidad moral delante de Dios y de los hombres.",
-        "hint": "Se refiere al juicio moral sobre sus propios actos."
+        "hint": "Recuerda las palabras del fragmento citado; el ejercicio pide su formulación concreta, no un sinónimo."
       }
     ],
     "bible_mcq_options": [
@@ -14773,7 +14836,16 @@
       ],
       "notes": [
         "Se omite una sola palabra del texto de Reina-Valera 1909, indicada explícitamente en la pregunta. La explicación muestra el fragmento completo."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     }
   },
   {
@@ -14917,7 +14989,16 @@
       ],
       "notes": [
         "Cuatro parejas verificadas en los pasajes citados; identificadores opacos independientes para las dos columnas. Un punto si las cuatro parejas son correctas."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     }
   },
   {
@@ -15061,7 +15142,16 @@
       ],
       "notes": [
         "Cuatro parejas verificadas en los pasajes citados; identificadores opacos independientes para las dos columnas. Un punto si las cuatro parejas son correctas."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     }
   },
   {
@@ -15205,7 +15295,16 @@
       ],
       "notes": [
         "Cuatro parejas verificadas en los pasajes citados; identificadores opacos independientes para las dos columnas. Un punto si las cuatro parejas son correctas."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     }
   },
   {
@@ -15349,7 +15448,16 @@
       ],
       "notes": [
         "Cuatro parejas verificadas en los pasajes citados; identificadores opacos independientes para las dos columnas. Un punto si las cuatro parejas son correctas."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     }
   },
   {
@@ -15493,7 +15601,16 @@
       ],
       "notes": [
         "Cuatro parejas verificadas en los pasajes citados; identificadores opacos independientes para las dos columnas. Un punto si las cuatro parejas son correctas."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     }
   },
   {
@@ -15637,7 +15754,16 @@
       ],
       "notes": [
         "Cuatro parejas verificadas en los pasajes citados; identificadores opacos independientes para las dos columnas. Un punto si las cuatro parejas son correctas."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     }
   },
   {
@@ -15781,7 +15907,16 @@
       ],
       "notes": [
         "Cuatro parejas verificadas en los pasajes citados; identificadores opacos independientes para las dos columnas. Un punto si las cuatro parejas son correctas."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     }
   },
   {
@@ -15925,7 +16060,16 @@
       ],
       "notes": [
         "Cuatro parejas verificadas en los pasajes citados; identificadores opacos independientes para las dos columnas. Un punto si las cuatro parejas son correctas."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     }
   },
   {
@@ -16020,7 +16164,16 @@
       ],
       "notes": [
         "El criterio del grupo se limita expresamente al pasaje citado. Tres opciones pertenecen a la lista y una queda fuera."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     }
   },
   {
@@ -16115,7 +16268,16 @@
       ],
       "notes": [
         "El criterio del grupo se limita expresamente al pasaje citado. Tres opciones pertenecen a la lista y una queda fuera."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     }
   },
   {
@@ -16210,7 +16372,16 @@
       ],
       "notes": [
         "El criterio del grupo se limita expresamente al pasaje citado. Tres opciones pertenecen a la lista y una queda fuera."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     }
   },
   {
@@ -16305,7 +16476,16 @@
       ],
       "notes": [
         "El criterio del grupo se limita expresamente al pasaje citado. Tres opciones pertenecen a la lista y una queda fuera."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     }
   },
   {
@@ -16400,7 +16580,16 @@
       ],
       "notes": [
         "El criterio del grupo se limita expresamente al pasaje citado. Tres opciones pertenecen a la lista y una queda fuera."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     }
   },
   {
@@ -16495,7 +16684,16 @@
       ],
       "notes": [
         "El criterio del grupo se limita expresamente al pasaje citado. Tres opciones pertenecen a la lista y una queda fuera."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     }
   },
   {
@@ -16590,7 +16788,16 @@
       ],
       "notes": [
         "El criterio del grupo se limita expresamente al pasaje citado. Tres opciones pertenecen a la lista y una queda fuera."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     }
   },
   {
@@ -16685,7 +16892,16 @@
       ],
       "notes": [
         "El criterio del grupo se limita expresamente al pasaje citado. Tres opciones pertenecen a la lista y una queda fuera."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     }
   },
   {
@@ -16780,7 +16996,16 @@
       ],
       "notes": [
         "Se precisa si se pregunta por una localidad, una ciudad, un estanque, un torrente o un vado. Los nombres se presentan con grafía española actual."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     }
   },
   {
@@ -16875,7 +17100,16 @@
       ],
       "notes": [
         "Se precisa si se pregunta por una localidad, una ciudad, un estanque, un torrente o un vado. Los nombres se presentan con grafía española actual."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     }
   },
   {
@@ -16970,7 +17204,16 @@
       ],
       "notes": [
         "Se precisa si se pregunta por una localidad, una ciudad, un estanque, un torrente o un vado. Los nombres se presentan con grafía española actual."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     }
   },
   {
@@ -17065,7 +17308,16 @@
       ],
       "notes": [
         "Se precisa si se pregunta por una localidad, una ciudad, un estanque, un torrente o un vado. Los nombres se presentan con grafía española actual."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     }
   },
   {
@@ -17160,7 +17412,16 @@
       ],
       "notes": [
         "Se precisa si se pregunta por una localidad, una ciudad, un estanque, un torrente o un vado. Los nombres se presentan con grafía española actual."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     }
   },
   {
@@ -17255,7 +17516,16 @@
       ],
       "notes": [
         "Se precisa si se pregunta por una localidad, una ciudad, un estanque, un torrente o un vado. Los nombres se presentan con grafía española actual."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     }
   },
   {
@@ -17350,7 +17620,16 @@
       ],
       "notes": [
         "Se precisa si se pregunta por una localidad, una ciudad, un estanque, un torrente o un vado. Los nombres se presentan con grafía española actual."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     }
   },
   {
@@ -17445,7 +17724,16 @@
       ],
       "notes": [
         "Se precisa si se pregunta por una localidad, una ciudad, un estanque, un torrente o un vado. Los nombres se presentan con grafía española actual."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     }
   },
   {
@@ -17540,7 +17828,16 @@
       ],
       "notes": [
         "Hay dos o tres opciones correctas entre cuatro. Un punto solo si se selecciona el conjunto correcto completo, sin opciones adicionales."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     }
   },
   {
@@ -17635,7 +17932,16 @@
       ],
       "notes": [
         "Hay dos o tres opciones correctas entre cuatro. Un punto solo si se selecciona el conjunto correcto completo, sin opciones adicionales."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     }
   },
   {
@@ -17730,7 +18036,16 @@
       ],
       "notes": [
         "Hay dos o tres opciones correctas entre cuatro. Un punto solo si se selecciona el conjunto correcto completo, sin opciones adicionales."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     }
   },
   {
@@ -17825,7 +18140,16 @@
       ],
       "notes": [
         "Hay dos o tres opciones correctas entre cuatro. Un punto solo si se selecciona el conjunto correcto completo, sin opciones adicionales."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     }
   },
   {
@@ -17920,7 +18244,16 @@
       ],
       "notes": [
         "Hay dos o tres opciones correctas entre cuatro. Un punto solo si se selecciona el conjunto correcto completo, sin opciones adicionales."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     }
   },
   {
@@ -18015,7 +18348,16 @@
       ],
       "notes": [
         "Hay dos o tres opciones correctas entre cuatro. Un punto solo si se selecciona el conjunto correcto completo, sin opciones adicionales."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     }
   },
   {
@@ -18110,7 +18452,16 @@
       ],
       "notes": [
         "Hay dos o tres opciones correctas entre cuatro. Un punto solo si se selecciona el conjunto correcto completo, sin opciones adicionales."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     }
   },
   {
@@ -18205,7 +18556,16 @@
       ],
       "notes": [
         "Hay dos o tres opciones correctas entre cuatro. Un punto solo si se selecciona el conjunto correcto completo, sin opciones adicionales."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     }
   }
 ]

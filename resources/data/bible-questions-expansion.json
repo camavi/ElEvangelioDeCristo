@@ -54,7 +54,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -164,7 +173,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -280,7 +298,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -390,7 +417,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -512,7 +548,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -634,7 +679,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -738,7 +792,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -872,7 +935,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -988,7 +1060,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -1110,7 +1191,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -1226,7 +1316,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -1336,7 +1435,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -1446,7 +1554,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -1556,7 +1673,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -1666,7 +1792,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -1788,7 +1923,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -1904,7 +2048,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -2014,7 +2167,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -2118,7 +2280,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -2228,7 +2399,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -2332,7 +2512,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -2442,7 +2631,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -2546,7 +2744,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -2650,7 +2857,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -2778,7 +2994,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -2882,7 +3107,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -2998,7 +3232,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -3108,7 +3351,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -3206,7 +3458,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -3316,7 +3577,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -3432,7 +3702,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -3536,7 +3815,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -3640,7 +3928,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -3744,7 +4041,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -3810,10 +4116,10 @@
       {
         "lang": "es",
         "title": "Completa el versículo",
-        "prompt": "Completa este fragmento de Salmos 119:105: «____ es á mis pies tu palabra»",
+        "prompt": "Completa literalmente este fragmento de Salmos 119:105: «____ es á mis pies tu palabra»",
         "answer_text": "Lámpara",
         "message": "El fragmento dice: «Lámpara es á mis pies tu palabra». La palabra que completa este texto es «Lámpara».",
-        "hint": "Fíjate en la palabra que completa el fragmento citado."
+        "hint": "Recuerda las palabras del fragmento citado; el ejercicio pide su formulación concreta, no un sinónimo."
       }
     ],
     "bible_tags": [
@@ -3842,7 +4148,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -3908,10 +4223,10 @@
       {
         "lang": "es",
         "title": "Completa el versículo",
-        "prompt": "Completa este fragmento de Salmos 23:2: «En lugares de delicados ____ me hará yacer»",
+        "prompt": "Completa literalmente este fragmento de Salmos 23:2: «En lugares de delicados ____ me hará yacer»",
         "answer_text": "pastos",
         "message": "El fragmento dice: «En lugares de delicados pastos me hará yacer». La palabra que completa este texto es «pastos».",
-        "hint": "Fíjate en la palabra que completa el fragmento citado."
+        "hint": "Recuerda las palabras del fragmento citado; el ejercicio pide su formulación concreta, no un sinónimo."
       }
     ],
     "bible_tags": [
@@ -3940,7 +4255,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -4006,10 +4330,10 @@
       {
         "lang": "es",
         "title": "Completa el versículo",
-        "prompt": "Completa este fragmento de Proverbios 1:7: «El principio de la ____ es el temor de Jehová»",
+        "prompt": "Completa literalmente este fragmento de Proverbios 1:7: «El principio de la ____ es el temor de Jehová»",
         "answer_text": "sabiduría",
         "message": "El fragmento dice: «El principio de la sabiduría es el temor de Jehová». La palabra que completa este texto es «sabiduría».",
-        "hint": "Fíjate en la palabra que completa el fragmento citado."
+        "hint": "Recuerda las palabras del fragmento citado; el ejercicio pide su formulación concreta, no un sinónimo."
       }
     ],
     "bible_tags": [
@@ -4038,7 +4362,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -4104,10 +4437,10 @@
       {
         "lang": "es",
         "title": "Completa el versículo",
-        "prompt": "Completa este fragmento de Isaías 40:31: «levantarán las alas como ____»",
+        "prompt": "Completa literalmente este fragmento de Isaías 40:31: «levantarán las alas como ____»",
         "answer_text": "águilas",
         "message": "El fragmento dice: «levantarán las alas como águilas». La palabra que completa este texto es «águilas».",
-        "hint": "Fíjate en la palabra que completa el fragmento citado."
+        "hint": "Recuerda las palabras del fragmento citado; el ejercicio pide su formulación concreta, no un sinónimo."
       }
     ],
     "bible_tags": [
@@ -4136,7 +4469,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -4202,10 +4544,10 @@
       {
         "lang": "es",
         "title": "Completa el versículo",
-        "prompt": "Completa este fragmento de Mateo 11:28: «Venid á mí todos los que estáis trabajados y ____»",
+        "prompt": "Completa literalmente este fragmento de Mateo 11:28: «Venid á mí todos los que estáis trabajados y ____»",
         "answer_text": "cargados",
         "message": "El fragmento dice: «Venid á mí todos los que estáis trabajados y cargados». La palabra que completa este texto es «cargados».",
-        "hint": "Fíjate en la palabra que completa el fragmento citado."
+        "hint": "Recuerda las palabras del fragmento citado; el ejercicio pide su formulación concreta, no un sinónimo."
       }
     ],
     "bible_tags": [
@@ -4234,7 +4576,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -4300,10 +4651,10 @@
       {
         "lang": "es",
         "title": "Completa el versículo",
-        "prompt": "Completa este fragmento de Marcos 10:14: «Dejad los ____ venir, y no se lo estorbéis»",
+        "prompt": "Completa literalmente este fragmento de Marcos 10:14: «Dejad los ____ venir, y no se lo estorbéis»",
         "answer_text": "niños",
         "message": "El fragmento dice: «Dejad los niños venir, y no se lo estorbéis». La palabra que completa este texto es «niños».",
-        "hint": "Fíjate en la palabra que completa el fragmento citado."
+        "hint": "Recuerda las palabras del fragmento citado; el ejercicio pide su formulación concreta, no un sinónimo."
       }
     ],
     "bible_tags": [
@@ -4332,7 +4683,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -4398,10 +4758,10 @@
       {
         "lang": "es",
         "title": "Completa el versículo",
-        "prompt": "Completa este fragmento de Lucas 19:10: «Porque el Hijo del hombre vino á buscar y á ____ lo que se había perdido»",
+        "prompt": "Completa literalmente este fragmento de Lucas 19:10: «Porque el Hijo del hombre vino á buscar y á ____ lo que se había perdido»",
         "answer_text": "salvar",
         "message": "El fragmento dice: «Porque el Hijo del hombre vino á buscar y á salvar lo que se había perdido». La palabra que completa este texto es «salvar».",
-        "hint": "Fíjate en la palabra que completa el fragmento citado."
+        "hint": "Recuerda las palabras del fragmento citado; el ejercicio pide su formulación concreta, no un sinónimo."
       }
     ],
     "bible_tags": [
@@ -4430,7 +4790,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -4496,10 +4865,10 @@
       {
         "lang": "es",
         "title": "Completa el versículo",
-        "prompt": "Completa este fragmento de Juan 10:9: «Yo soy la ____: el que por mí entrare, será salvo»",
+        "prompt": "Completa literalmente este fragmento de Juan 10:9: «Yo soy la ____: el que por mí entrare, será salvo»",
         "answer_text": "puerta",
         "message": "El fragmento dice: «Yo soy la puerta: el que por mí entrare, será salvo». La palabra que completa este texto es «puerta».",
-        "hint": "Fíjate en la palabra que completa el fragmento citado."
+        "hint": "Recuerda las palabras del fragmento citado; el ejercicio pide su formulación concreta, no un sinónimo."
       }
     ],
     "bible_tags": [
@@ -4528,7 +4897,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -4594,10 +4972,10 @@
       {
         "lang": "es",
         "title": "Completa el versículo",
-        "prompt": "Completa este fragmento de Apocalipsis 3:20: «He aquí, yo estoy á la puerta y ____»",
+        "prompt": "Completa literalmente este fragmento de Apocalipsis 3:20: «He aquí, yo estoy á la puerta y ____»",
         "answer_text": "llamo",
         "message": "El fragmento dice: «He aquí, yo estoy á la puerta y llamo». La palabra que completa este texto es «llamo».",
-        "hint": "Fíjate en la palabra que completa el fragmento citado."
+        "hint": "Recuerda las palabras del fragmento citado; el ejercicio pide su formulación concreta, no un sinónimo."
       }
     ],
     "bible_tags": [
@@ -4626,7 +5004,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -4692,10 +5079,10 @@
       {
         "lang": "es",
         "title": "Completa el versículo",
-        "prompt": "Completa este fragmento de Éxodo 20:12: «Honra á tu padre y á tu madre, porque tus ____ se alarguen»",
+        "prompt": "Completa literalmente este fragmento de Éxodo 20:12: «Honra á tu padre y á tu madre, porque tus ____ se alarguen»",
         "answer_text": "días",
         "message": "El fragmento dice: «Honra á tu padre y á tu madre, porque tus días se alarguen». La palabra que completa este texto es «días».",
-        "hint": "Fíjate en la palabra que completa el fragmento citado."
+        "hint": "Recuerda las palabras del fragmento citado; el ejercicio pide su formulación concreta, no un sinónimo."
       }
     ],
     "bible_tags": [
@@ -4724,7 +5111,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -4790,10 +5186,10 @@
       {
         "lang": "es",
         "title": "Completa el versículo",
-        "prompt": "Completa este fragmento de Deuteronomio 6:5: «Y amarás á Jehová tu Dios de todo tu ____»",
+        "prompt": "Completa literalmente este fragmento de Deuteronomio 6:5: «Y amarás á Jehová tu Dios de todo tu ____»",
         "answer_text": "corazón",
         "message": "El fragmento dice: «Y amarás á Jehová tu Dios de todo tu corazón». La palabra que completa este texto es «corazón».",
-        "hint": "Fíjate en la palabra que completa el fragmento citado."
+        "hint": "Recuerda las palabras del fragmento citado; el ejercicio pide su formulación concreta, no un sinónimo."
       }
     ],
     "bible_tags": [
@@ -4822,7 +5218,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -4888,10 +5293,10 @@
       {
         "lang": "es",
         "title": "Completa el versículo",
-        "prompt": "Completa este fragmento de Josué 1:9: «no ____ ni desmayes, porque Jehová tu Dios será contigo»",
+        "prompt": "Completa literalmente este fragmento de Josué 1:9: «no ____ ni desmayes, porque Jehová tu Dios será contigo»",
         "answer_text": "temas",
         "message": "El fragmento dice: «no temas ni desmayes, porque Jehová tu Dios será contigo». La palabra que completa este texto es «temas».",
-        "hint": "Fíjate en la palabra que completa el fragmento citado."
+        "hint": "Recuerda las palabras del fragmento citado; el ejercicio pide su formulación concreta, no un sinónimo."
       }
     ],
     "bible_tags": [
@@ -4920,7 +5325,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -4986,10 +5400,10 @@
       {
         "lang": "es",
         "title": "Completa el versículo",
-        "prompt": "Completa este fragmento de Rut 2:12: «que has venido para cubrirte debajo de sus ____»",
+        "prompt": "Completa literalmente este fragmento de Rut 2:12: «que has venido para cubrirte debajo de sus ____»",
         "answer_text": "alas",
         "message": "El fragmento dice: «que has venido para cubrirte debajo de sus alas». La palabra que completa este texto es «alas».",
-        "hint": "Fíjate en la palabra que completa el fragmento citado."
+        "hint": "Recuerda las palabras del fragmento citado; el ejercicio pide su formulación concreta, no un sinónimo."
       }
     ],
     "bible_tags": [
@@ -5018,7 +5432,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -5084,10 +5507,10 @@
       {
         "lang": "es",
         "title": "Completa el versículo",
-        "prompt": "Completa este fragmento de Job 19:25: «Yo sé que mi ____ vive»",
+        "prompt": "Completa literalmente este fragmento de Job 19:25: «Yo sé que mi ____ vive»",
         "answer_text": "Redentor",
         "message": "El fragmento dice: «Yo sé que mi Redentor vive». La palabra que completa este texto es «Redentor».",
-        "hint": "Fíjate en la palabra que completa el fragmento citado."
+        "hint": "Recuerda las palabras del fragmento citado; el ejercicio pide su formulación concreta, no un sinónimo."
       }
     ],
     "bible_tags": [
@@ -5116,7 +5539,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -5182,10 +5614,10 @@
       {
         "lang": "es",
         "title": "Completa el versículo",
-        "prompt": "Completa este fragmento de Eclesiastés 3:1: «PARA todas las cosas hay sazón, y todo lo que se quiere debajo del cielo, tiene su ____»",
+        "prompt": "Completa literalmente este fragmento de Eclesiastés 3:1: «PARA todas las cosas hay sazón, y todo lo que se quiere debajo del cielo, tiene su ____»",
         "answer_text": "tiempo",
         "message": "El fragmento dice: «PARA todas las cosas hay sazón, y todo lo que se quiere debajo del cielo, tiene su tiempo». La palabra que completa este texto es «tiempo».",
-        "hint": "Fíjate en la palabra que completa el fragmento citado."
+        "hint": "Recuerda las palabras del fragmento citado; el ejercicio pide su formulación concreta, no un sinónimo."
       }
     ],
     "bible_tags": [
@@ -5214,7 +5646,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -5280,10 +5721,10 @@
       {
         "lang": "es",
         "title": "Completa el versículo",
-        "prompt": "Completa este fragmento de Romanos 12:21: «No seas vencido de lo malo; mas vence con el ____ el mal»",
+        "prompt": "Completa literalmente este fragmento de Romanos 12:21: «No seas vencido de lo malo; mas vence con el ____ el mal»",
         "answer_text": "bien",
         "message": "El fragmento dice: «No seas vencido de lo malo; mas vence con el bien el mal». La palabra que completa este texto es «bien».",
-        "hint": "Fíjate en la palabra que completa el fragmento citado."
+        "hint": "Recuerda las palabras del fragmento citado; el ejercicio pide su formulación concreta, no un sinónimo."
       }
     ],
     "bible_tags": [
@@ -5312,7 +5753,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -5378,10 +5828,10 @@
       {
         "lang": "es",
         "title": "Completa el versículo",
-        "prompt": "Completa este fragmento de 1 Corintios 13:13: «Y ahora permanecen la fe, la esperanza, y la ____, estas tres»",
+        "prompt": "Completa literalmente este fragmento de 1 Corintios 13:13: «Y ahora permanecen la fe, la esperanza, y la ____, estas tres»",
         "answer_text": "caridad",
         "message": "El fragmento dice: «Y ahora permanecen la fe, la esperanza, y la caridad, estas tres». La palabra que completa este texto es «caridad».",
-        "hint": "Fíjate en la palabra que completa el fragmento citado."
+        "hint": "Recuerda las palabras del fragmento citado; el ejercicio pide su formulación concreta, no un sinónimo."
       }
     ],
     "bible_tags": [
@@ -5410,7 +5860,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -5476,10 +5935,10 @@
       {
         "lang": "es",
         "title": "Completa el versículo",
-        "prompt": "Completa este fragmento de Gálatas 5:22: «Mas el fruto del Espíritu es: caridad, gozo, paz, ____, benignidad, bondad, fe»",
+        "prompt": "Completa literalmente este fragmento de Gálatas 5:22: «Mas el fruto del Espíritu es: caridad, gozo, paz, ____, benignidad, bondad, fe»",
         "answer_text": "tolerancia",
         "message": "El fragmento dice: «Mas el fruto del Espíritu es: caridad, gozo, paz, tolerancia, benignidad, bondad, fe». La palabra que completa este texto es «tolerancia».",
-        "hint": "Fíjate en la palabra que completa el fragmento citado."
+        "hint": "Recuerda las palabras del fragmento citado; el ejercicio pide su formulación concreta, no un sinónimo."
       }
     ],
     "bible_tags": [
@@ -5508,7 +5967,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -5574,10 +6042,10 @@
       {
         "lang": "es",
         "title": "Completa el versículo",
-        "prompt": "Completa este fragmento de Nehemías 8:10: «porque el gozo de Jehová es vuestra ____»",
+        "prompt": "Completa literalmente este fragmento de Nehemías 8:10: «porque el gozo de Jehová es vuestra ____»",
         "answer_text": "fortaleza",
         "message": "El fragmento dice: «porque el gozo de Jehová es vuestra fortaleza». La palabra que completa este texto es «fortaleza».",
-        "hint": "Fíjate en la palabra que completa el fragmento citado."
+        "hint": "Recuerda las palabras del fragmento citado; el ejercicio pide su formulación concreta, no un sinónimo."
       }
     ],
     "bible_tags": [
@@ -5606,7 +6074,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -5672,10 +6149,10 @@
       {
         "lang": "es",
         "title": "Completa el versículo",
-        "prompt": "Completa este fragmento de Ester 4:14: «Y quién sabe si para esta ____ te han hecho llegar al reino»",
+        "prompt": "Completa literalmente este fragmento de Ester 4:14: «Y quién sabe si para esta ____ te han hecho llegar al reino»",
         "answer_text": "hora",
         "message": "El fragmento dice: «Y quién sabe si para esta hora te han hecho llegar al reino». La palabra que completa este texto es «hora».",
-        "hint": "Fíjate en la palabra que completa el fragmento citado."
+        "hint": "Recuerda las palabras del fragmento citado; el ejercicio pide su formulación concreta, no un sinónimo."
       }
     ],
     "bible_tags": [
@@ -5704,7 +6181,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -5770,10 +6256,10 @@
       {
         "lang": "es",
         "title": "Completa el versículo",
-        "prompt": "Completa este fragmento de Salmos 51:10: «Crea en mí, oh Dios, un corazón ____»",
+        "prompt": "Completa literalmente este fragmento de Salmos 51:10: «Crea en mí, oh Dios, un corazón ____»",
         "answer_text": "limpio",
         "message": "El fragmento dice: «Crea en mí, oh Dios, un corazón limpio». La palabra que completa este texto es «limpio».",
-        "hint": "Fíjate en la palabra que completa el fragmento citado."
+        "hint": "Recuerda las palabras del fragmento citado; el ejercicio pide su formulación concreta, no un sinónimo."
       }
     ],
     "bible_tags": [
@@ -5802,7 +6288,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -5868,10 +6363,10 @@
       {
         "lang": "es",
         "title": "Completa el versículo",
-        "prompt": "Completa este fragmento de Proverbios 18:10: «Torre ____ es el nombre de Jehová»",
+        "prompt": "Completa literalmente este fragmento de Proverbios 18:10: «Torre ____ es el nombre de Jehová»",
         "answer_text": "fuerte",
         "message": "El fragmento dice: «Torre fuerte es el nombre de Jehová». La palabra que completa este texto es «fuerte».",
-        "hint": "Fíjate en la palabra que completa el fragmento citado."
+        "hint": "Recuerda las palabras del fragmento citado; el ejercicio pide su formulación concreta, no un sinónimo."
       }
     ],
     "bible_tags": [
@@ -5900,7 +6395,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -5966,10 +6470,10 @@
       {
         "lang": "es",
         "title": "Completa el versículo",
-        "prompt": "Completa este fragmento de Isaías 55:11: «no volverá á mí ____»",
+        "prompt": "Completa literalmente este fragmento de Isaías 55:11: «no volverá á mí ____»",
         "answer_text": "vacía",
         "message": "El fragmento dice: «no volverá á mí vacía». La palabra que completa este texto es «vacía».",
-        "hint": "Fíjate en la palabra que completa el fragmento citado."
+        "hint": "Recuerda las palabras del fragmento citado; el ejercicio pide su formulación concreta, no un sinónimo."
       }
     ],
     "bible_tags": [
@@ -5998,7 +6502,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -6064,10 +6577,10 @@
       {
         "lang": "es",
         "title": "Completa el versículo",
-        "prompt": "Completa este fragmento de Jeremías 17:7: «Bendito el varón que se fía en Jehová, y cuya ____ es Jehová»",
+        "prompt": "Completa literalmente este fragmento de Jeremías 17:7: «Bendito el varón que se fía en Jehová, y cuya ____ es Jehová»",
         "answer_text": "confianza",
         "message": "El fragmento dice: «Bendito el varón que se fía en Jehová, y cuya confianza es Jehová». La palabra que completa este texto es «confianza».",
-        "hint": "Fíjate en la palabra que completa el fragmento citado."
+        "hint": "Recuerda las palabras del fragmento citado; el ejercicio pide su formulación concreta, no un sinónimo."
       }
     ],
     "bible_tags": [
@@ -6096,7 +6609,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -6162,10 +6684,10 @@
       {
         "lang": "es",
         "title": "Completa el versículo",
-        "prompt": "Completa este fragmento de Efesios 6:17: «y la espada del ____; que es la palabra de Dios»",
+        "prompt": "Completa literalmente este fragmento de Efesios 6:17: «y la espada del ____; que es la palabra de Dios»",
         "answer_text": "Espíritu",
         "message": "El fragmento dice: «y la espada del Espíritu; que es la palabra de Dios». La palabra que completa este texto es «Espíritu».",
-        "hint": "Fíjate en la palabra que completa el fragmento citado."
+        "hint": "Recuerda las palabras del fragmento citado; el ejercicio pide su formulación concreta, no un sinónimo."
       }
     ],
     "bible_tags": [
@@ -6194,7 +6716,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -6260,10 +6791,10 @@
       {
         "lang": "es",
         "title": "Completa el versículo",
-        "prompt": "Completa este fragmento de Filipenses 4:8: «todo lo que es verdadero, todo lo honesto, todo lo ____»",
+        "prompt": "Completa literalmente este fragmento de Filipenses 4:8: «todo lo que es verdadero, todo lo honesto, todo lo ____»",
         "answer_text": "justo",
         "message": "El fragmento dice: «todo lo que es verdadero, todo lo honesto, todo lo justo». La palabra que completa este texto es «justo».",
-        "hint": "Fíjate en la palabra que completa el fragmento citado."
+        "hint": "Recuerda las palabras del fragmento citado; el ejercicio pide su formulación concreta, no un sinónimo."
       }
     ],
     "bible_tags": [
@@ -6292,7 +6823,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -6358,10 +6898,10 @@
       {
         "lang": "es",
         "title": "Completa el versículo",
-        "prompt": "Completa este fragmento de Levítico 19:18: «amarás á tu ____ como á ti mismo»",
+        "prompt": "Completa literalmente este fragmento de Levítico 19:18: «amarás á tu ____ como á ti mismo»",
         "answer_text": "prójimo",
         "message": "El fragmento dice: «amarás á tu prójimo como á ti mismo». La palabra que completa este texto es «prójimo».",
-        "hint": "Fíjate en la palabra que completa el fragmento citado."
+        "hint": "Recuerda las palabras del fragmento citado; el ejercicio pide su formulación concreta, no un sinónimo."
       }
     ],
     "bible_tags": [
@@ -6390,7 +6930,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -6456,10 +7005,10 @@
       {
         "lang": "es",
         "title": "Completa el versículo",
-        "prompt": "Completa este fragmento de Oseas 6:6: «Porque ____ quise, y no sacrificio»",
+        "prompt": "Completa literalmente este fragmento de Oseas 6:6: «Porque ____ quise, y no sacrificio»",
         "answer_text": "misericordia",
         "message": "El fragmento dice: «Porque misericordia quise, y no sacrificio». La palabra que completa este texto es «misericordia».",
-        "hint": "Fíjate en la palabra que completa el fragmento citado."
+        "hint": "Recuerda las palabras del fragmento citado; el ejercicio pide su formulación concreta, no un sinónimo."
       }
     ],
     "bible_tags": [
@@ -6488,7 +7037,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -6554,10 +7112,10 @@
       {
         "lang": "es",
         "title": "Completa el versículo",
-        "prompt": "Completa este fragmento de Joel 2:13: «Y lacerad vuestro ____, y no vuestros vestidos»",
+        "prompt": "Completa literalmente este fragmento de Joel 2:13: «Y lacerad vuestro ____, y no vuestros vestidos»",
         "answer_text": "corazón",
         "message": "El fragmento dice: «Y lacerad vuestro corazón, y no vuestros vestidos». La palabra que completa este texto es «corazón».",
-        "hint": "Fíjate en la palabra que completa el fragmento citado."
+        "hint": "Recuerda las palabras del fragmento citado; el ejercicio pide su formulación concreta, no un sinónimo."
       }
     ],
     "bible_tags": [
@@ -6586,7 +7144,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -6652,10 +7219,10 @@
       {
         "lang": "es",
         "title": "Completa el versículo",
-        "prompt": "Completa este fragmento de Amós 5:24: «Antes corra el ____ como las aguas»",
+        "prompt": "Completa literalmente este fragmento de Amós 5:24: «Antes corra el ____ como las aguas»",
         "answer_text": "juicio",
         "message": "El fragmento dice: «Antes corra el juicio como las aguas». La palabra que completa este texto es «juicio».",
-        "hint": "Fíjate en la palabra que completa el fragmento citado."
+        "hint": "Recuerda las palabras del fragmento citado; el ejercicio pide su formulación concreta, no un sinónimo."
       }
     ],
     "bible_tags": [
@@ -6684,7 +7251,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -6750,10 +7326,10 @@
       {
         "lang": "es",
         "title": "Completa el versículo",
-        "prompt": "Completa este fragmento de Miqueas 6:8: «y ____ para andar con tu Dios»",
+        "prompt": "Completa literalmente este fragmento de Miqueas 6:8: «y ____ para andar con tu Dios»",
         "answer_text": "humillarte",
         "message": "El fragmento dice: «y humillarte para andar con tu Dios». La palabra que completa este texto es «humillarte».",
-        "hint": "Fíjate en la palabra que completa el fragmento citado."
+        "hint": "Recuerda las palabras del fragmento citado; el ejercicio pide su formulación concreta, no un sinónimo."
       }
     ],
     "bible_tags": [
@@ -6782,7 +7358,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -6848,10 +7433,10 @@
       {
         "lang": "es",
         "title": "Completa el versículo",
-        "prompt": "Completa este fragmento de Habacuc 2:4: «mas el justo en su ____ vivirá»",
+        "prompt": "Completa literalmente este fragmento de Habacuc 2:4: «mas el justo en su ____ vivirá»",
         "answer_text": "fe",
         "message": "El fragmento dice: «mas el justo en su fe vivirá». La palabra que completa este texto es «fe».",
-        "hint": "Fíjate en la palabra que completa el fragmento citado."
+        "hint": "Recuerda las palabras del fragmento citado; el ejercicio pide su formulación concreta, no un sinónimo."
       }
     ],
     "bible_tags": [
@@ -6880,7 +7465,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -6946,10 +7540,10 @@
       {
         "lang": "es",
         "title": "Completa el versículo",
-        "prompt": "Completa este fragmento de Sofonías 3:17: «callará de ____, se regocijará sobre ti con cantar»",
+        "prompt": "Completa literalmente este fragmento de Sofonías 3:17: «callará de ____, se regocijará sobre ti con cantar»",
         "answer_text": "amor",
         "message": "El fragmento dice: «callará de amor, se regocijará sobre ti con cantar». La palabra que completa este texto es «amor».",
-        "hint": "Fíjate en la palabra que completa el fragmento citado."
+        "hint": "Recuerda las palabras del fragmento citado; el ejercicio pide su formulación concreta, no un sinónimo."
       }
     ],
     "bible_tags": [
@@ -6978,7 +7572,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -7044,10 +7647,10 @@
       {
         "lang": "es",
         "title": "Completa el versículo",
-        "prompt": "Completa este fragmento de Malaquías 3:10: «Traed todos los diezmos al ____»",
+        "prompt": "Completa literalmente este fragmento de Malaquías 3:10: «Traed todos los diezmos al ____»",
         "answer_text": "alfolí",
         "message": "El fragmento dice: «Traed todos los diezmos al alfolí». La palabra que completa este texto es «alfolí».",
-        "hint": "Fíjate en la palabra que completa el fragmento citado."
+        "hint": "Recuerda las palabras del fragmento citado; el ejercicio pide su formulación concreta, no un sinónimo."
       }
     ],
     "bible_tags": [
@@ -7076,7 +7679,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -7192,7 +7804,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -7314,7 +7935,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -7436,7 +8066,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -7558,7 +8197,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -7680,7 +8328,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -7802,7 +8459,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -7924,7 +8590,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -8046,7 +8721,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -8168,7 +8852,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -8290,7 +8983,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -8412,7 +9114,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -8534,7 +9245,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -8656,7 +9376,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -8778,7 +9507,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -8900,7 +9638,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -9022,7 +9769,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -9144,7 +9900,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -9266,7 +10031,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -9388,7 +10162,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -9510,7 +10293,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -9632,7 +10424,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -9754,7 +10555,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -9876,7 +10686,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -9998,7 +10817,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -10120,7 +10948,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -10242,7 +11079,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -10364,7 +11210,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -10486,7 +11341,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -10608,7 +11472,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -10730,7 +11603,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -10852,7 +11734,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -10974,7 +11865,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -11096,7 +11996,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -11218,7 +12127,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -11334,7 +12252,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -11432,7 +12359,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -11536,7 +12472,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -11634,7 +12579,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -11744,7 +12698,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -11848,7 +12811,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -11952,7 +12924,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -12050,7 +13031,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -12166,7 +13156,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -12264,7 +13263,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -12362,7 +13370,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -12460,7 +13477,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -12558,7 +13584,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -12656,7 +13691,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -12754,7 +13798,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -12858,7 +13911,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -12962,7 +14024,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -13060,7 +14131,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -13158,7 +14238,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -13280,7 +14369,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -13378,7 +14476,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -13482,7 +14589,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -13586,7 +14702,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -13684,7 +14809,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -13750,7 +14884,7 @@
       {
         "lang": "es",
         "title": "¿Quién lo dijo?",
-        "prompt": "¿Quién dijo «Tu dinero perezca contigo», al reprender a Simón por ofrecer dinero para recibir autoridad espiritual?",
+        "prompt": "¿Quién dijo «Tu dinero perezca contigo», al reprender a Simón el mago por ofrecer dinero para recibir autoridad espiritual?",
         "answer_text": "Pedro",
         "message": "El personaje es Pedro. Al reprender a simón por ofrecer dinero para recibir autoridad espiritual.",
         "hint": "Identifica quién habla en el contexto del pasaje, no solo quién lo narra."
@@ -13794,7 +14928,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -13892,7 +15035,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -14026,7 +15178,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -14124,7 +15285,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -14222,7 +15392,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -14320,7 +15499,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -14418,7 +15606,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -14516,7 +15713,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -14614,7 +15820,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -14712,7 +15927,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -14816,7 +16040,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -14926,7 +16159,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -15042,7 +16284,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -15170,7 +16421,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -15268,7 +16528,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -15372,7 +16641,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -15470,7 +16748,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -15574,7 +16861,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -15672,7 +16968,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -15770,7 +17075,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -15880,7 +17194,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -15984,7 +17307,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -16082,7 +17414,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -16186,7 +17527,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -16296,7 +17646,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -16394,7 +17753,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -16492,7 +17860,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -16596,7 +17973,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -16706,7 +18092,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -16816,7 +18211,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -16920,7 +18324,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -17036,7 +18449,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -17134,7 +18556,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -17232,7 +18663,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -17330,7 +18770,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -17446,7 +18895,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -17544,7 +19002,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -17642,7 +19109,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -17740,7 +19216,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -17856,7 +19341,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -17960,7 +19454,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -18058,7 +19561,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -18168,7 +19680,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -18266,7 +19787,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -18388,7 +19918,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -18522,7 +20061,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -18620,7 +20168,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -18748,7 +20305,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -18846,7 +20412,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -18914,7 +20489,7 @@
         "title": "Encuentra el intruso",
         "prompt": "¿Cuál NO aparece entre las provisiones del muchacho descritas en Juan 6:9?",
         "answer_text": "Una jarra de vino",
-        "message": "El elemento que no pertenece al grupo definido es Una jarra de vino. En ese pasaje aparecen Cinco panes, Panes de cebada, Dos pececillos.",
+        "message": "La jarra de vino no se menciona. El texto habla de un muchacho que tiene cinco panes de cebada y dos pececillos.",
         "hint": "Aplica el criterio y el tramo del texto indicados en la pregunta."
       }
     ],
@@ -18944,7 +20519,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -18965,7 +20549,7 @@
         "bible_mcq_option_translations": [
           {
             "lang": "es",
-            "option_text": "Cinco panes"
+            "option_text": "Cinco panes de cebada"
           }
         ]
       },
@@ -18976,7 +20560,7 @@
         "bible_mcq_option_translations": [
           {
             "lang": "es",
-            "option_text": "Panes de cebada"
+            "option_text": "Dos pececillos"
           }
         ]
       },
@@ -18987,7 +20571,7 @@
         "bible_mcq_option_translations": [
           {
             "lang": "es",
-            "option_text": "Dos pececillos"
+            "option_text": "Las provisiones en manos de un muchacho"
           }
         ]
       }
@@ -19054,7 +20638,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -19158,7 +20751,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -19262,7 +20864,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -19372,7 +20983,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -19470,7 +21090,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -19568,7 +21197,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -19666,7 +21304,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -19764,7 +21411,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -19874,7 +21530,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -19972,7 +21637,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -20082,7 +21756,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -20216,7 +21899,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -20314,7 +22006,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -20430,7 +22131,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -20528,7 +22238,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -20644,7 +22363,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -20742,7 +22470,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -20852,7 +22589,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -20974,7 +22720,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -21084,7 +22839,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -21150,7 +22914,7 @@
       {
         "lang": "es",
         "title": "Encuentra el intruso",
-        "prompt": "¿Cuál NO está entre los hijos de Cus que Génesis 10:7 enumera?",
+        "prompt": "¿Cuál NO está entre los hijos directos de Cus enumerados en Génesis 10:7?",
         "answer_text": "Mizraim",
         "message": "El elemento que no pertenece al grupo definido es Mizraim. En ese pasaje aparecen Seba, Havila, Raama.",
         "hint": "Aplica el criterio y el tramo del texto indicados en la pregunta."
@@ -21182,7 +22946,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -21280,7 +23053,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -21390,7 +23172,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -21488,7 +23279,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -21586,7 +23386,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -21684,7 +23493,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -21794,7 +23612,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -21892,7 +23719,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -21958,7 +23794,7 @@
       {
         "lang": "es",
         "title": "Relaciona las parejas",
-        "prompt": "Relaciona cada día con su obra en el relato de la creación.",
+        "prompt": "Relaciona cada día de la creación con la obra o el cierre de jornada que le corresponde en Génesis 1.",
         "answer_text": "Día primero ↔ La luz recibe el nombre de día. · Día segundo ↔ La expansión recibe el nombre de cielos. · Día tercero ↔ Concluye el día de la tierra, los mares y la vegetación. · Día cuarto ↔ Concluye el día de las lumbreras.",
         "message": "Las parejas del pasaje son: Día primero ↔ La luz recibe el nombre de día. · Día segundo ↔ La expansión recibe el nombre de cielos. · Día tercero ↔ Concluye el día de la tierra, los mares y la vegetación. · Día cuarto ↔ Concluye el día de las lumbreras..",
         "hint": "Relaciona cada dato con la persona, el lugar o la expresión que el texto le atribuye."
@@ -22008,7 +23844,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -22174,7 +24019,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -22346,7 +24200,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -22512,7 +24375,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -22678,7 +24550,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -22844,7 +24725,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -23010,7 +24900,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -23176,7 +25075,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -23342,7 +25250,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -23508,7 +25425,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -23674,7 +25600,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -23840,7 +25775,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -24006,7 +25950,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -24172,7 +26125,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -24338,7 +26300,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -24504,7 +26475,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -24620,7 +26600,7 @@
       {
         "lang": "es",
         "title": "Relaciona las parejas",
-        "prompt": "Relaciona cada miembro del cuerpo de Romanos 12 con la función que ilustra.",
+        "prompt": "Relaciona cada don o servicio de Romanos 12:6-8 con la manera de ejercerlo que indica el pasaje.",
         "answer_text": "Profecía ↔ Usarla conforme a la medida de la fe. · Enseñanza ↔ Atender a la tarea de enseñar. · Repartir ↔ Hacerlo con simplicidad. · Mostrar misericordia ↔ Hacerlo con alegría.",
         "message": "Las parejas del pasaje son: Profecía ↔ Usarla conforme a la medida de la fe. · Enseñanza ↔ Atender a la tarea de enseñar. · Repartir ↔ Hacerlo con simplicidad. · Mostrar misericordia ↔ Hacerlo con alegría..",
         "hint": "Relaciona cada dato con la persona, el lugar o la expresión que el texto le atribuye."
@@ -24664,7 +26644,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -24824,7 +26813,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -24990,7 +26988,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -25144,7 +27151,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -25310,7 +27326,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -25476,7 +27501,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -25642,7 +27676,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -25808,7 +27851,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -25968,7 +28020,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -26134,7 +28195,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -26282,7 +28352,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -26448,7 +28527,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -26614,7 +28702,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -26774,7 +28871,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -26940,7 +29046,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -27106,7 +29221,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -27272,7 +29396,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -27420,7 +29553,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -27574,7 +29716,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -27690,7 +29841,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -27800,7 +29960,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -27916,7 +30085,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -28020,7 +30198,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -28124,7 +30311,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -28228,7 +30424,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -28326,7 +30531,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -28430,7 +30644,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -28534,7 +30757,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -28650,7 +30882,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -28766,7 +31007,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -28876,7 +31126,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -28992,7 +31251,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -29102,7 +31370,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -29212,7 +31489,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -29316,7 +31602,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -29420,7 +31715,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -29530,7 +31834,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -29628,7 +31941,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -29726,7 +32048,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -29830,7 +32161,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -29940,7 +32280,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -30050,7 +32399,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -30154,7 +32512,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -30270,7 +32637,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -30368,7 +32744,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -30478,7 +32863,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -30588,7 +32982,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -30692,7 +33095,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -30790,7 +33202,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -30894,7 +33315,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -31004,7 +33434,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -31108,7 +33547,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -31205,7 +33653,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -31302,7 +33759,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -31399,7 +33865,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {
@@ -31496,7 +33971,16 @@
       ],
       "notes": [
         "Primera ampliación: pregunta nueva con comprobación sobre el texto de la revisión indicada."
-      ]
+      ],
+      "ambiguity_review": {
+        "reviewed_on": "2026-11-05",
+        "checks": [
+          "explicit-passage",
+          "literal-wording-when-needed",
+          "distinct-options"
+        ],
+        "personal_check_required": true
+      }
     },
     "bible_mcq_options": [
       {

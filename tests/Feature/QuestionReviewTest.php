@@ -105,8 +105,8 @@ class QuestionReviewTest extends TestCase
         foreach (BibleQuestion::with(['translations', 'options'])->lazyById(100) as $question) {
             $this->assertSame($question->editorial_content_hash, $review->contentHash($question), $question->ref);
         }
-        $this->assertSame(1000, BibleQuestion::distinct()->count('editorial_content_hash'));
-        $this->actingAs($admin)->get(route('account.questions'))->assertOk()->assertViewHas('questions', fn ($page): bool => $page->total() === 1000 && $page->count() === 20);
+        $this->assertSame(2000, BibleQuestion::distinct()->count('editorial_content_hash'));
+        $this->actingAs($admin)->get(route('account.questions'))->assertOk()->assertViewHas('questions', fn ($page): bool => $page->total() === 2000 && $page->count() === 20);
         foreach (['ordering', 'matching', 'multi_select', 'true_false'] as $type) {
             $question = BibleQuestion::where('qtype', $type)->with('translations')->firstOrFail();
             $this->get(route('account.questions', ['q' => $question->ref]))->assertOk()->assertSee($question->translations->firstWhere('lang', 'es')->prompt);
