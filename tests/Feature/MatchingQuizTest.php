@@ -106,8 +106,8 @@ class MatchingQuizTest extends TestCase
         $this->postJson(route('live.answer', $room->code), $data)->assertOk()->assertJsonPath('answered', true)->assertJsonMissingPath('feedback')->assertJsonPath('players.0.score', 0);
         $wrong = $expected;
         [$wrong['left1'], $wrong['left2']] = [$wrong['left2'], $wrong['left1']];
-        $this->withSession(['live_members' => [$room->id => 'other']])->postJson(route('live.answer', $room->code), array_replace($data, ['answer' => json_encode($wrong)]))->assertOk()->assertJsonMissingPath('feedback');
-        $this->travel(30)->seconds();
+        $this->withSession(['live_members' => [$room->id => 'other']])->postJson(route('live.answer', $room->code), array_replace($data, ['answer' => json_encode($wrong)]))->assertOk()->assertJsonPath('status', 'review')->assertJsonPath('feedback.correct', false);
+        $this->travel(4)->seconds();
         $this->getJson(route('live.state', $room->code))->assertOk()->assertJsonPath('feedback.correct', false)->assertJsonPath('players.0.score', 1)->assertJsonPath('players.1.score', 0);
         $this->postJson(route('live.answer', $room->code), $data)->assertConflict();
     }

@@ -13,6 +13,24 @@ class BibleQuiz
 {
     public const LENGTHS = [5, 10, 20, 40];
 
+    public const QUESTION_TYPES = [
+        'mcq' => 'Opción múltiple', 'true_false' => 'Verdadero o falso',
+        'multi_select' => 'Selección múltiple', 'matching' => 'Relacionar', 'ordering' => 'Ordenar acontecimientos',
+        'who-am-i' => '¿Quién soy?', 'who-said-it' => '¿Quién lo dijo?', 'complete-verse' => 'Completar el versículo',
+        'odd-one-out' => 'Encuentra el intruso', 'where-event' => '¿Dónde ocurrió?', 'lectura-atenta' => 'Lectura atenta',
+    ];
+
+    public function questionType(BibleQuestion $question): string
+    {
+        foreach (['who-am-i', 'who-said-it', 'complete-verse', 'odd-one-out', 'where-event', 'lectura-atenta'] as $type) {
+            if (in_array($type, $question->tags ?? [], true)) {
+                return $type;
+            }
+        }
+
+        return $question->qtype;
+    }
+
     public const LEVELS = ['easy' => 'Primeros pasos', 'medium' => 'En el camino', 'hard' => 'Raíces profundas', 'ultra' => 'Gran desafío'];
 
     public function questions(string $difficulty): Collection
@@ -33,9 +51,12 @@ class BibleQuiz
         return collect(self::LEVELS)->map(fn (string $label, string $level): int => $this->questions($level)->count())->all();
     }
 
-    public function create(string $difficulty, int $length, array $seen = []): array
+    public function create(string $difficulty, int $length, array $seen = [], ?array $types = null): array
     {
         $pool = $this->questions($difficulty);
+        if ($types !== null) {
+            $pool = $pool->filter(fn (BibleQuestion $question): bool => in_array($this->questionType($question), $types, true));
+        }
         $learning = app(QuizLearning::class);
         $exposure = fn (BibleQuestion $question): int => $seen[$learning->fingerprint($question->translations->first()->prompt)] ?? 0;
         $reserved = collect();

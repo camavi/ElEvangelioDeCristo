@@ -40,9 +40,9 @@ class BibleQuestionExpansionTest extends TestCase
             $translation = $item['bible_question_translations'][0];
             $this->assertSame('approved', $item['review_status'], $ref);
             $this->assertSame(1, $item['bible_questions']['is_active'], $ref);
-            $this->assertSame('Reina-Valera 1909', $review['edition'], $ref);
-            $this->assertSame('84a071324be17c7c66db17dd204d7804e66d728b', $review['source_revision'], $ref);
-            $this->assertStringContainsString('/'.$review['source_revision'].'/spa/usfm/', $review['source_url'], $ref);
+            $this->assertSame('Reina-Valera 1960', $review['edition'], $ref);
+            $this->assertSame('2971788645a71610745f5f4f4efb37dca4a02e9a', $review['source_revision'], $ref);
+            $this->assertStringContainsString('/'.$review['source_revision'].'/RVR1960-Spanish.json', $review['source_url'], $ref);
             $this->assertNotEmpty($review['evidence'], $ref);
             $this->assertNotEmpty($translation['message'], $ref);
             $this->assertNotEmpty($translation['hint'], $ref);
@@ -61,7 +61,7 @@ class BibleQuestionExpansionTest extends TestCase
             }
             if (in_array('complete-verse', $item['bible_tags'], true)) {
                 $this->assertSame(1, substr_count($translation['prompt'], '____'), $ref);
-                $this->assertStringNotContainsString('Reina-Valera 1909', $translation['prompt'], $ref);
+                $this->assertStringNotContainsString('Reina-Valera 1960', $translation['prompt'], $ref);
                 $word = $options->firstWhere('is_correct', 1)['bible_mcq_option_translations'][0]['option_text'];
                 preg_match('/«([^»]+)»/u', $translation['prompt'], $quote);
                 $completed = str_replace('____', $word, $quote[1]);

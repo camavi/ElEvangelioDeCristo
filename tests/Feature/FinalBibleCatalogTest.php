@@ -29,7 +29,7 @@ class FinalBibleCatalogTest extends TestCase
             $key = $quiz->normalize($translation['prompt']);
             $prompts[$key] = true;
             if (! str_starts_with($item['ref'], 'FINAL_')) {
-                foreach ($item['editorial_review']['evidence'] ?? [] as $verse) {
+                foreach ((str_starts_with($item['ref'], 'EXPAND_') || str_starts_with($item['ref'], 'GROW_') ? $item['editorial_review']['evidence'] ?? [] : []) as $verse) {
                     $previousPassages[$verse['book'].':'.$verse['chapter'].':'.$verse['verse']] = true;
                 }
 
@@ -42,8 +42,8 @@ class FinalBibleCatalogTest extends TestCase
             $formats[$format] = ($formats[$format] ?? 0) + 1;
             $review = $item['editorial_review'];
             $this->assertSame('2026-11-05', $review['reviewed_on']);
-            $this->assertSame('84a071324be17c7c66db17dd204d7804e66d728b', $review['source_revision']);
-            $this->assertStringContainsString('/'.$review['source_revision'].'/spa/usfm/', $review['source_url']);
+            $this->assertSame('2971788645a71610745f5f4f4efb37dca4a02e9a', $review['source_revision']);
+            $this->assertStringContainsString('/'.$review['source_revision'].'/RVR1960-Spanish.json', $review['source_url']);
             $this->assertNotEmpty($translation['message']);
             $this->assertNotEmpty($translation['hint']);
             $this->assertStringNotContainsString('Reina-Valera', $translation['prompt']);

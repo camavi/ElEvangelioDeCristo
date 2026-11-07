@@ -63,8 +63,8 @@ class BibleQuizTest extends TestCase
         foreach ($items as $item) {
             $this->assertSame('approved', $item['review_status']);
             $this->assertSame(1, $item['bible_questions']['is_active']);
-            $this->assertSame('Reina-Valera 1909', $item['editorial_review']['edition']);
-            $this->assertStringStartsWith('https://github.com/BibleAquifer/ReinaValera1909/blob/', $item['editorial_review']['source_url']);
+            $this->assertSame('Reina-Valera 1960', $item['editorial_review']['edition']);
+            $this->assertStringStartsWith('https://github.com/dscottpi/bibles/blob/', $item['editorial_review']['source_url']);
             $this->assertNotEmpty($item['bible_question_translations'][0]['message']);
         }
         foreach (array_keys(BibleQuiz::LEVELS) as $level) {

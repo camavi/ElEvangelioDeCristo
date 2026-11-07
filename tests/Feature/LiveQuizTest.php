@@ -39,10 +39,18 @@ class LiveQuizTest extends TestCase
         $room = LiveQuizRoom::firstOrFail();
         $this->assertSame(8, $room->capacity);
         $this->assertCount(1, $room->players);
-        $this->assertSame(120, $room->expires_at->timestamp - now()->timestamp);
+        $this->assertSame(300, $room->expires_at->timestamp - now()->timestamp);
         $this->get(route('live.show', $room->code))->assertOk()->assertSee('data-live-join', false)->assertDontSee('accepted_answers');
         $this->post(route('live.create'), $data)->assertSessionHasErrors('room');
         $this->assertDatabaseCount('eedc_live_quiz_rooms', 1);
+
+        foreach ([120, 180, 240, 300] as $seconds) {
+            $this->travel(61)->seconds();
+            $room->delete();
+            $this->post(route('live.create'), array_replace($data, ['seconds' => $seconds]))->assertSessionHasNoErrors()->assertRedirect();
+            $room = LiveQuizRoom::firstOrFail();
+            $this->assertSame($seconds, $room->seconds);
+        }
     }
 
     public function test_guests_can_join_once_but_never_exceed_capacity_or_reuse_names(): void
@@ -81,10 +89,12 @@ class LiveQuizTest extends TestCase
         $this->getJson($this->url($room, 'estado'))->assertOk()->assertJsonPath('host', true);
     }
 
-    public function test_waiting_room_expires_exactly_at_two_minutes_without_scheduler(): void
+    public function test_waiting_room_expires_exactly_at_five_minutes_without_scheduler(): void
     {
         $room = LiveQuizRoom::factory()->create();
-        $this->travel(120)->seconds();
+        $this->travel(299)->seconds();
+        $this->getJson($this->url($room, 'estado'))->assertOk()->assertJsonPath('status', 'waiting');
+        $this->travel(1)->seconds();
         $this->getJson($this->url($room, 'estado'))->assertOk()->assertJsonPath('status', 'expired');
         $this->postJson($this->url($room, 'entrar'), ['name' => 'Amigo'])->assertConflict();
         $this->host($room)->postJson($this->url($room, 'iniciar'))->assertConflict();
@@ -106,7 +116,7 @@ class LiveQuizTest extends TestCase
 
     public function test_server_controls_rounds_hides_answers_and_scores_and_rejects_late_or_changed_answers(): void
     {
-        $room = LiveQuizRoom::factory()->create(['starts_at' => now(), 'expires_at' => now()->addSeconds(175)]);
+        $room = LiveQuizRoom::factory()->create(['starts_at' => now(), 'expires_at' => now()->addSeconds(200)]);
         $base = $this->url($room, 'respuesta');
         $state = $this->host($room)->getJson($this->url($room, 'estado'))->assertOk()->assertJsonPath('status', 'question')->assertJsonMissingPath('feedback')->json();
         $data = ['index' => 0, 'question_id' => $state['question']['id'], 'answer' => 'Dios', 'score' => 999];
@@ -117,14 +127,43 @@ class LiveQuizTest extends TestCase
         $this->travel(30)->seconds();
         $this->postJson($base, $data)->assertConflict();
         $this->getJson($this->url($room, 'estado'))->assertOk()->assertJsonPath('status', 'review')->assertJsonPath('feedback.correct', true)->assertJsonPath('feedback.given', 'Dios')->assertJsonPath('players.0.score', 1);
-        $this->travel(5)->seconds();
+        $this->travel(10)->seconds();
         $state = $this->getJson($this->url($room, 'estado'))->assertOk()->assertJsonPath('index', 1)->assertJsonPath('answered', false)->json();
         $this->postJson($base, $data)->assertConflict();
         $this->travel(30)->seconds();
         $this->getJson($this->url($room, 'estado'))->assertOk()->assertJsonPath('feedback.given', 'Sin respuesta')->assertJsonPath('feedback.correct', false);
-        $this->travel(110)->seconds();
+        $this->travel(130)->seconds();
         $this->getJson($this->url($room, 'estado'))->assertOk()->assertJsonPath('status', 'finished')->assertJsonPath('players.0.score', 1)->assertJsonMissingPath('question');
         $this->postJson($base, $data)->assertConflict();
+    }
+
+    public function test_finished_battle_restores_complete_personal_review_without_exposing_other_players_answers(): void
+    {
+        $room = LiveQuizRoom::factory()->create(['starts_at' => now(), 'expires_at' => now()->addSeconds(200)]);
+        $ids = $room->run['ids'];
+        $this->host($room)->getJson($this->url($room, 'estado'))->assertJsonMissingPath('review');
+        $this->postJson($this->url($room, 'respuesta'), ['index' => 0, 'question_id' => $ids[0], 'answer' => 'Dios'])->assertOk();
+        $this->travel(40)->seconds();
+        $this->postJson($this->url($room, 'respuesta'), ['index' => 1, 'question_id' => $ids[1], 'answer' => 'Mi respuesta equivocada'])->assertOk();
+        $this->travel(160)->seconds();
+        $expected = $this->getJson($this->url($room, 'estado'))->assertOk()
+            ->assertJsonPath('status', 'finished')->assertJsonCount(5, 'review')
+            ->assertJsonPath('review.0.correct', true)->assertJsonPath('review.0.given', 'Dios')
+            ->assertJsonPath('review.1.correct', false)->assertJsonPath('review.1.given', 'Mi respuesta equivocada')
+            ->assertJsonPath('review.2.correct', false)->assertJsonPath('review.2.given', 'Sin respuesta')
+            ->assertJsonPath('review.2.answer', 'Dios')->assertJsonPath('review.2.verses', 'Génesis 1:1')
+            ->assertJsonPath('review.2.message', 'Dios creó el mundo.')->json('review');
+        foreach ($ids as $index => $id) {
+            $this->assertSame($room->run['snapshot'][$id]['translations'][0]['prompt'], $expected[$index]['prompt']);
+        }
+        $this->getJson($this->url($room, 'estado'))->assertJsonPath('review', $expected);
+        $players = $room->fresh()->players;
+        $players['guest-member'] = ['name' => 'Amigo', 'host' => false, 'answers' => []];
+        $room->update(['players' => $players]);
+        $this->withSession(['live_members' => [$room->id => 'guest-member']])->getJson($this->url($room, 'estado'))
+            ->assertJsonPath('review.1.given', 'Sin respuesta')->assertDontSee('Mi respuesta equivocada');
+        $this->withSession(['live_members' => []])->getJson($this->url($room, 'estado'))
+            ->assertJsonMissingPath('review')->assertDontSee('Mi respuesta equivocada');
     }
 
     public function test_live_mutations_require_csrf_in_production(): void
@@ -139,7 +178,7 @@ class LiveQuizTest extends TestCase
     public function test_true_false_and_multiple_choice_reviews_use_the_frozen_answers(): void
     {
         foreach (['true_false', 'mcq'] as $type) {
-            $room = LiveQuizRoom::factory()->create(['starts_at' => now(), 'expires_at' => now()->addMinutes(3)]);
+            $room = LiveQuizRoom::factory()->create(['starts_at' => now(), 'expires_at' => now()->addSeconds(200)]);
             $run = $room->run;
             $id = $run['ids'][0];
             $run['snapshot'][$id]['qtype'] = $type;
@@ -155,7 +194,7 @@ class LiveQuizTest extends TestCase
 
     public function test_guests_and_other_players_cannot_answer_or_read_private_feedback_for_someone_else(): void
     {
-        $room = LiveQuizRoom::factory()->create(['starts_at' => now(), 'expires_at' => now()->addMinutes(3)]);
+        $room = LiveQuizRoom::factory()->create(['starts_at' => now(), 'expires_at' => now()->addSeconds(200)]);
         $id = $room->run['ids'][0];
         $this->postJson($this->url($room, 'respuesta'), ['index' => 0, 'question_id' => $id, 'answer' => 'Dios', 'member' => 'host-member'])->assertForbidden();
         $this->getJson($this->url($room, 'estado'))->assertOk()->assertJsonMissingPath('question')->assertJsonPath('host', false);

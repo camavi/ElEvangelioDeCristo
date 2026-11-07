@@ -7,7 +7,7 @@
  let orderingControl = null;
  let matchingControl = null;
  let multipleControl = null;
- let state, roundKey, clueKey, offset = 0, busy = false, timer, stopped = false, failures = 0, polling = false, actionVersion = 0;
+ let noticeKey, state, roundKey, clueKey, offset = 0, busy = false, timer, stopped = false, failures = 0, polling = false, actionVersion = 0;
  const labels = { waiting: 'Esperando amigos', countdown: '¡Preparados!', question: 'Pregunta en curso', review: 'Descubrimos la respuesta', finished: 'Batalla terminada', expired: 'Sala cerrada' };
  const text = (name, value) => { $(name).textContent = value; };
  const node = (tag, value) => { const element = document.createElement(tag); if (value !== undefined) element.textContent = value; return element; };
@@ -76,7 +76,38 @@
    $('feedback').hidden = !data.feedback;
    if (data.feedback) { const f = data.feedback; const feedback = $('feedback'); feedback.replaceChildren(node('strong', f.correct ? '¡Muy bien!' : 'Una oportunidad para descubrir algo nuevo.'), node('p', `Tu respuesta: ${f.given}`), node('p', `Respuesta: ${f.answer}`), node('p', f.message), node('span', f.verses)); }
   }
-  if (data.status === 'expired') text('summary', 'La sala ha cerrado porque no se inició en los dos minutos de espera. Puedes crear otra e invitar de nuevo.');
+  const notice = $('result-notice');
+  const result = playing ? data.feedback : null;
+  const nextNoticeKey = result ? `${data.index}:${data.question.id}:${result.correct}:${result.given}` : null;
+  notice.hidden = !result;
+  root.classList.toggle('has-result-notice', !!result);
+  if (nextNoticeKey !== noticeKey) {
+   noticeKey = nextNoticeKey;
+   notice.replaceChildren();
+   if (result) {
+    notice.dataset.result = result.correct ? 'correct' : 'incorrect';
+    notice.append(node('strong', result.correct ? '✓ ¡Respuesta correcta!' : result.given === 'Sin respuesta' ? 'Se acabó el tiempo · Sin respuesta' : '↗ Respuesta incorrecta · Sigue aprendiendo'));
+    notice.append(node('span', `Respuesta correcta: ${result.answer}`));
+   }
+  }
+  $('review').hidden = !data.review;
+  if (data.review) {
+   const missed = data.review.filter(answer => !answer.correct).length;
+   text('review-summary', missed ? `${missed} preguntas para repasar. Empieza por las respuestas incorrectas o sin responder y vuelve a los pasajes indicados.` : '¡Todas correctas! Vuelve a estos pasajes para seguir profundizando.');
+   const review = $('review-items'); review.replaceChildren();
+   data.review.forEach((answer, index) => {
+    const details = node('details'); details.open = !answer.correct;
+    const summary = node('summary');
+    const result = node('span', answer.correct ? '✓ Correcta' : answer.given === 'Sin respuesta' ? '↗ Sin respuesta' : '↗ Para repasar');
+    result.className = answer.correct ? 'review-correct' : 'review-discover';
+    summary.append(result, node('span', `${index + 1}. ${answer.prompt}`));
+    const expected = node('p', `Respuesta correcta: ${answer.answer}`); expected.className = 'review-answer';
+    const verses = node('span', answer.verses); verses.className = 'verse-pill';
+    details.append(summary, node('p', `Tu respuesta: ${answer.given}`), expected, node('p', answer.message), verses);
+    review.append(details);
+   });
+  }
+  if (data.status === 'expired') text('summary', 'La sala ha cerrado porque no se inició en los cinco minutos de espera. Puedes crear otra e invitar de nuevo.');
   if (data.status === 'finished') { const mine = data.players.find(player => player.you); const best = data.players[0]?.score; const winners = data.players.filter(player => player.score === best).map(player => player.name).join(', '); text('summary', `${mine ? `Tu resultado: ${mine.score} de ${data.total}. ` : ''}Mayor puntuación: ${winners} · ${best} aciertos. ¡Cada paso cuenta!`); }
   if (['finished', 'expired'].includes(data.status)) stopped = true;
   clock();

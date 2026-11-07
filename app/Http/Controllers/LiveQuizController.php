@@ -36,9 +36,9 @@ class LiveQuizController extends Controller
 
     public function create(Request $request, BibleQuiz $quiz): RedirectResponse
     {
-        $data = $request->validate(['name' => ['required', 'string', 'max:40'], 'difficulty' => ['required', Rule::in(array_keys(BibleQuiz::LEVELS))],
-            'length' => ['required', 'integer', Rule::in(BibleQuiz::LENGTHS)], 'capacity' => ['required', 'integer', 'between:2,8'], 'seconds' => ['required', 'integer', Rule::in([15, 30, 45, 60])]]);
-        $run = $quiz->create($data['difficulty'], (int) $data['length'], app(QuizLearning::class)->seen($request));
+        $data = $request->validate(['types' => ['sometimes', 'required', 'array', 'min:1'], 'types.*' => ['required', 'string', 'distinct', Rule::in(array_keys(BibleQuiz::QUESTION_TYPES))], 'name' => ['required', 'string', 'max:40'], 'difficulty' => ['required', Rule::in(array_keys(BibleQuiz::LEVELS))],
+            'length' => ['required', 'integer', Rule::in(BibleQuiz::LENGTHS)], 'capacity' => ['required', 'integer', 'between:2,8'], 'seconds' => ['required', 'integer', Rule::in([15, 30, 45, 60, 120, 180, 240, 300])]]);
+        $run = $quiz->create($data['difficulty'], (int) $data['length'], app(QuizLearning::class)->seen($request), $data['types'] ?? null);
         $member = (string) Str::uuid();
         $room = DB::transaction(function () use ($request, $data, $run, $member): LiveQuizRoom {
             User::whereKey($request->user()->id)->lockForUpdate()->firstOrFail();
@@ -47,7 +47,7 @@ class LiveQuizController extends Controller
             }
 
             return LiveQuizRoom::create(['code' => (string) Str::uuid(), 'user_id' => $request->user()->id, 'capacity' => $data['capacity'], 'seconds' => $data['seconds'],
-                'run' => $run, 'players' => [$member => ['name' => $data['name'], 'host' => true, 'answers' => []]], 'expires_at' => now()->addMinutes(2)]);
+                'run' => $run, 'players' => [$member => ['name' => $data['name'], 'host' => true, 'answers' => []]], 'expires_at' => now()->addMinutes(5)]);
         });
         $request->session()->put('live_members.'.$room->id, $member);
 
@@ -99,7 +99,7 @@ class LiveQuizController extends Controller
             abort_unless($live->phase($room)['status'] === 'waiting', 409, 'La sala ha caducado.');
             abort_if(count($room->players) < 2, 409, 'Necesitas al menos dos participantes, incluyéndote.');
             $start = now()->addSeconds(3);
-            $room->update(['starts_at' => $start, 'expires_at' => $start->copy()->addSeconds(count($room->run['ids']) * ($room->seconds + 5))]);
+            $room->update(['starts_at' => $start, 'expires_at' => $start->copy()->addSeconds(count($room->run['ids']) * ($room->seconds + LiveQuiz::REVIEW_SECONDS))]);
 
             return $this->json($live->state($room, $member));
         });
@@ -121,7 +121,14 @@ class LiveQuizController extends Controller
                 $graded = $quiz->answer($run, (int) $data['question_id'], $data['answer']);
                 $players = $room->players;
                 $players[$member]['answers'][$phase['index']] = $graded['answers'][(int) $data['question_id']];
-                $room->update(['players' => $players]);
+                $updates = ['players' => $players];
+                if (count($players) >= 2 && collect($players)->every(fn (array $player): bool => isset($player['answers'][$phase['index']]))) {
+                    $run = $room->run;
+                    $run['early_closures'][$phase['index']] = now()->timestamp;
+                    $updates['run'] = $run;
+                    $updates['expires_at'] = $room->expires_at->subSeconds($phase['deadline'] - now()->timestamp);
+                }
+                $room->update($updates);
             }
 
             return $this->json($live->state($room, $member));

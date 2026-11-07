@@ -37,8 +37,8 @@ class BibleQuestionGrowthTest extends TestCase
             $translation = $row['bible_question_translations'][0];
             $source = $quiz->normalize(implode(' ', array_column($review['evidence'], 'text')));
             $this->assertSame('approved', $row['review_status'], $ref);
-            $this->assertSame('Reina-Valera 1909', $review['edition'], $ref);
-            $this->assertStringContainsString('/84a071324be17c7c66db17dd204d7804e66d728b/spa/usfm/', $review['source_url'], $ref);
+            $this->assertSame('Reina-Valera 1960', $review['edition'], $ref);
+            $this->assertStringContainsString('/2971788645a71610745f5f4f4efb37dca4a02e9a/RVR1960-Spanish.json', $review['source_url'], $ref);
             $this->assertStringNotContainsString('Reina-Valera', $translation['prompt'], $ref);
             $this->assertNotEmpty($translation['message'], $ref);
             $this->assertLessThanOrEqual(255, mb_strlen($row['bible_questions']['verses']), $ref);

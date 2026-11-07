@@ -19,6 +19,6 @@ class LiveQuizRoomFactory extends Factory
 
         return ['code' => (string) Str::uuid(), 'user_id' => User::factory(), 'capacity' => 8, 'seconds' => 30,
             'run' => app(BibleQuiz::class)->challengeRun($snapshot, 'easy'),
-            'players' => ['host-member' => ['name' => 'Anfitrión', 'host' => true, 'answers' => []]], 'starts_at' => null, 'expires_at' => now()->addMinutes(2)];
+            'players' => ['host-member' => ['name' => 'Anfitrión', 'host' => true, 'answers' => []]], 'starts_at' => null, 'expires_at' => now()->addMinutes(5)];
     }
 }
