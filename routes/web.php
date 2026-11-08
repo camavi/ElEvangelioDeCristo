@@ -2,6 +2,7 @@
 
 use App\DailyReadings;
 use App\Http\Controllers\BibleQuizController;
+use App\Http\Controllers\DailyReadingAudioController;
 use App\Http\Controllers\DailyReadingController;
 use App\Http\Controllers\LiveQuizController;
 use App\Http\Controllers\MailDiagnosticsController;
@@ -12,6 +13,7 @@ use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', fn (DailyReadings $daily) => view('home', ['studies' => config('content'), 'dailyReading' => $daily->publicReading()]))->name('home');
+Route::get('/una-palabra-para-hoy/audio/{day}', [DailyReadingAudioController::class, 'show'])->where('day', '[0-9]{2}-[0-9]{2}')->name('daily.audio');
 Route::get('/una-palabra-para-hoy', [DailyReadingController::class, 'show'])->name('daily');
 Route::get('/estudios', function (Request $request) {
     $query = trim((string) $request->query('q', ''));

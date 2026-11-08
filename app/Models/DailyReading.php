@@ -38,6 +38,28 @@ class DailyReading extends Model
         return hash('sha256', json_encode($this->only(self::CONTENT_FIELDS), JSON_THROW_ON_ERROR));
     }
 
+    public function audioFile(): ?string
+    {
+        if (! preg_match('/^\d{2}-\d{2}$/', $this->month_day)) {
+            return null;
+        }
+        $directory = config('filesystems.disks.daily_audio.root');
+        $manifestPath = $directory.'/'.$this->month_day.'.json';
+        if (! is_file($manifestPath)) {
+            return null;
+        }
+        $manifest = json_decode(file_get_contents($manifestPath), true);
+        if (! is_array($manifest) || ($manifest['status'] ?? null) !== 'approved'
+            || ! is_string($manifest['reading_hash'] ?? null) || ! is_string($manifest['file'] ?? null)
+            || ! hash_equals($this->contentHash(), $manifest['reading_hash'])
+            || ! preg_match('/^'.preg_quote($this->month_day, '/').'-[a-f0-9]{32}\.mp3$/', $manifest['file'])) {
+            return null;
+        }
+        $file = $directory.'/'.$manifest['file'];
+
+        return is_file($file) ? $file : null;
+    }
+
     public function wordCount(): int
     {
         return preg_match_all('/[\p{L}\p{N}]+(?:[’\x{0027}-][\p{L}\p{N}]+)*/u', $this->reflection);

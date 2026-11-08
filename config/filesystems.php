@@ -30,6 +30,13 @@ return [
 
     'disks' => [
 
+        'daily_audio' => [
+            'driver' => 'local',
+            'root' => resource_path('audio/daily'),
+            'visibility' => 'private',
+            'throw' => false,
+        ],
+
         'local' => [
             'driver' => 'local',
             'root' => storage_path('app/private'),
