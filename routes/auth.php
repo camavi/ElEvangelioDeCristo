@@ -10,6 +10,7 @@ use App\Http\Controllers\BibleQuizController;
 use App\Http\Controllers\DailyReadingAdminController;
 use App\Http\Controllers\QuestionReviewController;
 use App\Http\Controllers\QuizChallengeController;
+use App\Http\Controllers\UserAdminController;
 use Illuminate\Support\Facades\Route;
 
 Route::middleware('account.private')->group(function (): void {
@@ -30,6 +31,13 @@ Route::middleware('account.private')->group(function (): void {
         Route::post('/verificar-correo', [EmailVerificationController::class, 'resend'])->middleware('throttle:1,1,verify-resend')->name('verification.send');
         Route::middleware('verified')->group(function (): void {
             Route::get('/mi-espacio', [AccountController::class, 'show'])->name('dashboard');
+            Route::middleware('can:manage-users')->group(function (): void {
+                Route::get('/mi-espacio/usuarios', [UserAdminController::class, 'index'])->name('account.users');
+                Route::get('/mi-espacio/usuarios/{user}/editar', [UserAdminController::class, 'edit'])->whereNumber('user')->name('account.users.edit');
+                Route::patch('/mi-espacio/usuarios/{user}', [UserAdminController::class, 'update'])->whereNumber('user')->middleware('throttle:20,1,user-update')->block()->name('account.users.update');
+                Route::post('/mi-espacio/usuarios/{user}/verificacion', [UserAdminController::class, 'resend'])->whereNumber('user')->middleware('throttle:1,1,user-verification')->block()->name('account.users.resend');
+                Route::delete('/mi-espacio/usuarios/{user}', [UserAdminController::class, 'destroy'])->whereNumber('user')->middleware('throttle:10,1,user-delete')->block()->name('account.users.destroy');
+            });
             Route::middleware('can:manage-daily-readings')->group(function (): void {
                 Route::get('/mi-espacio/palabra', [DailyReadingAdminController::class, 'index'])->name('account.daily');
                 Route::patch('/mi-espacio/palabra/configuracion', [DailyReadingAdminController::class, 'settings'])->middleware('throttle:10,1,daily-settings')->block()->name('account.daily.settings');

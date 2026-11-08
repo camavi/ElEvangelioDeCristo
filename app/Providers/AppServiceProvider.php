@@ -30,6 +30,7 @@ class AppServiceProvider extends ServiceProvider
     {
         Gate::define('review-bible-questions', fn (User $user): bool => $user->hasVerifiedEmail() && Str::lower($user->email) === 'ccamavi@gmail.com');
         Gate::define('manage-daily-readings', fn (User $user): bool => Gate::forUser($user)->allows('review-bible-questions'));
+        Gate::define('manage-users', fn (User $user): bool => Gate::forUser($user)->allows('review-bible-questions'));
         View::composer('layout', fn (\Illuminate\Contracts\View\View $view) => $view->with('dailyAvailable', (bool) app(DailyReadings::class)->settings()?->is_public));
         if ($this->app->environment('production')) {
             URL::forceRootUrl(config('app.url'));

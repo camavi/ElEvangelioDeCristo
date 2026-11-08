@@ -16,6 +16,9 @@
 @can('review-bible-questions')
 <aside class="dashboard-panel review-admin-panel"><div><p class="eyebrow">Administración</p><h2>Revisar las preguntas bíblicas</h2><p>Comprueba las respuestas y guarda tu avance en la revisión del catálogo.</p></div><a class="button" href="{{ route('account.questions') }}">Revisar preguntas →</a></aside>
 @endcan
+@can('manage-users')
+<aside class="dashboard-panel"><p class="eyebrow">Administración</p><h2>Usuarios</h2><p>Busca cuentas, actualiza sus datos y reenvía la confirmación del correo.</p><a class="button" href="{{ route('account.users') }}">Administrar usuarios →</a></aside>
+@endcan
 @can('manage-daily-readings')
 <aside class="daily-admin-link"><div><p class="eyebrow">Una nueva Palabra, cada día</p><h2>Una Palabra para Hoy</h2><p>Prepara las 365 lecturas, prueba el calendario y decide cuándo compartirlas con todos.</p></div><a class="button" href="{{ route('account.daily') }}">Abrir calendario editorial →</a></aside>
 @endcan
