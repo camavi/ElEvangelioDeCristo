@@ -17,12 +17,12 @@ class BibleQuestionGrowthTest extends TestCase
         $quiz = app(BibleQuiz::class);
         $rows = collect(json_decode(file_get_contents(resource_path('data/bible-questions-growth.json')), true, flags: JSON_THROW_ON_ERROR));
         $all = collect();
-        foreach (['bible-questions.json', 'bible-questions-draft.json', 'bible-questions-expansion.json', 'bible-questions-growth.json'] as $file) {
+        foreach (['bible-questions-draft.json', 'bible-questions-expansion.json', 'bible-questions-growth.json'] as $file) {
             $all = $all->merge(json_decode(file_get_contents(resource_path('data/'.$file)), true, flags: JSON_THROW_ON_ERROR));
         }
         $this->assertCount(500, $rows);
-        $this->assertCount(2188, $all->unique('ref'));
-        $this->assertCount(1000, $all->unique(fn (array $row): string => $quiz->normalize(collect($row['bible_question_translations'])->firstWhere('lang', 'es')['prompt'])));
+        $this->assertCount(988, $all->unique('ref'));
+        $this->assertCount(988, $all->unique(fn (array $row): string => $quiz->normalize(collect($row['bible_question_translations'])->firstWhere('lang', 'es')['prompt'])));
         foreach (['easy' => 75, 'medium' => 75, 'hard' => 175, 'ultra' => 175] as $level => $count) {
             $this->assertCount($count, $rows->where('bible_questions.difficulty', $level));
         }
@@ -105,6 +105,6 @@ class BibleQuestionGrowthTest extends TestCase
                 }
             }
         }
-        $this->assertSame(['easy' => 354, 'medium' => 404, 'hard' => 627, 'ultra' => 627], $quiz->availability());
+        $this->assertSame(['easy' => 348, 'medium' => 398, 'hard' => 621, 'ultra' => 621], $quiz->availability());
     }
 }

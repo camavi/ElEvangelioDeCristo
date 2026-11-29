@@ -16,13 +16,12 @@ class BibleQuestionExpansionTest extends TestCase
     {
         $quiz = app(BibleQuiz::class);
         $items = collect(json_decode(file_get_contents(resource_path('data/bible-questions-expansion.json')), true, flags: JSON_THROW_ON_ERROR));
-        $previous = collect(json_decode(file_get_contents(resource_path('data/bible-questions.json')), true, flags: JSON_THROW_ON_ERROR))
-            ->merge(json_decode(file_get_contents(resource_path('data/bible-questions-draft.json')), true, flags: JSON_THROW_ON_ERROR));
+        $previous = collect(json_decode(file_get_contents(resource_path('data/bible-questions-draft.json')), true, flags: JSON_THROW_ON_ERROR));
         $prompt = fn (array $item): string => $quiz->normalize(collect($item['bible_question_translations'])->firstWhere('lang', 'es')['prompt']);
         $this->assertCount(276, $items);
         $this->assertCount(276, $items->unique('ref'));
         $this->assertCount(276, $items->unique($prompt));
-        $this->assertCount(500, $previous->merge($items)->unique($prompt));
+        $this->assertCount(488, $previous->merge($items)->unique($prompt));
         $this->assertEmpty($items->pluck('ref')->intersect($previous->pluck('ref')));
         $this->assertEmpty($items->map($prompt)->intersect($previous->map($prompt)));
         foreach (['who-am-i', 'chronology', 'who-said-it', 'complete-verse', 'matching', 'odd-one-out', 'where-event', 'multi-select'] as $format) {
@@ -88,9 +87,9 @@ class BibleQuestionExpansionTest extends TestCase
         $historical = $quiz->create('hard', 40);
         $publicBeforeImport = $quiz->state($historical);
         $this->artisan('bible:import')
-            ->expectsOutputToContain('3188 question records stored')
-            ->expectsOutputToContain('2000 unique playable questions across all levels.')
-            ->expectsOutputToContain('easy: 354 · medium: 404 · hard: 627 · ultra: 627')
+            ->expectsOutputToContain('1988 question records stored')
+            ->expectsOutputToContain('1988 unique playable questions across all levels.')
+            ->expectsOutputToContain('easy: 348 · medium: 398 · hard: 621 · ultra: 621')
             ->assertSuccessful();
         $this->assertSame($identifiers, BibleQuestion::pluck('id', 'ref')->all());
         $this->assertSame($publicBeforeImport, $quiz->state($historical));

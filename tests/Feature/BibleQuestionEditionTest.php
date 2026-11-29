@@ -46,6 +46,6 @@ class BibleQuestionEditionTest extends TestCase
                 $this->assertSame('Bronce', $correct['bible_mcq_option_translations'][0]['option_text']);
             }
         }
-        $this->assertSame(3188, $count);
+        $this->assertSame(1988, $count);
     }
 }

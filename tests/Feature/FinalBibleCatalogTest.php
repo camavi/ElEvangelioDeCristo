@@ -15,7 +15,7 @@ class FinalBibleCatalogTest extends TestCase
 {
     use RefreshDatabase;
 
-    public function test_final_catalog_has_two_thousand_unique_questions_and_every_row_passes_the_ambiguity_audit(): void
+    public function test_final_catalog_has_unique_questions_and_every_row_passes_the_ambiguity_audit(): void
     {
         $quiz = app(BibleQuiz::class);
         $audit = app(BibleQuestionAudit::class);
@@ -62,9 +62,9 @@ class FinalBibleCatalogTest extends TestCase
                 $this->assertStringContainsString($quiz->normalize($review['answer_anchor']), $quiz->normalize(implode(' ', array_column($review['evidence'], 'text'))));
             }
         }
-        $this->assertSame(3188, $records);
+        $this->assertSame(1988, $records);
         $this->assertSame(1000, $new);
-        $this->assertCount(2000, $prompts);
+        $this->assertCount(1988, $prompts);
         $this->assertCount(66, $books);
         $this->assertSame(['easy' => 150, 'medium' => 200, 'hard' => 325, 'ultra' => 325], $levels);
         $this->assertSame(100, $formats['FACT']);
@@ -72,7 +72,7 @@ class FinalBibleCatalogTest extends TestCase
         foreach (['MATCH', 'MULTI', 'ODD'] as $format) {
             $this->assertSame(200, $formats[$format]);
         }
-        $this->artisan('bible:audit')->expectsOutputToContain('3188 records checked; 2000 distinct Spanish questions.')->assertSuccessful();
+        $this->artisan('bible:audit')->expectsOutputToContain('1988 records checked; 1988 distinct Spanish questions.')->assertSuccessful();
     }
 
     public function test_audit_detects_wrong_flags_duplicate_answers_wrong_quotes_and_ambiguous_pairings(): void
@@ -109,7 +109,7 @@ class FinalBibleCatalogTest extends TestCase
     {
         $this->seed(BibleQuestionSeeder::class);
         $quiz = app(BibleQuiz::class);
-        $this->assertSame(['easy' => 354, 'medium' => 404, 'hard' => 627, 'ultra' => 627], $quiz->availability());
+        $this->assertSame(['easy' => 348, 'medium' => 398, 'hard' => 621, 'ultra' => 621], $quiz->availability());
         $questions = BibleQuestion::where('ref', 'like', 'FINAL_%')->with(['translations', 'options'])->lazyById(50);
         $count = 0;
         foreach ($questions as $question) {
@@ -148,6 +148,6 @@ class FinalBibleCatalogTest extends TestCase
         $this->seed(BibleQuestionSeeder::class);
         $this->assertTrue($question->fresh()->isEditoriallyChecked());
         $this->assertSame($public, $quiz->state($run));
-        $this->assertDatabaseCount('bible_questions', 3188);
+        $this->assertDatabaseCount('bible_questions', 1988);
     }
 }

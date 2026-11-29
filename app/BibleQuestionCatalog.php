@@ -7,7 +7,7 @@ use RuntimeException;
 
 class BibleQuestionCatalog
 {
-    public const FILES = ['bible-questions.json', 'bible-questions-draft.json', 'bible-questions-expansion.json', 'bible-questions-growth.json', 'bible-questions-final.json'];
+    public const FILES = ['bible-questions-draft.json', 'bible-questions-expansion.json', 'bible-questions-growth.json', 'bible-questions-final.json'];
 
     /** @return Generator<int, array<string, mixed>> */
     public function items(): Generator
