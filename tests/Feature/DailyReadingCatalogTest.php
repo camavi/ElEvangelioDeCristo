@@ -27,7 +27,9 @@ class DailyReadingCatalogTest extends TestCase
             $this->assertCount(3, $reading->paragraphs());
             $this->assertContains(count($item['source']['verses']), [1, 2]);
             $this->assertSame(implode(' ', array_column($item['source']['verses'], 'text')), $item['verse_text']);
-            $this->assertStringStartsWith('https://github.com/BibleAquifer/ReinaValera1909/blob/', $item['source']['url']);
+            $this->assertSame('Reina-Valera 1960', $item['translation']);
+            $this->assertSame($item['translation'], $item['source']['edition']);
+            $this->assertStringStartsWith('https://github.com/dscottpi/bibles/blob/', $item['source']['url']);
             $date = $date->addDay();
         }
     }
