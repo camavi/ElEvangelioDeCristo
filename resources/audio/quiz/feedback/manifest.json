@@ -1,0 +1,13 @@
+{
+  "ref": "feedback",
+  "id": null,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "correct": {
+      "text": "¡Muy bien!",
+      "spoken": "¡Muy bien!",
+      "file": "correct-303f3769e28f9e2c.mp3"
+    }
+  }
+}
