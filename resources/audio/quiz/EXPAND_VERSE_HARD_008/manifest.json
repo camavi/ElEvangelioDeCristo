@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_VERSE_HARD_008",
+  "id": 1472,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Filipenses 4:8: «Por lo demás, hermanos, todo lo que es verdadero, todo lo honesto, todo lo ____, todo lo puro, todo lo amable, todo lo que es de buen nombre; si hay virtud alguna, si algo digno de alabanza, en esto pensad.»",
+      "spoken": "Completa literalmente Filipenses capítulo 4, versículo 8: «Por lo demás, hermanos, todo lo que es verdadero, todo lo honesto, todo lo ____, todo lo puro, todo lo amable, todo lo que es de buen nombre; si hay virtud alguna, si algo digno de alabanza, en esto pensad.»",
+      "file": "prompt-2010df5f86db13e2.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

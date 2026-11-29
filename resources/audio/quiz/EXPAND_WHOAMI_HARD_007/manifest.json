@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHOAMI_HARD_007",
+  "id": 1437,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién soy? Era procónsul y se me describe como prudente.",
+      "spoken": "¿Quién soy? Era procónsul y se me describe como prudente.",
+      "file": "prompt-fed9dd8d0c1617b1.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MATCH_EASY_006",
+  "id": 1622,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Relaciona cada acción de misericordia de Mateo 25 con la necesidad a la que responde.",
+      "spoken": "Relaciona cada acción de misericordia de Mateo 25 con la necesidad a la que responde.",
+      "file": "prompt-0025514286bf6753.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHOAMI_ULTRA_002",
+  "id": 1440,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién soy? Pablo se presenta al comienzo de la carta, pero yo digo haberla escrito.",
+      "spoken": "¿Quién soy? Pablo se presenta al comienzo de la carta, pero yo digo haberla escrito.",
+      "file": "prompt-927b4f2d4dadccca.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

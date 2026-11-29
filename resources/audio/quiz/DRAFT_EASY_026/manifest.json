@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_EASY_026",
+  "id": 1226,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "El buen samaritano pasó de largo sin ayudar al herido.",
+      "spoken": "El buen samaritano pasó de largo sin ayudar al herido.",
+      "file": "prompt-b53e72e351b96628.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

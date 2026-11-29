@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MULTI_MEDIUM_004",
+  "id": 1663,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué rasgos de la hormiga destaca Proverbios 6:6-8?",
+      "spoken": "¿Qué rasgos de la hormiga destaca Proverbios capítulo 6, versículo 6-8?",
+      "file": "prompt-941137b2ff989778.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

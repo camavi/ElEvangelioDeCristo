@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MATCH_EASY_004",
+  "id": 1620,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Relaciona cada imagen del Salmo 23 con la acción o el efecto que la acompaña.",
+      "spoken": "Relaciona cada imagen del Salmo 23 con la acción o el efecto que la acompaña.",
+      "file": "prompt-064c07b32eaa84f8.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

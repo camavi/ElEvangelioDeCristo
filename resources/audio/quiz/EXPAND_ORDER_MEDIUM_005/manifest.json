@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ORDER_MEDIUM_005",
+  "id": 1494,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Ordena la estancia de Elías en casa de la viuda de Sarepta.",
+      "spoken": "Ordena la estancia de Elías en casa de la viuda de Sarepta.",
+      "file": "prompt-c8ee8e6fe0230eff.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_VERSE_EASY_005",
+  "id": 1738,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Marcos 10:17: «Al salir él para seguir su camino, vino uno corriendo, e hincando la rodilla delante de él, le preguntó: Maestro ____, ¿qué haré para heredar la vida eterna?»",
+      "spoken": "Completa literalmente Marcos capítulo 10, versículo 17: «Al salir él para seguir su camino, vino uno corriendo, e hincando la rodilla delante de él, le preguntó: Maestro ____, ¿qué haré para heredar la vida eterna?»",
+      "file": "prompt-fc3f98aef6230d60.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

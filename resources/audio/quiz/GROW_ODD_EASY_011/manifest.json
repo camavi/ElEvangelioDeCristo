@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_ODD_EASY_011",
+  "id": 1714,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Cuál de estos fragmentos NO aparece literalmente en los versículos citados de Salmos 19:1; 19:4; 19:10?",
+      "spoken": "¿Cuál de estos fragmentos NO aparece literalmente en los versículos citados de Salmos capítulo 19, versículo 1; capítulo 19, versículo 4; capítulo 19, versículo 10?",
+      "file": "prompt-699a824698b51215.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

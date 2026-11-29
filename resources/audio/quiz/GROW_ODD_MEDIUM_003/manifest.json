@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_ODD_MEDIUM_003",
+  "id": 1781,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Cuál de estos fragmentos NO aparece literalmente en los versículos citados de Proverbios 13:8; 13:14; 13:20?",
+      "spoken": "¿Cuál de estos fragmentos NO aparece literalmente en los versículos citados de Proverbios capítulo 13, versículo 8; capítulo 13, versículo 14; capítulo 13, versículo 20?",
+      "file": "prompt-6c7cce80f0773d0a.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

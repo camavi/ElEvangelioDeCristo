@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ORDER_HARD_001",
+  "id": 1499,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Ordena la negociación por la sepultura de Sara según Génesis 23.",
+      "spoken": "Ordena la negociación por la sepultura de Sara según Génesis 23.",
+      "file": "prompt-66b1426b823110be.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

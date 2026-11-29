@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_SPEAKER_EASY_007",
+  "id": 1521,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién dijo «Creo, ayuda mi incredulidad», después de que Jesús habló sobre la fe?",
+      "spoken": "¿Quién dijo «Creo, ayuda mi incredulidad», después de que Jesús habló sobre la fe?",
+      "file": "prompt-a0321f36ea35dd96.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

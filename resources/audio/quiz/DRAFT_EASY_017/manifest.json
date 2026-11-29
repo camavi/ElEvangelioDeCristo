@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_EASY_017",
+  "id": 1217,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién fue vendido por sus hermanos y llevado a Egipto?",
+      "spoken": "¿Quién fue vendido por sus hermanos y llevado a Egipto?",
+      "file": "prompt-8221198245ab5a88.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

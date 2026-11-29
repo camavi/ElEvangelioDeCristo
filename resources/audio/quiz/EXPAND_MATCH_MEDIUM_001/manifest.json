@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MATCH_MEDIUM_001",
+  "id": 1626,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Relaciona cada sueño contado en Génesis 40–41 con su imagen distintiva.",
+      "spoken": "Relaciona cada sueño contado en Génesis 40–41 con su imagen distintiva.",
+      "file": "prompt-7f9d910a7e1cd926.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

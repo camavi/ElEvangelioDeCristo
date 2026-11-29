@@ -1,0 +1,15 @@
+{
+  "ref": "DETAIL_ULTRA_001",
+  "id": 1343,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "En la alimentación de los cuatro mil de Marcos 8, ¿cuántas canastas de sobras se recogieron?",
+      "spoken": "En la alimentación de los cuatro mil de Marcos 8, ¿cuántas canastas de sobras se recogieron?",
+      "file": "prompt-afbedbea0ad6a71b.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

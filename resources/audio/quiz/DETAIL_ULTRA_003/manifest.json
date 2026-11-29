@@ -1,0 +1,15 @@
+{
+  "ref": "DETAIL_ULTRA_003",
+  "id": 1345,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Al reconocer la voz de Pedro, ¿qué hizo primero Rode según Hechos 12:14?",
+      "spoken": "Al reconocer la voz de Pedro, ¿qué hizo primero Rode según Hechos capítulo 12, versículo 14?",
+      "file": "prompt-36e0ea2f6275c82f.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

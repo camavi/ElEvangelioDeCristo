@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_SPEAKER_ULTRA_004",
+  "id": 1544,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién dijo «allí estará también tu siervo», al prometer acompañar a David tanto en la muerte como en la vida?",
+      "spoken": "¿Quién dijo «allí estará también tu siervo», al prometer acompañar a David tanto en la muerte como en la vida?",
+      "file": "prompt-ca41ff23315712b7.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

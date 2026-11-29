@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_MEDIUM_003",
+  "id": 1237,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién sucedió a Moisés como guía del pueblo de Israel?",
+      "spoken": "¿Quién sucedió a Moisés como guía del pueblo de Israel?",
+      "file": "prompt-9d51c1a4fe6d19ce.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

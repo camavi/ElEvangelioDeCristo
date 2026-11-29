@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHERE_ULTRA_008",
+  "id": 1582,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿En qué ciudad apareció Felipe después del bautismo del eunuco?",
+      "spoken": "¿En qué ciudad apareció Felipe después del bautismo del eunuco?",
+      "file": "prompt-78e24689d4f40d48.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_HARD_008",
+  "id": 1276,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué profetisa juzgaba a Israel bajo una palmera?",
+      "spoken": "¿Qué profetisa juzgaba a Israel bajo una palmera?",
+      "file": "prompt-f3227462933c6d03.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

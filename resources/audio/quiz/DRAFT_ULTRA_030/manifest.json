@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_ULTRA_030",
+  "id": 1332,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "Naamán quedó limpio después de lavarse en el río Abana.",
+      "spoken": "Naamán quedó limpio después de lavarse en el río Abana.",
+      "file": "prompt-ae2e010c213e48f6.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

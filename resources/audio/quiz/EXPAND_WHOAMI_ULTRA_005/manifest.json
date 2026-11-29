@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHOAMI_ULTRA_005",
+  "id": 1443,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién soy? Soy hijo de Sarvia y hermano de Joab.",
+      "spoken": "¿Quién soy? Soy hijo de Sarvia y hermano de Joab.",
+      "file": "prompt-dbd4550380fe1c95.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

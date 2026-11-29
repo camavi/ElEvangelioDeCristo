@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_ULTRA_008",
+  "id": 1310,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué juez de Israel era zurdo y llevó un mensaje al rey Eglón?",
+      "spoken": "¿Qué juez de Israel era zurdo y llevó un mensaje al rey Eglón?",
+      "file": "prompt-0e749993cbd4316e.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

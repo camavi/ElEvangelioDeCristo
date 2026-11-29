@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MATCH_MEDIUM_007",
+  "id": 1632,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Relaciona cada comparación del reino de Dios en Marcos 4 con un detalle de la imagen.",
+      "spoken": "Relaciona cada comparación del reino de Dios en Marcos 4 con un detalle de la imagen.",
+      "file": "prompt-e9ab81c4bc64ca02.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

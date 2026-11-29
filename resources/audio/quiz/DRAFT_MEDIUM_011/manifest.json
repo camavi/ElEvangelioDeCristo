@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_MEDIUM_011",
+  "id": 1245,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué profeta se enfrentó a los profetas de Baal en el monte Carmelo?",
+      "spoken": "¿Qué profeta se enfrentó a los profetas de Baal en el monte Carmelo?",
+      "file": "prompt-dda08bad2bfb5338.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

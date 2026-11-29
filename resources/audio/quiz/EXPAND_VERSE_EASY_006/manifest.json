@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_VERSE_EASY_006",
+  "id": 1452,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Marcos 10:14: «Viéndolo Jesús, se indignó, y les dijo: Dejad a los ____ venir a mí, y no se lo impidáis; porque de los tales es el reino de Dios.»",
+      "spoken": "Completa literalmente Marcos capítulo 10, versículo 14: «Viéndolo Jesús, se indignó, y les dijo: Dejad a los ____ venir a mí, y no se lo impidáis; porque de los tales es el reino de Dios.»",
+      "file": "prompt-b429b9ecabf50cf7.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

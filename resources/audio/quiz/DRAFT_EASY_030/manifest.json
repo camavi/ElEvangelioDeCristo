@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_EASY_030",
+  "id": 1230,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "Jesús enseñó a perdonar a los demás.",
+      "spoken": "Jesús enseñó a perdonar a los demás.",
+      "file": "prompt-3fa200c6c3217fb7.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

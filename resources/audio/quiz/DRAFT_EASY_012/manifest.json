@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_EASY_012",
+  "id": 1212,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué discípulo caminó sobre el agua hacia Jesús?",
+      "spoken": "¿Qué discípulo caminó sobre el agua hacia Jesús?",
+      "file": "prompt-a066b7d511aa5bcd.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_ULTRA_011",
+  "id": 1313,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Cómo se llamaba el hijo de Jonatán al que David mostró bondad?",
+      "spoken": "¿Cómo se llamaba el hijo de Jonatán al que David mostró bondad?",
+      "file": "prompt-baa2bf1f391708fe.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

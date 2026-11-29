@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ODD_EASY_007",
+  "id": 1589,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué detalle NO pertenece a la preparación de la multitud para comer en Marcos 6:38-40?",
+      "spoken": "¿Qué detalle NO pertenece a la preparación de la multitud para comer en Marcos capítulo 6, versículo 38-40?",
+      "file": "prompt-1a0a509395682f7c.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

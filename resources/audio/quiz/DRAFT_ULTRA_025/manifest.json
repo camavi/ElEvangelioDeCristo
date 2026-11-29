@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_ULTRA_025",
+  "id": 1327,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "En Éxodo 2, Moisés aceptó vivir con el padre de Séfora, quien se la dio por esposa.",
+      "spoken": "En Éxodo 2, Moisés aceptó vivir con el padre de Séfora, quien se la dio por esposa.",
+      "file": "prompt-7a62f40babe4b3ad.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

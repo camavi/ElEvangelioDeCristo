@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MULTI_EASY_004",
+  "id": 1654,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué fenómenos golpean ambas casas en la comparación de Mateo 7:24-27?",
+      "spoken": "¿Qué fenómenos golpean ambas casas en la comparación de Mateo capítulo 7, versículo 24-27?",
+      "file": "prompt-ca46797b51a2a7c8.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

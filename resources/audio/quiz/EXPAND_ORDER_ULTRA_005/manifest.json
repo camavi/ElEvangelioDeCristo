@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ORDER_ULTRA_005",
+  "id": 1511,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Ordena la reforma del culto emprendida por Ezequías en 2 Crónicas 29.",
+      "spoken": "Ordena la reforma del culto emprendida por Ezequías en 2 Crónicas 29.",
+      "file": "prompt-5a13f9ccc3c4c080.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

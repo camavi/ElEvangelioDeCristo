@@ -1,0 +1,15 @@
+{
+  "ref": "DETAIL_HARD_002",
+  "id": 1338,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué especie de fruto identifica expresamente Génesis 3:2-6 como el que comieron la mujer y su marido?",
+      "spoken": "¿Qué especie de fruto identifica expresamente Génesis capítulo 3, versículo 2-6 como el que comieron la mujer y su marido?",
+      "file": "prompt-5ac4a462619280ce.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

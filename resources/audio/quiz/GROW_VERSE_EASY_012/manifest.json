@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_VERSE_EASY_012",
+  "id": 1745,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Juan 15:16: «No me elegisteis vosotros a mí, sino que yo os elegí a vosotros, y os he puesto para que vayáis y llevéis fruto, y vuestro fruto permanezca; para que todo lo que pidiereis al Padre en mi ____, él os lo dé.»",
+      "spoken": "Completa literalmente Juan capítulo 15, versículo 16: «No me elegisteis vosotros a mí, sino que yo os elegí a vosotros, y os he puesto para que vayáis y llevéis fruto, y vuestro fruto permanezca; para que todo lo que pidiereis al Padre en mi ____, él os lo dé.»",
+      "file": "prompt-83557ee76e1b7443.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ORDER_ULTRA_001",
+  "id": 1507,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Ordena la preparación de Jacob para encontrarse con Esaú en Génesis 32.",
+      "spoken": "Ordena la preparación de Jacob para encontrarse con Esaú en Génesis 32.",
+      "file": "prompt-d4d6402601380612.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

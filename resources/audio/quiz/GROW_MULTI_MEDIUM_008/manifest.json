@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_MULTI_MEDIUM_008",
+  "id": 1771,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Selecciona todos los fragmentos que aparecen literalmente en los versículos citados de 1 Pedro 3:12; 3:14; 3:20.",
+      "spoken": "Selecciona todos los fragmentos que aparecen literalmente en los versículos citados de 1 Pedro capítulo 3, versículo 12; capítulo 3, versículo 14; capítulo 3, versículo 20.",
+      "file": "prompt-487a67756e1dcc91.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

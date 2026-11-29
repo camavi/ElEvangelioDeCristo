@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MULTI_HARD_008",
+  "id": 1676,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué dice Pablo de Onésimo en Filemón 1:10-13?",
+      "spoken": "¿Qué dice Pablo de Onésimo en Filemón capítulo 1, versículo 10-13?",
+      "file": "prompt-b95d52dd5c0eaa4a.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

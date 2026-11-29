@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_SPEAKER_HARD_008",
+  "id": 1540,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién dijo «Qué hacéis llorando y quebrantándome el corazón», cuando le rogaban que no subiera a Jerusalén?",
+      "spoken": "¿Quién dijo «Qué hacéis llorando y quebrantándome el corazón», cuando le rogaban que no subiera a Jerusalén?",
+      "file": "prompt-7c78c3b7b2f9eba6.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

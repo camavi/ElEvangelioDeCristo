@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHERE_MEDIUM_004",
+  "id": 1561,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "En la oración de Josué, ¿sobre qué lugar se ordena detenerse a la luna?",
+      "spoken": "En la oración de Josué, ¿sobre qué lugar se ordena detenerse a la luna?",
+      "file": "prompt-2b183cdc66b5d9eb.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

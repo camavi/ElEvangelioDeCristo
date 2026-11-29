@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_VERSE_EASY_005",
+  "id": 1451,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Mateo 11:28: «Venid a mí todos los que estáis trabajados y ____, y yo os haré descansar.»",
+      "spoken": "Completa literalmente Mateo capítulo 11, versículo 28: «Venid a mí todos los que estáis trabajados y ____, y yo os haré descansar.»",
+      "file": "prompt-896bf47149142905.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

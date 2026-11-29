@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_HARD_002",
+  "id": 1270,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿De qué ciudad salió Abram junto con su familia según Génesis 11?",
+      "spoken": "¿De qué ciudad salió Abram junto con su familia según Génesis 11?",
+      "file": "prompt-e04c18ae31b627af.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

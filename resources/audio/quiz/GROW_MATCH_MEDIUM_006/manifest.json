@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_MATCH_MEDIUM_006",
+  "id": 1799,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "Relaciona cada comienzo con su continuación literal en estos versículos de 1 Corintios 12:8; 12:17; 15:27; 15:29.",
+      "spoken": "Relaciona cada comienzo con su continuación literal en estos versículos de 1 Corintios capítulo 12, versículo 8; capítulo 12, versículo 17; capítulo 15, versículo 27; capítulo 15, versículo 29.",
+      "file": "prompt-43e8eb58d39027c7.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

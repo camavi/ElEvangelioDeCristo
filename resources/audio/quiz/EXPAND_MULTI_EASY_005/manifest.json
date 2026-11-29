@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MULTI_EASY_005",
+  "id": 1655,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué acciones hicieron los hombres que llevaron al paralítico a Jesús en Marcos 2:3-4?",
+      "spoken": "¿Qué acciones hicieron los hombres que llevaron al paralítico a Jesús en Marcos capítulo 2, versículo 3-4?",
+      "file": "prompt-609a9118e19b86a6.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

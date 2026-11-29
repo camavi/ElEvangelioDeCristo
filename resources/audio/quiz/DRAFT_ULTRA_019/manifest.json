@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_ULTRA_019",
+  "id": 1321,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué profeta dijo que trabajaba con ganado y recogía frutos de sicómoro?",
+      "spoken": "¿Qué profeta dijo que trabajaba con ganado y recogía frutos de sicómoro?",
+      "file": "prompt-aa0b6f943dbec7eb.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

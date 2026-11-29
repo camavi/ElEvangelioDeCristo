@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ODD_MEDIUM_008",
+  "id": 1599,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué afirmación NO corresponde a Timoteo en Hechos 16:1-3?",
+      "spoken": "¿Qué afirmación NO corresponde a Timoteo en Hechos capítulo 16, versículo 1-3?",
+      "file": "prompt-fda4199de4887ae1.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

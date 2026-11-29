@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_VERSE_EASY_007",
+  "id": 1740,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Juan 15:13: «Nadie tiene mayor amor que éste, que uno ponga su vida por sus ____.»",
+      "spoken": "Completa literalmente Juan capítulo 15, versículo 13: «Nadie tiene mayor amor que éste, que uno ponga su vida por sus ____.»",
+      "file": "prompt-37053ba242d6bc22.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

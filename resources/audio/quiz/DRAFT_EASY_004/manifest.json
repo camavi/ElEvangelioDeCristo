@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_EASY_004",
+  "id": 1204,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué señal puso Dios en las nubes después del diluvio?",
+      "spoken": "¿Qué señal puso Dios en las nubes después del diluvio?",
+      "file": "prompt-488c1f083c25b23d.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

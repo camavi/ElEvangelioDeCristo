@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHERE_MEDIUM_009",
+  "id": 1566,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Dónde estaban Pablo y Silas cantando himnos cuando ocurrió el terremoto?",
+      "spoken": "¿Dónde estaban Pablo y Silas cantando himnos cuando ocurrió el terremoto?",
+      "file": "prompt-c940c611ef2d87a9.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

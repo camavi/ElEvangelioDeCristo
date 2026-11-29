@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_SPEAKER_HARD_001",
+  "id": 1533,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién dijo «he derramado mi alma delante de Jehová», al responder a la sospecha de Elí?",
+      "spoken": "¿Quién dijo «he derramado mi alma delante de Jehová», al responder a la sospecha de Elí?",
+      "file": "prompt-1d9175dc72527fe3.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

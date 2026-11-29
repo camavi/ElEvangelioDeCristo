@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_ODD_EASY_008",
+  "id": 1711,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Cuál de estos fragmentos NO aparece literalmente en los versículos citados de Marcos 10:8; 10:22; 10:35?",
+      "spoken": "¿Cuál de estos fragmentos NO aparece literalmente en los versículos citados de Marcos capítulo 10, versículo 8; capítulo 10, versículo 22; capítulo 10, versículo 35?",
+      "file": "prompt-633dbe5c537f913a.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

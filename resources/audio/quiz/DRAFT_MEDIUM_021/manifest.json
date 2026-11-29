@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_MEDIUM_021",
+  "id": 1255,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué discípulo quiso ver las heridas de Jesús antes de creer?",
+      "spoken": "¿Qué discípulo quiso ver las heridas de Jesús antes de creer?",
+      "file": "prompt-7526cc1940a7e2c8.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

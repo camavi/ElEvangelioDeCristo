@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MULTI_ULTRA_008",
+  "id": 1684,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué elementos acompañaban al candelero de oro en la visión de Zacarías 4:2-3?",
+      "spoken": "¿Qué elementos acompañaban al candelero de oro en la visión de Zacarías capítulo 4, versículo 2-3?",
+      "file": "prompt-91317a934d364c8b.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

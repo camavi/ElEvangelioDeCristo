@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_VERSE_MEDIUM_003",
+  "id": 1458,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Josué 1:9: «Mira que te mando que te esfuerces y seas valiente; no ____ ni desmayes, porque Jehová tu Dios estará contigo en dondequiera que vayas.»",
+      "spoken": "Completa literalmente Josué capítulo 1, versículo 9: «Mira que te mando que te esfuerces y seas valiente; no ____ ni desmayes, porque Jehová tu Dios estará contigo en dondequiera que vayas.»",
+      "file": "prompt-cac5276a538b2b0a.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_MEDIUM_014",
+  "id": 1248,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién interpretó los sueños del faraón?",
+      "spoken": "¿Quién interpretó los sueños del faraón?",
+      "file": "prompt-9862a575153473bb.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

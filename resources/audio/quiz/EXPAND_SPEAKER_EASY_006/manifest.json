@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_SPEAKER_EASY_006",
+  "id": 1520,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién dijo «Mirad las aves del cielo», al enseñar a no afanarse por la vida?",
+      "spoken": "¿Quién dijo «Mirad las aves del cielo», al enseñar a no afanarse por la vida?",
+      "file": "prompt-4815999da61f2f87.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

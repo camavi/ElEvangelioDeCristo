@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_SPEAKER_MEDIUM_006",
+  "id": 1529,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién dijo «Hasta cuándo claudicaréis vosotros entre dos pensamientos», ante el pueblo reunido en el Carmelo?",
+      "spoken": "¿Quién dijo «Hasta cuándo claudicaréis vosotros entre dos pensamientos», ante el pueblo reunido en el Carmelo?",
+      "file": "prompt-8a64c5a262b3aac5.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

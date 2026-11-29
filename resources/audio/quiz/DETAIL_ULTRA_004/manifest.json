@@ -1,0 +1,15 @@
+{
+  "ref": "DETAIL_ULTRA_004",
+  "id": 1346,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Antes de que Priscila y Aquila lo instruyeran más exactamente, ¿qué bautismo conocía Apolos según Hechos 18:25?",
+      "spoken": "Antes de que Priscila y Aquila lo instruyeran más exactamente, ¿qué bautismo conocía Apolos según Hechos capítulo 18, versículo 25?",
+      "file": "prompt-b8f580a297c38fd6.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

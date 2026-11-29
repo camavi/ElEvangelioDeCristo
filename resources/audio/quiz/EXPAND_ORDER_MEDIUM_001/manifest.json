@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ORDER_MEDIUM_001",
+  "id": 1490,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Ordena lo que hace el criado de Abraham junto al pozo antes de conocer a Rebeca.",
+      "spoken": "Ordena lo que hace el criado de Abraham junto al pozo antes de conocer a Rebeca.",
+      "file": "prompt-5dd93ecdecc6cd74.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

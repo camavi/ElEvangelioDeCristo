@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_HARD_028",
+  "id": 1296,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "Débora se negó a acompañar a Barac.",
+      "spoken": "Débora se negó a acompañar a Barac.",
+      "file": "prompt-c7c8d4516be06056.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

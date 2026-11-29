@@ -1,0 +1,15 @@
+{
+  "ref": "FINAL_VERSE_ULTRA_040",
+  "id": 3123,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Apocalipsis 3:7: «Escribe al ángel de la iglesia en Filadelfia: Esto dice el Santo, el ____, el que tiene la llave de David, el que abre y ninguno cierra, y cierra y ninguno abre:»",
+      "spoken": "Completa literalmente Apocalipsis capítulo 3, versículo 7: «Escribe al ángel de la iglesia en Filadelfia: Esto dice el Santo, el ____, el que tiene la llave de David, el que abre y ninguno cierra, y cierra y ninguno abre:»",
+      "file": "prompt-2182a6b6172b96a3.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

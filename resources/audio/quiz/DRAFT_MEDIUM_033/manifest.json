@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_MEDIUM_033",
+  "id": 1267,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "El carcelero de Filipos preguntó qué debía hacer para ser salvo.",
+      "spoken": "El carcelero de Filipos preguntó qué debía hacer para ser salvo.",
+      "file": "prompt-8c6116610a423fdc.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

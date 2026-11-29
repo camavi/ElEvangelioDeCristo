@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MATCH_HARD_005",
+  "id": 1639,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Relaciona cada imagen de Isaías 40 con la enseñanza que la acompaña.",
+      "spoken": "Relaciona cada imagen de Isaías 40 con la enseñanza que la acompaña.",
+      "file": "prompt-8d71ecdf189b4103.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

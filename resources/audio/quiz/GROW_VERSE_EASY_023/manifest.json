@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_VERSE_EASY_023",
+  "id": 1756,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Lucas 12:14: «Mas él le dijo: ____, ¿quién me ha puesto sobre vosotros como juez o partidor?»",
+      "spoken": "Completa literalmente Lucas capítulo 12, versículo 14: «Mas él le dijo: ____, ¿quién me ha puesto sobre vosotros como juez o partidor?»",
+      "file": "prompt-b76a52891b2c1c5e.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MATCH_HARD_001",
+  "id": 1635,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Relaciona cada altar o señal levantada por Jacob con el lugar o detalle del pasaje.",
+      "spoken": "Relaciona cada altar o señal levantada por Jacob con el lugar o detalle del pasaje.",
+      "file": "prompt-71a9167c6dceacf2.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHERE_MEDIUM_001",
+  "id": 1558,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Dónde fue sepultada Débora, la nodriza de Rebeca?",
+      "spoken": "¿Dónde fue sepultada Débora, la nodriza de Rebeca?",
+      "file": "prompt-4976f9c037e35b07.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

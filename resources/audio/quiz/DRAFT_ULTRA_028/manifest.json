@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_ULTRA_028",
+  "id": 1330,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "Samuel puso por nombre Eben-ezer a una piedra tras la victoria sobre los filisteos.",
+      "spoken": "Samuel puso por nombre Eben-ezer a una piedra tras la victoria sobre los filisteos.",
+      "file": "prompt-11c345f10336aeb1.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

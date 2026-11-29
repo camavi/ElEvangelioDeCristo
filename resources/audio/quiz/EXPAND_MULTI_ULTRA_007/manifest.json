@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MULTI_ULTRA_007",
+  "id": 1683,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Selecciona las medidas del agua descritas antes de convertirse en un río que no se podía vadear, según Ezequiel 47:3-5.",
+      "spoken": "Selecciona las medidas del agua descritas antes de convertirse en un río que no se podía vadear, según Ezequiel capítulo 47, versículo 3-5.",
+      "file": "prompt-4b2a11a1724136b3.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

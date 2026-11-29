@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_VERSE_MEDIUM_016",
+  "id": 1824,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Proverbios 18:21: «La muerte y la vida están en poder de la lengua,Y el que la ama comerá de sus ____.»",
+      "spoken": "Completa literalmente Proverbios capítulo 18, versículo 21: «La muerte y la vida están en poder de la lengua,Y el que la ama comerá de sus ____.»",
+      "file": "prompt-a3ef1ec60199b293.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

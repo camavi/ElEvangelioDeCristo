@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_MEDIUM_001",
+  "id": 1235,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién era el padre de Isaac?",
+      "spoken": "¿Quién era el padre de Isaac?",
+      "file": "prompt-51757e86be517a50.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

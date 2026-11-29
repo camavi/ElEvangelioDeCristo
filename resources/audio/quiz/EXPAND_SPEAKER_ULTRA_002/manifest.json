@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_SPEAKER_ULTRA_002",
+  "id": 1542,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién dijo «No os hablé yo y dije: No pequéis contra el joven», cuando los hermanos recordaron lo que hicieron a José?",
+      "spoken": "¿Quién dijo «No os hablé yo y dije: No pequéis contra el joven», cuando los hermanos recordaron lo que hicieron a José?",
+      "file": "prompt-43a79ec203247f34.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

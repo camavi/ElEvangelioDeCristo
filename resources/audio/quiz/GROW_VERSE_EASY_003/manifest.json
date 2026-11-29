@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_VERSE_EASY_003",
+  "id": 1736,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Salmos 100:3: «Reconoced que Jehová es Dios;Él nos hizo, y no nosotros a nosotros mismos;Pueblo suyo somos, y ____ de su prado.»",
+      "spoken": "Completa literalmente Salmos capítulo 100, versículo 3: «Reconoced que Jehová es Dios;Él nos hizo, y no nosotros a nosotros mismos;Pueblo suyo somos, y ____ de su prado.»",
+      "file": "prompt-7df44ed26d00ac17.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

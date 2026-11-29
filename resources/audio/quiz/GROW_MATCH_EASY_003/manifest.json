@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_MATCH_EASY_003",
+  "id": 1721,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "Relaciona cada comienzo con su continuación literal en estos versículos de Juan 6:24; 6:45; 6:46; 15:6.",
+      "spoken": "Relaciona cada comienzo con su continuación literal en estos versículos de Juan capítulo 6, versículo 24; capítulo 6, versículo 45; capítulo 6, versículo 46; capítulo 15, versículo 6.",
+      "file": "prompt-66e3d1887f084e34.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

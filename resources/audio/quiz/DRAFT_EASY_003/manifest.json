@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_EASY_003",
+  "id": 1203,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién construyó un arca antes del diluvio?",
+      "spoken": "¿Quién construyó un arca antes del diluvio?",
+      "file": "prompt-ff87cdafdcb479c5.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

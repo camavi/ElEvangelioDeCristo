@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_MEDIUM_009",
+  "id": 1243,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién fue el primer rey de Israel?",
+      "spoken": "¿Quién fue el primer rey de Israel?",
+      "file": "prompt-d36e0d60d10a5936.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

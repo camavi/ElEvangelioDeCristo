@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ORDER_MEDIUM_008",
+  "id": 1497,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Ordena el encuentro de Natanael con Jesús.",
+      "spoken": "Ordena el encuentro de Natanael con Jesús.",
+      "file": "prompt-865bbe1f3d2c4f9a.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

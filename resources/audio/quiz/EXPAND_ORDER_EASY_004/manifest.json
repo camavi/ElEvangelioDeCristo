@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ORDER_EASY_004",
+  "id": 1484,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Ordena las primeras acciones de Gedeón en el ataque nocturno con los trescientos.",
+      "spoken": "Ordena las primeras acciones de Gedeón en el ataque nocturno con los trescientos.",
+      "file": "prompt-3a9a3da1bf336a78.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

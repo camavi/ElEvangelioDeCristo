@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_VERSE_ULTRA_007",
+  "id": 1479,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Sofonías 3:17: «Jehová está en medio de ti, poderoso, él salvará; se gozará sobre ti con alegría, callará de ____, se regocijará sobre ti con cánticos.»",
+      "spoken": "Completa literalmente Sofonías capítulo 3, versículo 17: «Jehová está en medio de ti, poderoso, él salvará; se gozará sobre ti con alegría, callará de ____, se regocijará sobre ti con cánticos.»",
+      "file": "prompt-91f10724563a3fc9.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

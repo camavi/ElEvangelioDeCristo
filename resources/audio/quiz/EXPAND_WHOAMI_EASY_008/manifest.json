@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHOAMI_EASY_008",
+  "id": 1420,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién soy? Mi padre se llamaba Timeo.",
+      "spoken": "¿Quién soy? Mi padre se llamaba Timeo.",
+      "file": "prompt-32ee27cba5ba1ffb.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

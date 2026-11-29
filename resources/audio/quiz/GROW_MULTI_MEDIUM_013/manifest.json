@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_MULTI_MEDIUM_013",
+  "id": 1776,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "Selecciona todos los fragmentos que aparecen literalmente en los versículos citados de Filipenses 2:17; 2:26.",
+      "spoken": "Selecciona todos los fragmentos que aparecen literalmente en los versículos citados de Filipenses capítulo 2, versículo 17; capítulo 2, versículo 26.",
+      "file": "prompt-4c1d7df3b88379a0.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

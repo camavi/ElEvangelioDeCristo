@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MATCH_MEDIUM_006",
+  "id": 1631,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Relaciona cada personaje con un rasgo de la casa de Salomón en 1 Reyes 4.",
+      "spoken": "Relaciona cada personaje con un rasgo de la casa de Salomón en 1 Reyes 4.",
+      "file": "prompt-2bfe3eb4212281f3.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_ODD_MEDIUM_014",
+  "id": 1792,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Cuál de estos fragmentos NO aparece literalmente en los versículos citados de Efesios 5:8; 5:29; 5:33?",
+      "spoken": "¿Cuál de estos fragmentos NO aparece literalmente en los versículos citados de Efesios capítulo 5, versículo 8; capítulo 5, versículo 29; capítulo 5, versículo 33?",
+      "file": "prompt-d9e8f8a2a63dfa95.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ODD_MEDIUM_002",
+  "id": 1593,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué pueblo NO figura en la lista de habitantes de la tierra en Éxodo 3:8?",
+      "spoken": "¿Qué pueblo NO figura en la lista de habitantes de la tierra en Éxodo capítulo 3, versículo 8?",
+      "file": "prompt-4ced7fc458f9498a.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

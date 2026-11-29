@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_VERSE_MEDIUM_013",
+  "id": 1821,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente 1 Pedro 1:20: «ya destinado desde antes de la fundación del mundo, pero manifestado en los postreros ____ por amor de vosotros,»",
+      "spoken": "Completa literalmente 1 Pedro capítulo 1, versículo 20: «ya destinado desde antes de la fundación del mundo, pero manifestado en los postreros ____ por amor de vosotros,»",
+      "file": "prompt-f24f70ae197a367a.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

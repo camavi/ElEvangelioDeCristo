@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_HARD_012",
+  "id": 1280,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién era copero del rey antes de reconstruir las murallas de Jerusalén?",
+      "spoken": "¿Quién era copero del rey antes de reconstruir las murallas de Jerusalén?",
+      "file": "prompt-1454cbf072f46826.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

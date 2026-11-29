@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_MEDIUM_007",
+  "id": 1241,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Con quién se casó Rut en Belén?",
+      "spoken": "¿Con quién se casó Rut en Belén?",
+      "file": "prompt-b835bcc85b592c0d.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

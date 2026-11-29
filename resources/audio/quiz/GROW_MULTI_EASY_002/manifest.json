@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_MULTI_EASY_002",
+  "id": 1690,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Selecciona todos los fragmentos que aparecen literalmente en los versículos citados de Salmos 8:1; 8:4; 8:8.",
+      "spoken": "Selecciona todos los fragmentos que aparecen literalmente en los versículos citados de Salmos capítulo 8, versículo 1; capítulo 8, versículo 4; capítulo 8, versículo 8.",
+      "file": "prompt-386180c3ab36a630.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

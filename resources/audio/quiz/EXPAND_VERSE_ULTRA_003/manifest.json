@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_VERSE_ULTRA_003",
+  "id": 1475,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Joel 2:13: «Rasgad vuestro ____, y no vuestros vestidos, y convertíos a Jehová vuestro Dios; porque misericordioso es y clemente, tardo para la ira y grande en misericordia, y que se duele del castigo.»",
+      "spoken": "Completa literalmente Joel capítulo 2, versículo 13: «Rasgad vuestro ____, y no vuestros vestidos, y convertíos a Jehová vuestro Dios; porque misericordioso es y clemente, tardo para la ira y grande en misericordia, y que se duele del castigo.»",
+      "file": "prompt-68f73eae2181e2d1.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

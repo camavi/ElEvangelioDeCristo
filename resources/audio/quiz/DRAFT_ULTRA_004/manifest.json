@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_ULTRA_004",
+  "id": 1306,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué dos hombres profetizaron en el campamento mientras los otros ancianos estaban alrededor del tabernáculo?",
+      "spoken": "¿Qué dos hombres profetizaron en el campamento mientras los otros ancianos estaban alrededor del tabernáculo?",
+      "file": "prompt-059206ad4a7ff29a.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

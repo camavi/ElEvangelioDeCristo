@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MULTI_HARD_007",
+  "id": 1675,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué comportamientos recomienda Tito 3:1-2?",
+      "spoken": "¿Qué comportamientos recomienda Tito capítulo 3, versículo 1-2?",
+      "file": "prompt-9c01706693fd73b0.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

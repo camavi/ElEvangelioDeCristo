@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ORDER_HARD_005",
+  "id": 1503,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Ordena el relato del aceite de la viuda que acudió a Eliseo.",
+      "spoken": "Ordena el relato del aceite de la viuda que acudió a Eliseo.",
+      "file": "prompt-19adbd1dc40996ea.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

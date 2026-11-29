@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_VERSE_MEDIUM_009",
+  "id": 1817,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Gálatas 6:7: «No os engañéis; Dios no puede ser burlado: pues todo lo que el ____ sembrare, eso también segará.»",
+      "spoken": "Completa literalmente Gálatas capítulo 6, versículo 7: «No os engañéis; Dios no puede ser burlado: pues todo lo que el ____ sembrare, eso también segará.»",
+      "file": "prompt-ac0fb3c1df86311a.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "DETAIL_ULTRA_005",
+  "id": 1347,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién disputó con el diablo sobre el cuerpo de Moisés y dijo que el Señor lo reprendiera?",
+      "spoken": "¿Quién disputó con el diablo sobre el cuerpo de Moisés y dijo que el Señor lo reprendiera?",
+      "file": "prompt-6779827ecad78a31.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

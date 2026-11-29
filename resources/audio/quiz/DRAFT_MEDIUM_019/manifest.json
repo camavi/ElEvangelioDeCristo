@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_MEDIUM_019",
+  "id": 1253,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué hombre ayudó a llevar la cruz de Jesús?",
+      "spoken": "¿Qué hombre ayudó a llevar la cruz de Jesús?",
+      "file": "prompt-cf97668c544be3bd.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

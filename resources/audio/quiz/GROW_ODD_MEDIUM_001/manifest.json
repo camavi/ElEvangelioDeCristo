@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_ODD_MEDIUM_001",
+  "id": 1779,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "¿Cuál de estos fragmentos NO aparece literalmente en los versículos citados de Gálatas 6:2; 6:14; 6:15?",
+      "spoken": "¿Cuál de estos fragmentos NO aparece literalmente en los versículos citados de Gálatas capítulo 6, versículo 2; capítulo 6, versículo 14; capítulo 6, versículo 15?",
+      "file": "prompt-9542da86241eeae0.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_HARD_013",
+  "id": 1281,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué profeta vio un valle lleno de huesos secos?",
+      "spoken": "¿Qué profeta vio un valle lleno de huesos secos?",
+      "file": "prompt-8036135f7457c009.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

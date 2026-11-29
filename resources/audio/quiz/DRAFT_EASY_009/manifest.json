@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_EASY_009",
+  "id": 1209,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Cuántos apóstoles escogió Jesús?",
+      "spoken": "¿Cuántos apóstoles escogió Jesús?",
+      "file": "prompt-33e7252992e6e56e.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

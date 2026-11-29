@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_SPEAKER_MEDIUM_004",
+  "id": 1527,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién dijo «yo el menor en la casa de mi padre», al preguntar cómo salvaría a Israel?",
+      "spoken": "¿Quién dijo «yo el menor en la casa de mi padre», al preguntar cómo salvaría a Israel?",
+      "file": "prompt-be9d01e90e98f36b.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

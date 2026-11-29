@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHERE_ULTRA_006",
+  "id": 1580,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿En qué puerto, junto a Elot y en la tierra de Edom, construyó Salomón una flota?",
+      "spoken": "¿En qué puerto, junto a Elot y en la tierra de Edom, construyó Salomón una flota?",
+      "file": "prompt-f97de51321ba37b0.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

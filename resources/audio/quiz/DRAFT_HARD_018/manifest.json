@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_HARD_018",
+  "id": 1286,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿De qué aldea eran Marta, María y Lázaro?",
+      "spoken": "¿De qué aldea eran Marta, María y Lázaro?",
+      "file": "prompt-3902238f75ba4be1.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

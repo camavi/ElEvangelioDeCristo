@@ -1,0 +1,15 @@
+{
+  "ref": "DETAIL_HARD_003",
+  "id": 1339,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "En Jonás 1:17, ¿cómo se describe al animal que tragó a Jonás?",
+      "spoken": "En Jonás capítulo 1, versículo 17, ¿cómo se describe al animal que tragó a Jonás?",
+      "file": "prompt-4e7d907f261d6b9c.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHERE_ULTRA_005",
+  "id": 1579,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Junto a qué lugar esperaban Jonatán y Ahimaas antes de que una criada les llevara información?",
+      "spoken": "¿Junto a qué lugar esperaban Jonatán y Ahimaas antes de que una criada les llevara información?",
+      "file": "prompt-4c4dc7624dba071f.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

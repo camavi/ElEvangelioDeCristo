@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_VERSE_EASY_014",
+  "id": 1747,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Marcos 10:34: «y le escarnecerán, le azotarán, y escupirán en él, y le matarán; mas al tercer ____ resucitará.»",
+      "spoken": "Completa literalmente Marcos capítulo 10, versículo 34: «y le escarnecerán, le azotarán, y escupirán en él, y le matarán; mas al tercer ____ resucitará.»",
+      "file": "prompt-d65f23881e24f5e9.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_SPEAKER_MEDIUM_009",
+  "id": 1532,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién dijo «Señor, si hubieses estado aquí, mi hermano no habría muerto», en Juan 11:21, al salir al encuentro de Jesús?",
+      "spoken": "¿Quién dijo «Señor, si hubieses estado aquí, mi hermano no habría muerto», en Juan capítulo 11, versículo 21, al salir al encuentro de Jesús?",
+      "file": "prompt-d53935ed3dd9a104.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

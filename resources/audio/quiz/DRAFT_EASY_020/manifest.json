@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_EASY_020",
+  "id": 1220,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué hizo Jesús con el agua en las bodas de Caná?",
+      "spoken": "¿Qué hizo Jesús con el agua en las bodas de Caná?",
+      "file": "prompt-9d6c95641cb3ab86.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

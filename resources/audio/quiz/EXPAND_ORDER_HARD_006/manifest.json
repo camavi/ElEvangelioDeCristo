@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ORDER_HARD_006",
+  "id": 1504,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Ordena el desenlace de la honra pública de Mardoqueo en Ester 6.",
+      "spoken": "Ordena el desenlace de la honra pública de Mardoqueo en Ester 6.",
+      "file": "prompt-1f7f896394d1d73a.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

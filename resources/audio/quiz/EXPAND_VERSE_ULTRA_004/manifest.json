@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_VERSE_ULTRA_004",
+  "id": 1476,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Amós 5:24: «Pero corra el ____ como las aguas, y la justicia como impetuoso arroyo.»",
+      "spoken": "Completa literalmente Amós capítulo 5, versículo 24: «Pero corra el ____ como las aguas, y la justicia como impetuoso arroyo.»",
+      "file": "prompt-6e4be11448d38146.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

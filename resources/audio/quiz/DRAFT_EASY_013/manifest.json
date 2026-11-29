@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_EASY_013",
+  "id": 1213,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién derrotó a Goliat?",
+      "spoken": "¿Quién derrotó a Goliat?",
+      "file": "prompt-7ca2c0e912ea4a6e.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

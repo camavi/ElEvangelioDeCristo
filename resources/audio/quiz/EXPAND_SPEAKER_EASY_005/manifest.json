@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_SPEAKER_EASY_005",
+  "id": 1519,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién dijo «Tu pueblo será mi pueblo, y tu Dios mi Dios», al negarse a abandonar a su suegra?",
+      "spoken": "¿Quién dijo «Tu pueblo será mi pueblo, y tu Dios mi Dios», al negarse a abandonar a su suegra?",
+      "file": "prompt-209687e07fce4447.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

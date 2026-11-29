@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_ODD_EASY_010",
+  "id": 1713,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "¿Cuál de estos fragmentos NO aparece literalmente en los versículos citados de Juan 10:17; 10:27; 10:33?",
+      "spoken": "¿Cuál de estos fragmentos NO aparece literalmente en los versículos citados de Juan capítulo 10, versículo 17; capítulo 10, versículo 27; capítulo 10, versículo 33?",
+      "file": "prompt-92cf7d2fc048ebeb.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

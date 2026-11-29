@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_MULTI_MEDIUM_015",
+  "id": 1778,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Selecciona todos los fragmentos que aparecen literalmente en los versículos citados de Proverbios 8:10; 8:14.",
+      "spoken": "Selecciona todos los fragmentos que aparecen literalmente en los versículos citados de Proverbios capítulo 8, versículo 10; capítulo 8, versículo 14.",
+      "file": "prompt-64d29e871f2446c4.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

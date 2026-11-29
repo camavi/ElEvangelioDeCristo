@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_MATCH_MEDIUM_004",
+  "id": 1797,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Relaciona cada comienzo con su continuación literal en estos versículos de 1 Corintios 1:19; 1:20; 15:25; 15:50.",
+      "spoken": "Relaciona cada comienzo con su continuación literal en estos versículos de 1 Corintios capítulo 1, versículo 19; capítulo 1, versículo 20; capítulo 15, versículo 25; capítulo 15, versículo 50.",
+      "file": "prompt-3fad3f4ee0978c4a.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

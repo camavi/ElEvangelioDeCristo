@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_MEDIUM_020",
+  "id": 1254,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién pidió a Pilato el cuerpo de Jesús para sepultarlo?",
+      "spoken": "¿Quién pidió a Pilato el cuerpo de Jesús para sepultarlo?",
+      "file": "prompt-ce16160da2406294.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

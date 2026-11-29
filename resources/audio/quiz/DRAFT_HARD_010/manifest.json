@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_HARD_010",
+  "id": 1278,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué sacerdote encontró el libro de la ley durante el reinado de Josías?",
+      "spoken": "¿Qué sacerdote encontró el libro de la ley durante el reinado de Josías?",
+      "file": "prompt-b58cff78ee8c9630.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

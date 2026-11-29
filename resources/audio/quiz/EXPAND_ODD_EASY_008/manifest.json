@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ODD_EASY_008",
+  "id": 1590,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué elemento NO se menciona entre los cuidados del samaritano en Lucas 10:33-34?",
+      "spoken": "¿Qué elemento NO se menciona entre los cuidados del samaritano en Lucas capítulo 10, versículo 33-34?",
+      "file": "prompt-92a2b40d57f1a4ea.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

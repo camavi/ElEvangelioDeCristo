@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHOAMI_MEDIUM_003",
+  "id": 1424,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién soy? Mi esposo se llamaba Lapidot.",
+      "spoken": "¿Quién soy? Mi esposo se llamaba Lapidot.",
+      "file": "prompt-397037d27e8574aa.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

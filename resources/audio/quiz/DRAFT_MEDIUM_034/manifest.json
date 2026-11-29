@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_MEDIUM_034",
+  "id": 1268,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "Santiago dice que la lengua no puede causar grandes daños.",
+      "spoken": "Santiago dice que la lengua no puede causar grandes daños.",
+      "file": "prompt-5d960956bdf9a9d1.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

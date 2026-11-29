@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_VERSE_ULTRA_006",
+  "id": 1478,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Habacuc 2:4: «He aquí que aquel cuya alma no es recta, se enorgullece; mas el justo por su ____ vivirá.»",
+      "spoken": "Completa literalmente Habacuc capítulo 2, versículo 4: «He aquí que aquel cuya alma no es recta, se enorgullece; mas el justo por su ____ vivirá.»",
+      "file": "prompt-7d8f7dd894d09d84.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

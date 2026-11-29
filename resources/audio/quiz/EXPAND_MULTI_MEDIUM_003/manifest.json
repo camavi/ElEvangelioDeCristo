@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MULTI_MEDIUM_003",
+  "id": 1662,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Selecciona los detalles del sustento recibido por Elías antes de llegar a Horeb.",
+      "spoken": "Selecciona los detalles del sustento recibido por Elías antes de llegar a Horeb.",
+      "file": "prompt-65465d084c485669.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

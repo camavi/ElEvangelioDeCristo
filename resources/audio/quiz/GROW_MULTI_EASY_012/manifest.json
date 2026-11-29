@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_MULTI_EASY_012",
+  "id": 1700,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Selecciona todos los fragmentos que aparecen literalmente en los versículos citados de Mateo 5:23; 5:36; 5:45.",
+      "spoken": "Selecciona todos los fragmentos que aparecen literalmente en los versículos citados de Mateo capítulo 5, versículo 23; capítulo 5, versículo 36; capítulo 5, versículo 45.",
+      "file": "prompt-ccfc6bcf15afecdd.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

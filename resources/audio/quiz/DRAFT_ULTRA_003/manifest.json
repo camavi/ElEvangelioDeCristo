@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_ULTRA_003",
+  "id": 1305,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Cómo se llamaba la hija de Faraón con la que se casó Mered?",
+      "spoken": "¿Cómo se llamaba la hija de Faraón con la que se casó Mered?",
+      "file": "prompt-f504d8c39fe30251.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

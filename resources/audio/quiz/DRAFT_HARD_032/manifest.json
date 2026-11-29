@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_HARD_032",
+  "id": 1300,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "Priscila y Aquila trabajaban haciendo tiendas, como Pablo.",
+      "spoken": "Priscila y Aquila trabajaban haciendo tiendas, como Pablo.",
+      "file": "prompt-d6d5ef91a70f5fb8.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

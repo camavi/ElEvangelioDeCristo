@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_HARD_005",
+  "id": 1273,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué artesano, hijo de Uri, fue llamado por nombre para trabajar en el tabernáculo?",
+      "spoken": "¿Qué artesano, hijo de Uri, fue llamado por nombre para trabajar en el tabernáculo?",
+      "file": "prompt-dc638b526084425b.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

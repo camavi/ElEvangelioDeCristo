@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ODD_HARD_007",
+  "id": 1607,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué persona NO es nombrada en los saludos de Colosenses 4:10-14?",
+      "spoken": "¿Qué persona NO es nombrada en los saludos de Colosenses capítulo 4, versículo 10-14?",
+      "file": "prompt-0789c4680587d450.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

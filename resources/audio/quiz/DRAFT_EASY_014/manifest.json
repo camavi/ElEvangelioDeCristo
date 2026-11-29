@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_EASY_014",
+  "id": 1214,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué usó David para lanzar la piedra contra Goliat?",
+      "spoken": "¿Qué usó David para lanzar la piedra contra Goliat?",
+      "file": "prompt-f79c4bcc6bf89fca.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

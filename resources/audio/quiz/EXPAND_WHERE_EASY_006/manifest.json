@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHERE_EASY_006",
+  "id": 1554,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Después de despedir a la multitud alimentada, ¿adónde subió Jesús para orar a solas?",
+      "spoken": "Después de despedir a la multitud alimentada, ¿adónde subió Jesús para orar a solas?",
+      "file": "prompt-e1261fc1ab323671.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

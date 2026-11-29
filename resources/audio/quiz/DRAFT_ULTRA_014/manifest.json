@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_ULTRA_014",
+  "id": 1316,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién escondió a cien profetas en dos cuevas durante la persecución de Jezabel?",
+      "spoken": "¿Quién escondió a cien profetas en dos cuevas durante la persecución de Jezabel?",
+      "file": "prompt-948d5a0047c37357.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ODD_EASY_004",
+  "id": 1586,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Cuál NO figura entre los terrenos de la parábola del sembrador en Mateo 13:3-8?",
+      "spoken": "¿Cuál NO figura entre los terrenos de la parábola del sembrador en Mateo capítulo 13, versículo 3-8?",
+      "file": "prompt-9f55c850a624a7c0.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

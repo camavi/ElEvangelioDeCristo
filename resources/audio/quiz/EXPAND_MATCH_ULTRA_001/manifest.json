@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MATCH_ULTRA_001",
+  "id": 1643,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Relaciona cada rey de la coalición de Génesis 14:1 con el territorio que gobernaba.",
+      "spoken": "Relaciona cada rey de la coalición de Génesis capítulo 14, versículo 1 con el territorio que gobernaba.",
+      "file": "prompt-53034756cc0bb5c5.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

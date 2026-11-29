@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_VERSE_EASY_020",
+  "id": 1753,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Proverbios 3:14: «Porque su ganancia es mejor que la ganancia de la plata,Y sus ____ más que el oro fino.»",
+      "spoken": "Completa literalmente Proverbios capítulo 3, versículo 14: «Porque su ganancia es mejor que la ganancia de la plata,Y sus ____ más que el oro fino.»",
+      "file": "prompt-4d98321dd696f713.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

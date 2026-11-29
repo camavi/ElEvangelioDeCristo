@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ODD_MEDIUM_001",
+  "id": 1592,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué alimento NO aparece en la comida que Abraham puso delante de sus visitantes en Génesis 18:6-8?",
+      "spoken": "¿Qué alimento NO aparece en la comida que Abraham puso delante de sus visitantes en Génesis capítulo 18, versículo 6-8?",
+      "file": "prompt-ae711cd52885efef.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

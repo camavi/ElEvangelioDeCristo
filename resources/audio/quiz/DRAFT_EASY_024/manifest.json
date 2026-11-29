@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_EASY_024",
+  "id": 1224,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué discípulo dijo que no conocía a Jesús tres veces?",
+      "spoken": "¿Qué discípulo dijo que no conocía a Jesús tres veces?",
+      "file": "prompt-9b48e9200a34ddda.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

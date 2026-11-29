@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_VERSE_EASY_003",
+  "id": 1449,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Proverbios 1:7: «El ____ de la sabiduría es el temor de Jehová;Los insensatos desprecian la sabiduría y la enseñanza.»",
+      "spoken": "Completa literalmente Proverbios capítulo 1, versículo 7: «El ____ de la sabiduría es el temor de Jehová;Los insensatos desprecian la sabiduría y la enseñanza.»",
+      "file": "prompt-530113cd633f894e.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

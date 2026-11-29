@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_EASY_015",
+  "id": 1215,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién fue puesto en un foso de leones?",
+      "spoken": "¿Quién fue puesto en un foso de leones?",
+      "file": "prompt-2e21e6daadf7e7e9.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

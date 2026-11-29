@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_MATCH_EASY_010",
+  "id": 1728,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Relaciona cada comienzo con su continuación literal en estos versículos de Juan 6:53; 10:12; 14:10; 15:22.",
+      "spoken": "Relaciona cada comienzo con su continuación literal en estos versículos de Juan capítulo 6, versículo 53; capítulo 10, versículo 12; capítulo 14, versículo 10; capítulo 15, versículo 22.",
+      "file": "prompt-f51720fde2b01d0d.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

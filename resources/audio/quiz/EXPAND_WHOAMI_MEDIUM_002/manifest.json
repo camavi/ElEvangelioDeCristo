@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHOAMI_MEDIUM_002",
+  "id": 1423,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién soy? Oraba moviendo los labios, sin que se oyera mi voz.",
+      "spoken": "¿Quién soy? Oraba moviendo los labios, sin que se oyera mi voz.",
+      "file": "prompt-7290591b489d314c.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

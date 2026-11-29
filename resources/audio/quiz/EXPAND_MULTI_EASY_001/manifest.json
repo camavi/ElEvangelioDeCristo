@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MULTI_EASY_001",
+  "id": 1651,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué enseña 2 Corintios 9:6-7 sobre dar?",
+      "spoken": "¿Qué enseña 2 Corintios capítulo 9, versículo 6-7 sobre dar?",
+      "file": "prompt-ea733871e152b60f.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

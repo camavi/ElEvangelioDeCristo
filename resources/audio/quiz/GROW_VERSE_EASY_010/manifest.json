@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_VERSE_EASY_010",
+  "id": 1743,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Proverbios 17:3: «El crisol para la ____, y la hornaza para el oro;Pero Jehová prueba los corazones.»",
+      "spoken": "Completa literalmente Proverbios capítulo 17, versículo 3: «El crisol para la ____, y la hornaza para el oro;Pero Jehová prueba los corazones.»",
+      "file": "prompt-3ad2666101ca8a20.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

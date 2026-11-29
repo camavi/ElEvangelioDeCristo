@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MATCH_EASY_009",
+  "id": 1625,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Relaciona cada discípulo con su intervención en el relato de Tabita de Hechos 9.",
+      "spoken": "Relaciona cada discípulo con su intervención en el relato de Tabita de Hechos 9.",
+      "file": "prompt-937574cd9bbc7a14.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

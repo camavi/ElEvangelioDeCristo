@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ODD_MEDIUM_009",
+  "id": 1600,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué color NO se atribuye a un caballo entre los cuatro primeros sellos de Apocalipsis 6?",
+      "spoken": "¿Qué color NO se atribuye a un caballo entre los cuatro primeros sellos de Apocalipsis 6?",
+      "file": "prompt-593702f0bbfa591b.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

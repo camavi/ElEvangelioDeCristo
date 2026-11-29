@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MATCH_MEDIUM_005",
+  "id": 1630,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Relaciona cada persona con su conducta durante la llegada del arca a Bet-semes y Quiriat-jearim.",
+      "spoken": "Relaciona cada persona con su conducta durante la llegada del arca a Bet-semes y Quiriat-jearim.",
+      "file": "prompt-e441ac420be536ae.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MULTI_MEDIUM_008",
+  "id": 1667,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué actitudes recomienda Santiago 1:19-20?",
+      "spoken": "¿Qué actitudes recomienda Santiago capítulo 1, versículo 19-20?",
+      "file": "prompt-879248df15dfb2d7.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

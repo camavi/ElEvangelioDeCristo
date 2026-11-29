@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_ULTRA_024",
+  "id": 1326,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿A quién llama Pablo su compañero de prisiones en Filemón 23?",
+      "spoken": "¿A quién llama Pablo su compañero de prisiones en Filemón 23?",
+      "file": "prompt-79e02c840b9fcdab.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

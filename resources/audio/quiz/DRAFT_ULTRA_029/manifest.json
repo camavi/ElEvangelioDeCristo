@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_ULTRA_029",
+  "id": 1331,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "El profeta Gad ofreció a David tres opciones de castigo tras el censo.",
+      "spoken": "El profeta Gad ofreció a David tres opciones de castigo tras el censo.",
+      "file": "prompt-9ff36de4049c3905.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

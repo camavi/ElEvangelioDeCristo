@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_SPEAKER_HARD_007",
+  "id": 1539,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién dijo «Tu dinero perezca contigo», al reprender a Simón el mago por ofrecer dinero para recibir autoridad espiritual?",
+      "spoken": "¿Quién dijo «Tu dinero perezca contigo», al reprender a Simón el mago por ofrecer dinero para recibir autoridad espiritual?",
+      "file": "prompt-3abb4f1a7dc6d69f.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

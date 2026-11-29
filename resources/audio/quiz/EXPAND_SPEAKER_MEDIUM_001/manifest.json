@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_SPEAKER_MEDIUM_001",
+  "id": 1524,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién dijo «aunque soy polvo y ceniza», mientras intercedía por Sodoma?",
+      "spoken": "¿Quién dijo «aunque soy polvo y ceniza», mientras intercedía por Sodoma?",
+      "file": "prompt-5be29e002ee82640.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

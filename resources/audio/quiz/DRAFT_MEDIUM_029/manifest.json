@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_MEDIUM_029",
+  "id": 1263,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "Daniel dejó de orar cuando el rey prohibió hacerlo.",
+      "spoken": "Daniel dejó de orar cuando el rey prohibió hacerlo.",
+      "file": "prompt-b1102ad2eb6a7930.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_HARD_004",
+  "id": 1272,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué hijo de Jacob se ofreció a quedarse en lugar de Benjamín?",
+      "spoken": "¿Qué hijo de Jacob se ofreció a quedarse en lugar de Benjamín?",
+      "file": "prompt-b38111514edc4fbf.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

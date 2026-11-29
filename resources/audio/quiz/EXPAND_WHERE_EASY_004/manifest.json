@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHERE_EASY_004",
+  "id": 1552,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Dónde hallaron a Jesús sus padres al tercer día de buscarlo, cuando tenía doce años?",
+      "spoken": "¿Dónde hallaron a Jesús sus padres al tercer día de buscarlo, cuando tenía doce años?",
+      "file": "prompt-3210da075d85b41f.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

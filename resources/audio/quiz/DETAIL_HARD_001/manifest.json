@@ -1,0 +1,15 @@
+{
+  "ref": "DETAIL_HARD_001",
+  "id": 1337,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Cuántos magos dice Mateo 2:1-11 que visitaron a Jesús?",
+      "spoken": "¿Cuántos magos dice Mateo capítulo 2, versículo 1-11 que visitaron a Jesús?",
+      "file": "prompt-fc36464e7faa9ea9.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

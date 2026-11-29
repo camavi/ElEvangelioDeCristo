@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHOAMI_MEDIUM_005",
+  "id": 1426,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién soy? Soy hijo de Amitai.",
+      "spoken": "¿Quién soy? Soy hijo de Amitai.",
+      "file": "prompt-1a1404939acc2103.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

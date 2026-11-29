@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MULTI_EASY_009",
+  "id": 1659,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "Selecciona las afirmaciones que 1 Juan 4:7-8 presenta sobre el amor.",
+      "spoken": "Selecciona las afirmaciones que 1 Juan capítulo 4, versículo 7-8 presenta sobre el amor.",
+      "file": "prompt-a8f04f469f70073c.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ODD_EASY_001",
+  "id": 1583,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Cuál NO está entre los cuerpos luminosos nombrados en Génesis 1:16?",
+      "spoken": "¿Cuál NO está entre los cuerpos luminosos nombrados en Génesis capítulo 1, versículo 16?",
+      "file": "prompt-5285716926abf04e.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

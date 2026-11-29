@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_ODD_EASY_005",
+  "id": 1708,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Cuál de estos fragmentos NO aparece literalmente en los versículos citados de Juan 14:2; 14:3; 14:27?",
+      "spoken": "¿Cuál de estos fragmentos NO aparece literalmente en los versículos citados de Juan capítulo 14, versículo 2; capítulo 14, versículo 3; capítulo 14, versículo 27?",
+      "file": "prompt-fef3d4ab31399d4a.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

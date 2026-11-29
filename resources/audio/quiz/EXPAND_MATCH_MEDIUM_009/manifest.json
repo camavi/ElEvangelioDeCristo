@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MATCH_MEDIUM_009",
+  "id": 1634,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Relaciona cada parte de la armadura de Efesios 6 con la imagen que le corresponde.",
+      "spoken": "Relaciona cada parte de la armadura de Efesios 6 con la imagen que le corresponde.",
+      "file": "prompt-046a18c8cff3ae5d.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

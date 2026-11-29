@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHERE_MEDIUM_005",
+  "id": 1562,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Entre qué dos lugares se sentaba Débora a juzgar a Israel bajo su palmera?",
+      "spoken": "¿Entre qué dos lugares se sentaba Débora a juzgar a Israel bajo su palmera?",
+      "file": "prompt-55c91b8ba9cff1f5.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

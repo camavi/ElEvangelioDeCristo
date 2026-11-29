@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_HARD_003",
+  "id": 1271,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Cómo se llamaba el padre de Rebeca?",
+      "spoken": "¿Cómo se llamaba el padre de Rebeca?",
+      "file": "prompt-da9453ec249feba6.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

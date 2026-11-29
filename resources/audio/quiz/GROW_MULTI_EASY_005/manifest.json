@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_MULTI_EASY_005",
+  "id": 1693,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "Selecciona todos los fragmentos que aparecen literalmente en los versículos citados de Salmos 121:2; 121:5.",
+      "spoken": "Selecciona todos los fragmentos que aparecen literalmente en los versículos citados de Salmos capítulo 121, versículo 2; capítulo 121, versículo 5.",
+      "file": "prompt-ee67c9a882f1afdd.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

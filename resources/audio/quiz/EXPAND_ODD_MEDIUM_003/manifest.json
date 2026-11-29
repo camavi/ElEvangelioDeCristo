@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ODD_MEDIUM_003",
+  "id": 1594,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué fruto NO trajeron del valle de Escol según Números 13:24?",
+      "spoken": "¿Qué fruto NO trajeron del valle de Escol según Números capítulo 13, versículo 24?",
+      "file": "prompt-9fb74414e0822a6c.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

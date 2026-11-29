@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_HARD_007",
+  "id": 1275,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué juez pidió una señal con un vellón de lana?",
+      "spoken": "¿Qué juez pidió una señal con un vellón de lana?",
+      "file": "prompt-87edd2b9fc795c14.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

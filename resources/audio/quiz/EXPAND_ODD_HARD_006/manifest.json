@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ODD_HARD_006",
+  "id": 1606,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué detalle NO corresponde a la preparación del castigo en Daniel 3:19-21?",
+      "spoken": "¿Qué detalle NO corresponde a la preparación del castigo en Daniel capítulo 3, versículo 19-21?",
+      "file": "prompt-59bacdd2d3443009.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

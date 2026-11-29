@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MATCH_ULTRA_004",
+  "id": 1646,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "Relaciona cada familia de músicos con el primer lote que recibe en 1 Crónicas 25:9-12.",
+      "spoken": "Relaciona cada familia de músicos con el primer lote que recibe en 1 Crónicas capítulo 25, versículo 9-12.",
+      "file": "prompt-21cd628552cd16f3.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

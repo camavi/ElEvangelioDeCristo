@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_VERSE_ULTRA_001",
+  "id": 1473,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Levítico 19:18: «No te vengarás, ni guardarás rencor a los hijos de tu pueblo, sino amarás a tu ____ como a ti mismo. Yo Jehová.»",
+      "spoken": "Completa literalmente Levítico capítulo 19, versículo 18: «No te vengarás, ni guardarás rencor a los hijos de tu pueblo, sino amarás a tu ____ como a ti mismo. Yo Jehová.»",
+      "file": "prompt-741de3af18042c49.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

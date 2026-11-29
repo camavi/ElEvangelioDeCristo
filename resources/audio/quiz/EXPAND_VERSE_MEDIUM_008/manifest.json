@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_VERSE_MEDIUM_008",
+  "id": 1463,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente 1 Corintios 13:13: «Y ____ permanecen la fe, la esperanza y el amor, estos tres; pero el mayor de ellos es el amor.»",
+      "spoken": "Completa literalmente 1 Corintios capítulo 13, versículo 13: «Y ____ permanecen la fe, la esperanza y el amor, estos tres; pero el mayor de ellos es el amor.»",
+      "file": "prompt-eedb952750e3239c.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

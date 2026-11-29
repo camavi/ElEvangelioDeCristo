@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_VERSE_EASY_019",
+  "id": 1752,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Mateo 18:9: «Y si tu ojo te es ocasión de caer, sácalo y échalo de ti; mejor te es entrar con un solo ojo en la vida, que teniendo dos ojos ser echado en el infierno de ____.»",
+      "spoken": "Completa literalmente Mateo capítulo 18, versículo 9: «Y si tu ojo te es ocasión de caer, sácalo y échalo de ti; mejor te es entrar con un solo ojo en la vida, que teniendo dos ojos ser echado en el infierno de ____.»",
+      "file": "prompt-ce10713c63351880.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

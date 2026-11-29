@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_CLASSIC_MEDIUM_001",
+  "id": 1686,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Cuántos denarios entregó el samaritano al mesonero para cuidar al herido?",
+      "spoken": "¿Cuántos denarios entregó el samaritano al mesonero para cuidar al herido?",
+      "file": "prompt-a43eddbdfc77f808.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

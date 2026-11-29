@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_ODD_EASY_015",
+  "id": 1718,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Cuál de estos fragmentos NO aparece literalmente en los versículos citados de Salmos 27:2; 27:6; 27:12?",
+      "spoken": "¿Cuál de estos fragmentos NO aparece literalmente en los versículos citados de Salmos capítulo 27, versículo 2; capítulo 27, versículo 6; capítulo 27, versículo 12?",
+      "file": "prompt-7378830a26022fcd.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

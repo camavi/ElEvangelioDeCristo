@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ORDER_EASY_009",
+  "id": 1489,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Ordena el episodio de Pedro y Juan ante el hombre de la puerta del templo.",
+      "spoken": "Ordena el episodio de Pedro y Juan ante el hombre de la puerta del templo.",
+      "file": "prompt-9e8b06339c6d2ddc.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

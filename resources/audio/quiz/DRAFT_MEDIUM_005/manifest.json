@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_MEDIUM_005",
+  "id": 1239,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué mujer escondió a los espías enviados a Jericó?",
+      "spoken": "¿Qué mujer escondió a los espías enviados a Jericó?",
+      "file": "prompt-faf4d3700d40a225.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

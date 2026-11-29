@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_EASY_034",
+  "id": 1234,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "En Mateo 5:14, Jesús dice a sus discípulos: «Vosotros sois la luz del mundo».",
+      "spoken": "En Mateo capítulo 5, versículo 14, Jesús dice a sus discípulos: «Vosotros sois la luz del mundo».",
+      "file": "prompt-76c08207967e8010.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

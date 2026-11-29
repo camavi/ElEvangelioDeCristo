@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MATCH_ULTRA_003",
+  "id": 1645,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Relaciona cada funcionario de 1 Reyes 4 con su distrito de abastecimiento.",
+      "spoken": "Relaciona cada funcionario de 1 Reyes 4 con su distrito de abastecimiento.",
+      "file": "prompt-24551741b040f1ce.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

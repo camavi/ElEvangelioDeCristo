@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MATCH_HARD_004",
+  "id": 1638,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Relaciona cada participante de Nehemías 3 con la reparación que el pasaje le atribuye.",
+      "spoken": "Relaciona cada participante de Nehemías 3 con la reparación que el pasaje le atribuye.",
+      "file": "prompt-5f87ffbe8e491f2a.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

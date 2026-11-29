@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ORDER_ULTRA_008",
+  "id": 1514,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Ordena la descripción de los cuatro primeros sellos en Apocalipsis 6.",
+      "spoken": "Ordena la descripción de los cuatro primeros sellos en Apocalipsis 6.",
+      "file": "prompt-46e24685e44e022c.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

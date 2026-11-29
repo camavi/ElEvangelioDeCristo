@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_CLASSIC_ULTRA_001",
+  "id": 1688,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué edad tenía Joiada cuando murió, según 2 Crónicas 24:15?",
+      "spoken": "¿Qué edad tenía Joiada cuando murió, según 2 Crónicas capítulo 24, versículo 15?",
+      "file": "prompt-e6acf4e0feef3d72.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

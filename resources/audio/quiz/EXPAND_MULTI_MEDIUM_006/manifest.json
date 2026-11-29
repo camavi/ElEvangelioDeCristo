@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MULTI_MEDIUM_006",
+  "id": 1665,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué señales de la nueva estación aparecen en Cantares 2:11-13?",
+      "spoken": "¿Qué señales de la nueva estación aparecen en Cantares capítulo 2, versículo 11-13?",
+      "file": "prompt-94ac9086454dec0a.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ODD_EASY_009",
+  "id": 1591,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Cuál NO pertenece a los grupos de animales de la visión de Pedro en Hechos 10:11-12?",
+      "spoken": "¿Cuál NO pertenece a los grupos de animales de la visión de Pedro en Hechos capítulo 10, versículo 11-12?",
+      "file": "prompt-7f3ea0597eadb724.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

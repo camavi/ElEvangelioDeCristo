@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHOAMI_MEDIUM_008",
+  "id": 1429,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién soy? Jesús me llamó maestro de Israel.",
+      "spoken": "¿Quién soy? Jesús me llamó maestro de Israel.",
+      "file": "prompt-b960e72284e9e207.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

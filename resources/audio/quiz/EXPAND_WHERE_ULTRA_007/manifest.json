@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHERE_ULTRA_007",
+  "id": 1581,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Junto a qué río estaba Ezequiel entre los cautivos cuando vio visiones de Dios?",
+      "spoken": "¿Junto a qué río estaba Ezequiel entre los cautivos cuando vio visiones de Dios?",
+      "file": "prompt-112076c91af752e1.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

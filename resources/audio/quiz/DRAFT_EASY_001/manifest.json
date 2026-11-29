@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_EASY_001",
+  "id": 1201,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Cómo se llamaba el primer hombre?",
+      "spoken": "¿Cómo se llamaba el primer hombre?",
+      "file": "prompt-7923058d8b4fd06d.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

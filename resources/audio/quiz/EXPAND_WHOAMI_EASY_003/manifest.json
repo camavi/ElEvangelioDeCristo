@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHOAMI_EASY_003",
+  "id": 1415,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién soy? Fui padre de Matusalén.",
+      "spoken": "¿Quién soy? Fui padre de Matusalén.",
+      "file": "prompt-ae87880f7d865a50.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

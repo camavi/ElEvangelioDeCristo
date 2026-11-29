@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHERE_MEDIUM_007",
+  "id": 1564,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿A qué aldea iban dos discípulos el día de la resurrección, según Lucas 24:13?",
+      "spoken": "¿A qué aldea iban dos discípulos el día de la resurrección, según Lucas capítulo 24, versículo 13?",
+      "file": "prompt-c34c7543fb47b1c8.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

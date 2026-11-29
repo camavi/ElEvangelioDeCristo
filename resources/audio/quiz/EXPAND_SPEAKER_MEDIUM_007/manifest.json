@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_SPEAKER_MEDIUM_007",
+  "id": 1530,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién dijo «no son mejores que todas las aguas de Israel», al comparar los ríos de Damasco con el Jordán?",
+      "spoken": "¿Quién dijo «no son mejores que todas las aguas de Israel», al comparar los ríos de Damasco con el Jordán?",
+      "file": "prompt-cdaebf398bfc7038.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

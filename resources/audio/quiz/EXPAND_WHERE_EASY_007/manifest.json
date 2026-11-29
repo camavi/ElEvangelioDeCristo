@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHERE_EASY_007",
+  "id": 1555,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿En qué situación se hallaban los discípulos cuando Jesús se puso en medio de ellos aquella tarde?",
+      "spoken": "¿En qué situación se hallaban los discípulos cuando Jesús se puso en medio de ellos aquella tarde?",
+      "file": "prompt-479df9587640d522.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

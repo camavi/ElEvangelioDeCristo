@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MATCH_EASY_008",
+  "id": 1624,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Relaciona cada discípulo con lo que hace en Juan 1:40-49.",
+      "spoken": "Relaciona cada discípulo con lo que hace en Juan capítulo 1, versículo 40-49.",
+      "file": "prompt-2b42d7f37a78375d.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

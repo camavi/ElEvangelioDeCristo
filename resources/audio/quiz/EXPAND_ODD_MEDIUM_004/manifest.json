@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ODD_MEDIUM_004",
+  "id": 1595,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué objeto NO entregó Gedeón a cada uno de los trescientos según Jueces 7:16?",
+      "spoken": "¿Qué objeto NO entregó Gedeón a cada uno de los trescientos según Jueces capítulo 7, versículo 16?",
+      "file": "prompt-4fda49f5f5f03d8e.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

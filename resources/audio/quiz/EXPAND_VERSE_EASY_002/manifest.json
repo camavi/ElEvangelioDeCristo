@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_VERSE_EASY_002",
+  "id": 1448,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Salmos 23:2: «En lugares de delicados ____ me hará descansar;Junto a aguas de reposo me pastoreará.»",
+      "spoken": "Completa literalmente Salmos capítulo 23, versículo 2: «En lugares de delicados ____ me hará descansar;Junto a aguas de reposo me pastoreará.»",
+      "file": "prompt-b03232cced26c535.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MATCH_ULTRA_007",
+  "id": 1649,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "Relaciona cada persona con su vínculo de hospitalidad o servicio en Romanos 16.",
+      "spoken": "Relaciona cada persona con su vínculo de hospitalidad o servicio en Romanos 16.",
+      "file": "prompt-7e280f431a7b4e31.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

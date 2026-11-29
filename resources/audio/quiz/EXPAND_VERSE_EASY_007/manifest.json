@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_VERSE_EASY_007",
+  "id": 1453,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Lucas 19:10: «Porque el Hijo del Hombre vino a buscar y a ____ lo que se había perdido.»",
+      "spoken": "Completa literalmente Lucas capítulo 19, versículo 10: «Porque el Hijo del Hombre vino a buscar y a ____ lo que se había perdido.»",
+      "file": "prompt-76979234911ce5a9.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

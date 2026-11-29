@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_MULTI_EASY_006",
+  "id": 1694,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Selecciona todos los fragmentos que aparecen literalmente en los versículos citados de Juan 15:4; 15:15; 15:24.",
+      "spoken": "Selecciona todos los fragmentos que aparecen literalmente en los versículos citados de Juan capítulo 15, versículo 4; capítulo 15, versículo 15; capítulo 15, versículo 24.",
+      "file": "prompt-9e969b8facf57a56.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

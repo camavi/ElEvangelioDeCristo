@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_MEDIUM_006",
+  "id": 1240,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Cómo se llamaba la suegra de Rut?",
+      "spoken": "¿Cómo se llamaba la suegra de Rut?",
+      "file": "prompt-8b484f85ccf89fda.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

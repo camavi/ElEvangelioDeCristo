@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_VERSE_MEDIUM_009",
+  "id": 1464,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Gálatas 5:22: «Mas el ____ del Espíritu es amor, gozo, paz, paciencia, benignidad, bondad, fe,»",
+      "spoken": "Completa literalmente Gálatas capítulo 5, versículo 22: «Mas el ____ del Espíritu es amor, gozo, paz, paciencia, benignidad, bondad, fe,»",
+      "file": "prompt-fcd03ba57a837e53.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

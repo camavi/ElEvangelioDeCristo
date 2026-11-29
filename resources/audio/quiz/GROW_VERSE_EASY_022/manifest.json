@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_VERSE_EASY_022",
+  "id": 1755,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Juan 10:25: «Jesús les respondió: Os lo he dicho, y no creéis; las obras que yo hago en nombre de mi Padre, ellas dan ____ de mí;»",
+      "spoken": "Completa literalmente Juan capítulo 10, versículo 25: «Jesús les respondió: Os lo he dicho, y no creéis; las obras que yo hago en nombre de mi Padre, ellas dan ____ de mí;»",
+      "file": "prompt-51df41e7c24e8f37.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

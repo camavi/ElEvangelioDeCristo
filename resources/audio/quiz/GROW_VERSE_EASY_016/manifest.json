@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_VERSE_EASY_016",
+  "id": 1749,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Salmos 34:6: «Este ____ clamó, y le oyó Jehová,Y lo libró de todas sus angustias.»",
+      "spoken": "Completa literalmente Salmos capítulo 34, versículo 6: «Este ____ clamó, y le oyó Jehová,Y lo libró de todas sus angustias.»",
+      "file": "prompt-89e91b64d5d16bd8.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

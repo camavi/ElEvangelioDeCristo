@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_HARD_027",
+  "id": 1295,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "La vara que floreció y produjo almendras en Números 17 pertenecía a Moisés.",
+      "spoken": "La vara que floreció y produjo almendras en Números 17 pertenecía a Moisés.",
+      "file": "prompt-42819359e104679b.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

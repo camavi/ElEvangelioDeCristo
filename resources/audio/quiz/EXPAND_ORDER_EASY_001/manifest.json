@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ORDER_EASY_001",
+  "id": 1481,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Ordena los primeros acontecimientos de la vida de Noé después del diluvio.",
+      "spoken": "Ordena los primeros acontecimientos de la vida de Noé después del diluvio.",
+      "file": "prompt-d3d805761d5dd7c9.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

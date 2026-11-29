@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ORDER_EASY_006",
+  "id": 1486,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Ordena el hallazgo de la moneda para el tributo según las instrucciones de Jesús a Pedro.",
+      "spoken": "Ordena el hallazgo de la moneda para el tributo según las instrucciones de Jesús a Pedro.",
+      "file": "prompt-e1dfb2f0fc23e912.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_HARD_019",
+  "id": 1287,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué mujer fue resucitada por medio de Pedro en Jope?",
+      "spoken": "¿Qué mujer fue resucitada por medio de Pedro en Jope?",
+      "file": "prompt-23c2607008c32a61.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

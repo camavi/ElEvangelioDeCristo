@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_VERSE_MEDIUM_015",
+  "id": 1823,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Efesios 5:11: «Y no participéis en las obras infructuosas de las ____, sino más bien reprendedlas;»",
+      "spoken": "Completa literalmente Efesios capítulo 5, versículo 11: «Y no participéis en las obras infructuosas de las ____, sino más bien reprendedlas;»",
+      "file": "prompt-26e1c303708f96d0.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

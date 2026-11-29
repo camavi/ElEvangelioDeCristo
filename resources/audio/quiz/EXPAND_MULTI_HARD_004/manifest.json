@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MULTI_HARD_004",
+  "id": 1672,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Selecciona lo que Zacarías 8:16-17 manda hacer.",
+      "spoken": "Selecciona lo que Zacarías capítulo 8, versículo 16-17 manda hacer.",
+      "file": "prompt-03760df645c0ae82.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

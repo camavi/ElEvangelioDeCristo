@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_EASY_032",
+  "id": 1232,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "Goliat era un guerrero del ejército israelita.",
+      "spoken": "Goliat era un guerrero del ejército israelita.",
+      "file": "prompt-5540b5965091a5ef.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

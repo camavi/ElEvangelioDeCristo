@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_ODD_MEDIUM_009",
+  "id": 1787,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Cuál de estos fragmentos NO aparece literalmente en los versículos citados de Salmos 139:2; 139:8; 139:18?",
+      "spoken": "¿Cuál de estos fragmentos NO aparece literalmente en los versículos citados de Salmos capítulo 139, versículo 2; capítulo 139, versículo 8; capítulo 139, versículo 18?",
+      "file": "prompt-b597c47d885c9bbc.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

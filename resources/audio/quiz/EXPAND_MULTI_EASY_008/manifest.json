@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MULTI_EASY_008",
+  "id": 1658,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿En qué perseveraban los creyentes según Hechos 2:42?",
+      "spoken": "¿En qué perseveraban los creyentes según Hechos capítulo 2, versículo 42?",
+      "file": "prompt-50a8a7429ecaf6e8.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

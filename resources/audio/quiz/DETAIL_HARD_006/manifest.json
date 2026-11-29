@@ -1,0 +1,15 @@
+{
+  "ref": "DETAIL_HARD_006",
+  "id": 1342,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Después de alimentar a los cinco mil hombres en Marcos 6, ¿cuántos cestas llenos de sobras se recogieron?",
+      "spoken": "Después de alimentar a los cinco mil hombres en Marcos 6, ¿cuántos cestas llenos de sobras se recogieron?",
+      "file": "prompt-75c882ebcec98574.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

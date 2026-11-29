@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_MEDIUM_017",
+  "id": 1251,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Con cuántos panes alimentó Jesús a los cinco mil?",
+      "spoken": "¿Con cuántos panes alimentó Jesús a los cinco mil?",
+      "file": "prompt-55e424f3465e1824.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

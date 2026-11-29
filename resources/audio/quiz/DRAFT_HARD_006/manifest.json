@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_HARD_006",
+  "id": 1274,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿De qué tribu era Moisés?",
+      "spoken": "¿De qué tribu era Moisés?",
+      "file": "prompt-64c8d77c0daec0a6.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

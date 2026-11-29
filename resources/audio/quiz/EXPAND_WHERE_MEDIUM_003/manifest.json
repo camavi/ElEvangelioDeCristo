@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHERE_MEDIUM_003",
+  "id": 1560,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿De qué valle trajeron los exploradores un gran racimo de uvas llevado entre dos?",
+      "spoken": "¿De qué valle trajeron los exploradores un gran racimo de uvas llevado entre dos?",
+      "file": "prompt-907dce8b11b8f29c.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

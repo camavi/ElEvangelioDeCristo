@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_MEDIUM_018",
+  "id": 1252,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Cuántas cestas de sobras recogieron tras alimentar a los cinco mil?",
+      "spoken": "¿Cuántas cestas de sobras recogieron tras alimentar a los cinco mil?",
+      "file": "prompt-6e81fbec6ceb4628.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

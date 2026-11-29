@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ORDER_HARD_004",
+  "id": 1502,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Ordena los acontecimientos de la compra de la era de Arauna.",
+      "spoken": "Ordena los acontecimientos de la compra de la era de Arauna.",
+      "file": "prompt-338a1d232a98e9d1.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

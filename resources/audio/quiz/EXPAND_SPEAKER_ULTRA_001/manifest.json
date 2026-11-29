@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_SPEAKER_ULTRA_001",
+  "id": 1541,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién dijo «Tú eres Dios que ve», después de recibir una promesa en el desierto?",
+      "spoken": "¿Quién dijo «Tú eres Dios que ve», después de recibir una promesa en el desierto?",
+      "file": "prompt-f56f58c0bbc2f062.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

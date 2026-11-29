@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHOAMI_HARD_003",
+  "id": 1433,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién soy? Era hijo de Azur.",
+      "spoken": "¿Quién soy? Era hijo de Azur.",
+      "file": "prompt-da0e91318747fbbd.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

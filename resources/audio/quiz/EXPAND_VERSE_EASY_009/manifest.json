@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_VERSE_EASY_009",
+  "id": 1455,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Apocalipsis 3:20: «He aquí, yo estoy a la puerta y ____; si alguno oye mi voz y abre la puerta, entraré a él, y cenaré con él, y él conmigo.»",
+      "spoken": "Completa literalmente Apocalipsis capítulo 3, versículo 20: «He aquí, yo estoy a la puerta y ____; si alguno oye mi voz y abre la puerta, entraré a él, y cenaré con él, y él conmigo.»",
+      "file": "prompt-a7f2d163aa6da387.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

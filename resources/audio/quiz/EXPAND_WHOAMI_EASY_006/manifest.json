@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHOAMI_EASY_006",
+  "id": 1418,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién soy? Llegué con el ganado de mi padre, porque lo pastoreaba.",
+      "spoken": "¿Quién soy? Llegué con el ganado de mi padre, porque lo pastoreaba.",
+      "file": "prompt-32f99bbd97feb1f6.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

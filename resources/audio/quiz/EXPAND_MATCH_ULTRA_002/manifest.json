@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MATCH_ULTRA_002",
+  "id": 1644,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Relaciona cada tribu con el principal que la representaba en Números 1.",
+      "spoken": "Relaciona cada tribu con el principal que la representaba en Números 1.",
+      "file": "prompt-14d5ed50b7ade407.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

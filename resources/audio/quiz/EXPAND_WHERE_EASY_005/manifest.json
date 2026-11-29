@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHERE_EASY_005",
+  "id": 1553,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿En qué parte del barco dormía Jesús durante la tempestad de Marcos 4?",
+      "spoken": "¿En qué parte del barco dormía Jesús durante la tempestad de Marcos 4?",
+      "file": "prompt-8d4021785cd8535e.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

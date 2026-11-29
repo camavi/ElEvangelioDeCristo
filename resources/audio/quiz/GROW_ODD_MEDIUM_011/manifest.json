@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_ODD_MEDIUM_011",
+  "id": 1789,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "¿Cuál de estos fragmentos NO aparece literalmente en los versículos citados de 1 Corintios 13:3; 13:4; 13:7?",
+      "spoken": "¿Cuál de estos fragmentos NO aparece literalmente en los versículos citados de 1 Corintios capítulo 13, versículo 3; capítulo 13, versículo 4; capítulo 13, versículo 7?",
+      "file": "prompt-c1f77d2833bfaab0.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

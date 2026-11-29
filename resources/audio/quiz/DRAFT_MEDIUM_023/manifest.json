@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_MEDIUM_023",
+  "id": 1257,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién fue apedreado después de dar testimonio ante el concilio?",
+      "spoken": "¿Quién fue apedreado después de dar testimonio ante el concilio?",
+      "file": "prompt-542bb60cfab7990a.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_MULTI_MEDIUM_010",
+  "id": 1773,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Selecciona todos los fragmentos que aparecen literalmente en los versículos citados de Salmos 25:5; 25:9; 25:10.",
+      "spoken": "Selecciona todos los fragmentos que aparecen literalmente en los versículos citados de Salmos capítulo 25, versículo 5; capítulo 25, versículo 9; capítulo 25, versículo 10.",
+      "file": "prompt-f530b673a96d893b.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

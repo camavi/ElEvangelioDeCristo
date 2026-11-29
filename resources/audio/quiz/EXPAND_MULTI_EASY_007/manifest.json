@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MULTI_EASY_007",
+  "id": 1657,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué preparativos hizo Jesús antes de lavar los pies de los discípulos?",
+      "spoken": "¿Qué preparativos hizo Jesús antes de lavar los pies de los discípulos?",
+      "file": "prompt-bcf1e0897b48477b.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

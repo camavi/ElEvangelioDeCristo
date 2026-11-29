@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_SPEAKER_ULTRA_003",
+  "id": 1543,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién dijo «Señor mío Moisés, impídelos», después de oír que Eldad y Medad profetizaban en el campamento?",
+      "spoken": "¿Quién dijo «Señor mío Moisés, impídelos», después de oír que Eldad y Medad profetizaban en el campamento?",
+      "file": "prompt-1e301992c648d231.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

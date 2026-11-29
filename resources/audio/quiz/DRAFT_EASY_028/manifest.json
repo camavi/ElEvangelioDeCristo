@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_EASY_028",
+  "id": 1228,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "Los discípulos impidieron que Jesús bendijera a los niños y Él estuvo de acuerdo.",
+      "spoken": "Los discípulos impidieron que Jesús bendijera a los niños y Él estuvo de acuerdo.",
+      "file": "prompt-4c8cf8aa7b41da66.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_ODD_MEDIUM_012",
+  "id": 1790,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Cuál de estos fragmentos NO aparece literalmente en los versículos citados de Romanos 12:5; 12:17; 12:18?",
+      "spoken": "¿Cuál de estos fragmentos NO aparece literalmente en los versículos citados de Romanos capítulo 12, versículo 5; capítulo 12, versículo 17; capítulo 12, versículo 18?",
+      "file": "prompt-70877830b4a9422d.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

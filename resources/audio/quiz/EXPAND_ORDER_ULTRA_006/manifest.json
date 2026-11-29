@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ORDER_ULTRA_006",
+  "id": 1512,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Ordena el relato de la compra del campo de Anatot por Jeremías.",
+      "spoken": "Ordena el relato de la compra del campo de Anatot por Jeremías.",
+      "file": "prompt-16eefd8b95571a79.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

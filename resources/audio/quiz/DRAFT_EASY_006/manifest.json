@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_EASY_006",
+  "id": 1206,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿En qué ciudad nació Jesús?",
+      "spoken": "¿En qué ciudad nació Jesús?",
+      "file": "prompt-2e329ee33085ea9d.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

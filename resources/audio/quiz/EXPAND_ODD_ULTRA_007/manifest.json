@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ODD_ULTRA_007",
+  "id": 1615,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién NO figura entre quienes envían saludos en Romanos 16:21-23?",
+      "spoken": "¿Quién NO figura entre quienes envían saludos en Romanos capítulo 16, versículo 21-23?",
+      "file": "prompt-b2ab5806e42f7b8f.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

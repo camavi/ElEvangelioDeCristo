@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHERE_ULTRA_003",
+  "id": 1577,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Junto a qué fuente acampó Jerobaal, llamado Gedeón, antes de la selección de los trescientos?",
+      "spoken": "¿Junto a qué fuente acampó Jerobaal, llamado Gedeón, antes de la selección de los trescientos?",
+      "file": "prompt-47a86abdecae3a83.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

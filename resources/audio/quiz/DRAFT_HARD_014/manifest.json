@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_HARD_014",
+  "id": 1282,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué profeta anunció que el gobernante de Israel saldría de Belén?",
+      "spoken": "¿Qué profeta anunció que el gobernante de Israel saldría de Belén?",
+      "file": "prompt-9d22b61c647b612d.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

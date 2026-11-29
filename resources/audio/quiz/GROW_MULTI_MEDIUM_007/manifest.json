@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_MULTI_MEDIUM_007",
+  "id": 1770,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Selecciona todos los fragmentos que aparecen literalmente en los versículos citados de Romanos 6:2; 6:13.",
+      "spoken": "Selecciona todos los fragmentos que aparecen literalmente en los versículos citados de Romanos capítulo 6, versículo 2; capítulo 6, versículo 13.",
+      "file": "prompt-6f1decc5eacd7343.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

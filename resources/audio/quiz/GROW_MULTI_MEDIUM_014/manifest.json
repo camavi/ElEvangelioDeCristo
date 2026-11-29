@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_MULTI_MEDIUM_014",
+  "id": 1777,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Selecciona todos los fragmentos que aparecen literalmente en los versículos citados de Romanos 8:11; 8:22; 8:38.",
+      "spoken": "Selecciona todos los fragmentos que aparecen literalmente en los versículos citados de Romanos capítulo 8, versículo 11; capítulo 8, versículo 22; capítulo 8, versículo 38.",
+      "file": "prompt-b34d778fe047dec1.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

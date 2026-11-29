@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_VERSE_MEDIUM_002",
+  "id": 1810,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Efesios 4:25: «Por lo cual, desechando la mentira, hablad ____ cada uno con su prójimo; porque somos miembros los unos de los otros.»",
+      "spoken": "Completa literalmente Efesios capítulo 4, versículo 25: «Por lo cual, desechando la mentira, hablad ____ cada uno con su prójimo; porque somos miembros los unos de los otros.»",
+      "file": "prompt-378ce6c8d1ed11b0.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

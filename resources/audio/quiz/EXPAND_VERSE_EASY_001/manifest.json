@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_VERSE_EASY_001",
+  "id": 1447,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Salmos 119:105: «____ es a mis pies tu palabra,Y lumbrera a mi camino.»",
+      "spoken": "Completa literalmente Salmos capítulo 119, versículo 105: «____ es a mis pies tu palabra,Y lumbrera a mi camino.»",
+      "file": "prompt-cf339d090f0a1bad.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

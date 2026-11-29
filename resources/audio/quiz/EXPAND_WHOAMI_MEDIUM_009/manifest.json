@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHOAMI_MEDIUM_009",
+  "id": 1430,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién soy? Era levita y natural de Chipre.",
+      "spoken": "¿Quién soy? Era levita y natural de Chipre.",
+      "file": "prompt-3373348c0fb7c244.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

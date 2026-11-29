@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHERE_MEDIUM_008",
+  "id": 1565,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿En qué calle de Damasco debía Ananías buscar a Saulo?",
+      "spoken": "¿En qué calle de Damasco debía Ananías buscar a Saulo?",
+      "file": "prompt-3666b14a73dded5d.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

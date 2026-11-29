@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MATCH_MEDIUM_002",
+  "id": 1627,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Relaciona cada mueble del tabernáculo con un rasgo de su diseño en Éxodo 25 y 30.",
+      "spoken": "Relaciona cada mueble del tabernáculo con un rasgo de su diseño en Éxodo 25 y 30.",
+      "file": "prompt-d8412efea6bcc0cf.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

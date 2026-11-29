@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ORDER_HARD_002",
+  "id": 1500,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Ordena la escena de Manoa y el ángel en Jueces 13.",
+      "spoken": "Ordena la escena de Manoa y el ángel en Jueces 13.",
+      "file": "prompt-2658fbf97bef6cfb.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_SPEAKER_EASY_004",
+  "id": 1518,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién dijo «yo vengo a ti en el nombre de Jehová de los ejércitos», antes de combatir al filisteo?",
+      "spoken": "¿Quién dijo «yo vengo a ti en el nombre de Jehová de los ejércitos», antes de combatir al filisteo?",
+      "file": "prompt-9205d8d7f188e305.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

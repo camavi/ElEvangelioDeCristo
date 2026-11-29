@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_HARD_023",
+  "id": 1291,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿En qué isla desembarcó Pablo después del naufragio?",
+      "spoken": "¿En qué isla desembarcó Pablo después del naufragio?",
+      "file": "prompt-ca4915445dbdd817.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

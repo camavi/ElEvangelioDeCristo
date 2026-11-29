@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHERE_HARD_001",
+  "id": 1567,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Dónde plantó Abraham un bosque e invocó el nombre de Jehová, Dios eterno, después de su pacto con Abimelec?",
+      "spoken": "¿Dónde plantó Abraham un bosque e invocó el nombre de Jehová, Dios eterno, después de su pacto con Abimelec?",
+      "file": "prompt-1bebe0ae98ef377d.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

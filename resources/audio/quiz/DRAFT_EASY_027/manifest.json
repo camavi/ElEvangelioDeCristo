@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_EASY_027",
+  "id": 1227,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "Jesús dormía en la barca cuando comenzó una gran tempestad.",
+      "spoken": "Jesús dormía en la barca cuando comenzó una gran tempestad.",
+      "file": "prompt-919fc40747226f3b.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

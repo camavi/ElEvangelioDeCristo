@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_MEDIUM_004",
+  "id": 1238,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿De qué ciudad cayeron los muros tras rodearla Israel?",
+      "spoken": "¿De qué ciudad cayeron los muros tras rodearla Israel?",
+      "file": "prompt-6e4fd5ffd797077b.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

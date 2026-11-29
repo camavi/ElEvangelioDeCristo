@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_EASY_019",
+  "id": 1219,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Cómo se llamaba el hermano de Moisés que hablaba por él?",
+      "spoken": "¿Cómo se llamaba el hermano de Moisés que hablaba por él?",
+      "file": "prompt-61fbd3cb458c6fee.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_EASY_025",
+  "id": 1225,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "Jesús enseñó a amar únicamente a quienes nos aman.",
+      "spoken": "Jesús enseñó a amar únicamente a quienes nos aman.",
+      "file": "prompt-c1bda78ba8a3f0be.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

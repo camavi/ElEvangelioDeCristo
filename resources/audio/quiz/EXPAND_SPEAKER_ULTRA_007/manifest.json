@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_SPEAKER_ULTRA_007",
+  "id": 1547,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién dijo «tú eres Dios clemente y piadoso», al explicar por qué había querido huir a Tarsis?",
+      "spoken": "¿Quién dijo «tú eres Dios clemente y piadoso», al explicar por qué había querido huir a Tarsis?",
+      "file": "prompt-dca494fa25cc4744.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

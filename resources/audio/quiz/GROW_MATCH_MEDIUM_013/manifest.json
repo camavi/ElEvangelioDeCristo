@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_MATCH_MEDIUM_013",
+  "id": 1806,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Relaciona cada comienzo con su continuación literal en estos versículos de 1 Corintios 1:25; 12:12; 15:43; 15:47.",
+      "spoken": "Relaciona cada comienzo con su continuación literal en estos versículos de 1 Corintios capítulo 1, versículo 25; capítulo 12, versículo 12; capítulo 15, versículo 43; capítulo 15, versículo 47.",
+      "file": "prompt-dd28ba4ad7ebb12e.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

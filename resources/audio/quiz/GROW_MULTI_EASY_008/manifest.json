@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_MULTI_EASY_008",
+  "id": 1696,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Selecciona todos los fragmentos que aparecen literalmente en los versículos citados de Juan 10:14; 10:18; 10:35.",
+      "spoken": "Selecciona todos los fragmentos que aparecen literalmente en los versículos citados de Juan capítulo 10, versículo 14; capítulo 10, versículo 18; capítulo 10, versículo 35.",
+      "file": "prompt-def2745aa2bfb94f.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

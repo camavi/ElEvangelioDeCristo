@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_HARD_024",
+  "id": 1292,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿A qué colaborador dejó Pablo en Creta para establecer ancianos?",
+      "spoken": "¿A qué colaborador dejó Pablo en Creta para establecer ancianos?",
+      "file": "prompt-47e3290597ba26d6.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

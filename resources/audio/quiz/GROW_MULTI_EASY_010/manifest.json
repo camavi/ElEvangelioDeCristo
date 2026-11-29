@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_MULTI_EASY_010",
+  "id": 1698,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Selecciona todos los fragmentos que aparecen literalmente en los versículos citados de Salmos 46:1; 46:4; 46:8.",
+      "spoken": "Selecciona todos los fragmentos que aparecen literalmente en los versículos citados de Salmos capítulo 46, versículo 1; capítulo 46, versículo 4; capítulo 46, versículo 8.",
+      "file": "prompt-25147302bd07dae8.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

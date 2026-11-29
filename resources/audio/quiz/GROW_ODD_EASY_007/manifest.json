@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_ODD_EASY_007",
+  "id": 1710,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Cuál de estos fragmentos NO aparece literalmente en los versículos citados de Mateo 5:39; 5:41; 5:47?",
+      "spoken": "¿Cuál de estos fragmentos NO aparece literalmente en los versículos citados de Mateo capítulo 5, versículo 39; capítulo 5, versículo 41; capítulo 5, versículo 47?",
+      "file": "prompt-28c61b5349ccac24.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

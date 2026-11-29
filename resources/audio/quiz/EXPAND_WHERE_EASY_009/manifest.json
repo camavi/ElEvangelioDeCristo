@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHERE_EASY_009",
+  "id": 1557,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿En qué isla estaba Juan cuando recibió la visión relatada en Apocalipsis?",
+      "spoken": "¿En qué isla estaba Juan cuando recibió la visión relatada en Apocalipsis?",
+      "file": "prompt-ae3bb6225756c6ab.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

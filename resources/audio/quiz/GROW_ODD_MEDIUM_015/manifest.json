@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_ODD_MEDIUM_015",
+  "id": 1793,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "¿Cuál de estos fragmentos NO aparece literalmente en los versículos citados de Proverbios 18:2; 18:3; 18:16?",
+      "spoken": "¿Cuál de estos fragmentos NO aparece literalmente en los versículos citados de Proverbios capítulo 18, versículo 2; capítulo 18, versículo 3; capítulo 18, versículo 16?",
+      "file": "prompt-128525c6b71c5f8e.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

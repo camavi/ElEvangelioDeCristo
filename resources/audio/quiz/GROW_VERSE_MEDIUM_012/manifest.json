@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_VERSE_MEDIUM_012",
+  "id": 1820,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Salmos 37:20: «Mas los impíos perecerán,Y los ____ de Jehová como la grasa de los carnerosSerán consumidos; se disiparán como el humo.»",
+      "spoken": "Completa literalmente Salmos capítulo 37, versículo 20: «Mas los impíos perecerán,Y los ____ de Jehová como la grasa de los carnerosSerán consumidos; se disiparán como el humo.»",
+      "file": "prompt-7308b749fa066aab.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MULTI_EASY_002",
+  "id": 1652,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Según Éxodo 16:16-19, ¿qué indicaciones recibieron al recoger el alimento del cielo?",
+      "spoken": "Según Éxodo capítulo 16, versículo 16-19, ¿qué indicaciones recibieron al recoger el alimento del cielo?",
+      "file": "prompt-fd9476196d369fd9.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

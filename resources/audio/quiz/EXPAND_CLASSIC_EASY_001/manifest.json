@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_CLASSIC_EASY_001",
+  "id": 1685,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Con qué material estaba vestido Juan el Bautista, según Marcos 1:6?",
+      "spoken": "¿Con qué material estaba vestido Juan el Bautista, según Marcos capítulo 1, versículo 6?",
+      "file": "prompt-d6818ff99fb0926d.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

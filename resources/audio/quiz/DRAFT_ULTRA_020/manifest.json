@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_ULTRA_020",
+  "id": 1322,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién era el padre de Alejandro y Rufo según Marcos 15:21?",
+      "spoken": "¿Quién era el padre de Alejandro y Rufo según Marcos capítulo 15, versículo 21?",
+      "file": "prompt-dff8afebdbce21ac.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

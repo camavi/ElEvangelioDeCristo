@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_ODD_MEDIUM_006",
+  "id": 1784,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Cuál de estos fragmentos NO aparece literalmente en los versículos citados de Salmos 103:4; 103:7; 103:16?",
+      "spoken": "¿Cuál de estos fragmentos NO aparece literalmente en los versículos citados de Salmos capítulo 103, versículo 4; capítulo 103, versículo 7; capítulo 103, versículo 16?",
+      "file": "prompt-5be8b76322f7c5b2.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

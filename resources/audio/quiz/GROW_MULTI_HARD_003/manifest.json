@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_MULTI_HARD_003",
+  "id": 1841,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Selecciona todos los fragmentos que aparecen literalmente en los versículos citados de Isaías 54:11; 54:17.",
+      "spoken": "Selecciona todos los fragmentos que aparecen literalmente en los versículos citados de Isaías capítulo 54, versículo 11; capítulo 54, versículo 17.",
+      "file": "prompt-f9d78542db2e6aed.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

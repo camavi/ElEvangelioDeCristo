@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MATCH_EASY_002",
+  "id": 1618,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Relaciona cada actividad o intervención con el descendiente de Caín que la ejercía.",
+      "spoken": "Relaciona cada actividad o intervención con el descendiente de Caín que la ejercía.",
+      "file": "prompt-7bd9dd257ef6f949.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

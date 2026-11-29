@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_ODD_EASY_009",
+  "id": 1712,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Cuál de estos fragmentos NO aparece literalmente en los versículos citados de Salmos 34:9; 34:16; 34:22?",
+      "spoken": "¿Cuál de estos fragmentos NO aparece literalmente en los versículos citados de Salmos capítulo 34, versículo 9; capítulo 34, versículo 16; capítulo 34, versículo 22?",
+      "file": "prompt-a651a725de586b3e.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ODD_MEDIUM_006",
+  "id": 1597,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué instrumento NO se nombra en Salmos 150:3-5?",
+      "spoken": "¿Qué instrumento NO se nombra en Salmos capítulo 150, versículo 3-5?",
+      "file": "prompt-8d745adc0406cce6.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

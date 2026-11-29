@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHOAMI_EASY_009",
+  "id": 1421,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién soy? Era miembro del consejo y se me describe como bueno y justo.",
+      "spoken": "¿Quién soy? Era miembro del consejo y se me describe como bueno y justo.",
+      "file": "prompt-df80a738d1d9510e.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

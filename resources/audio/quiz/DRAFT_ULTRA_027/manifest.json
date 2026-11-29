@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_ULTRA_027",
+  "id": 1329,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "Los hijos de Coré murieron todos junto con su padre.",
+      "spoken": "Los hijos de Coré murieron todos junto con su padre.",
+      "file": "prompt-9a3f2b3696851ece.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

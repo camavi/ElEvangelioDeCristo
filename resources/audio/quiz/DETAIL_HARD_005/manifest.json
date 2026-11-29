@@ -1,0 +1,15 @@
+{
+  "ref": "DETAIL_HARD_005",
+  "id": 1341,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Aunque era Jehová quien llamaba, ¿a quién acudió Samuel al oír las primeras llamadas?",
+      "spoken": "Aunque era Jehová quien llamaba, ¿a quién acudió Samuel al oír las primeras llamadas?",
+      "file": "prompt-a1fa0496bcc40edf.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

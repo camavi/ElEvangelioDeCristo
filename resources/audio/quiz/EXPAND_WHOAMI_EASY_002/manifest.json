@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHOAMI_EASY_002",
+  "id": 1414,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién soy? Cuidaba ovejas, mientras mi hermano trabajaba la tierra.",
+      "spoken": "¿Quién soy? Cuidaba ovejas, mientras mi hermano trabajaba la tierra.",
+      "file": "prompt-9660372dd46a8d5f.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

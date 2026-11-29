@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_HARD_017",
+  "id": 1285,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién dijo a Natanael que habían encontrado al anunciado por Moisés y los profetas?",
+      "spoken": "¿Quién dijo a Natanael que habían encontrado al anunciado por Moisés y los profetas?",
+      "file": "prompt-73a395472843f6bf.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_VERSE_MEDIUM_010",
+  "id": 1818,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Filipenses 2:1: «Por tanto, si hay alguna consolación en Cristo, si algún consuelo de amor, si alguna comunión del ____, si algún afecto entrañable, si alguna misericordia,»",
+      "spoken": "Completa literalmente Filipenses capítulo 2, versículo 1: «Por tanto, si hay alguna consolación en Cristo, si algún consuelo de amor, si alguna comunión del ____, si algún afecto entrañable, si alguna misericordia,»",
+      "file": "prompt-fded30cd07ae3f82.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ORDER_EASY_007",
+  "id": 1487,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Ordena el relato de Jesús y la suegra de Simón.",
+      "spoken": "Ordena el relato de Jesús y la suegra de Simón.",
+      "file": "prompt-806ee93db4af632a.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

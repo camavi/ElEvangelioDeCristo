@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_VERSE_HARD_005",
+  "id": 1469,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Isaías 55:11: «así será mi palabra que sale de mi boca; no volverá a mí ____, sino que hará lo que yo quiero, y será prosperada en aquello para que la envié.»",
+      "spoken": "Completa literalmente Isaías capítulo 55, versículo 11: «así será mi palabra que sale de mi boca; no volverá a mí ____, sino que hará lo que yo quiero, y será prosperada en aquello para que la envié.»",
+      "file": "prompt-c6805f877bd17e04.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

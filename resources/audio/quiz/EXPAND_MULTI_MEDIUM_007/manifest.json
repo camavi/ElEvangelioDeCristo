@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MULTI_MEDIUM_007",
+  "id": 1666,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "Selecciona las afirmaciones de Lamentaciones 3:22-24.",
+      "spoken": "Selecciona las afirmaciones de Lamentaciones capítulo 3, versículo 22-24.",
+      "file": "prompt-25424df45beb18f9.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

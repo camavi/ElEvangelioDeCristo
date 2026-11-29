@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_VERSE_EASY_017",
+  "id": 1750,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Juan 10:2: «Mas el que entra por la puerta, el pastor de las ____ es.»",
+      "spoken": "Completa literalmente Juan capítulo 10, versículo 2: «Mas el que entra por la puerta, el pastor de las ____ es.»",
+      "file": "prompt-e61f7af67d52cc5c.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

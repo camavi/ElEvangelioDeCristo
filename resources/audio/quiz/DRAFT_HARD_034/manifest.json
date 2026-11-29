@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_HARD_034",
+  "id": 1302,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "Pablo escribió que el amor nunca deja de ser.",
+      "spoken": "Pablo escribió que el amor nunca deja de ser.",
+      "file": "prompt-79e2748fd44b801e.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

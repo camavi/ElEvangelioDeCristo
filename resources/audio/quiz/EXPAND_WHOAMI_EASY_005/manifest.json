@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHOAMI_EASY_005",
+  "id": 1417,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién soy? Di agua al siervo de Abraham.",
+      "spoken": "¿Quién soy? Di agua al siervo de Abraham.",
+      "file": "prompt-e0ae1e54d4d21ef9.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

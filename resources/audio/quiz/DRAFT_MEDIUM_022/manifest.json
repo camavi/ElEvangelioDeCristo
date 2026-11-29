@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_MEDIUM_022",
+  "id": 1256,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién fue elegido para ocupar el lugar de Judas entre los apóstoles?",
+      "spoken": "¿Quién fue elegido para ocupar el lugar de Judas entre los apóstoles?",
+      "file": "prompt-463e2805c11a82e0.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

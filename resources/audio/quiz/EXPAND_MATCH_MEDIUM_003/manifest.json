@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MATCH_MEDIUM_003",
+  "id": 1628,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Relaciona cada familia levita con la responsabilidad que Números 3 le asigna.",
+      "spoken": "Relaciona cada familia levita con la responsabilidad que Números 3 le asigna.",
+      "file": "prompt-deed17f19052a1b1.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

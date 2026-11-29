@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ORDER_EASY_003",
+  "id": 1483,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Ordena el relato de Moisés ante la zarza ardiente.",
+      "spoken": "Ordena el relato de Moisés ante la zarza ardiente.",
+      "file": "prompt-bffaabbf543e04d5.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

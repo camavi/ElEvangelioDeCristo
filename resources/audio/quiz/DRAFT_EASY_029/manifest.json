@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_EASY_029",
+  "id": 1229,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "En la parábola, el padre se negó a recibir al hijo que regresó.",
+      "spoken": "En la parábola, el padre se negó a recibir al hijo que regresó.",
+      "file": "prompt-7fea77fd59d3dd77.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

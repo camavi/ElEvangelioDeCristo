@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_MEDIUM_032",
+  "id": 1266,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "Pablo y Silas cantaban himnos en la cárcel de Filipos.",
+      "spoken": "Pablo y Silas cantaban himnos en la cárcel de Filipos.",
+      "file": "prompt-1c3ce0913e03df5c.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

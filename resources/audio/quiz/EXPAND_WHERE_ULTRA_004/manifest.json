@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHERE_ULTRA_004",
+  "id": 1578,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Dónde se encontró Jonatán con David para fortalecer su mano en Dios?",
+      "spoken": "¿Dónde se encontró Jonatán con David para fortalecer su mano en Dios?",
+      "file": "prompt-8d39d6656b43bd9d.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

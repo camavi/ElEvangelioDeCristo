@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_HARD_029",
+  "id": 1297,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "Gedeón venció con un ejército final de treinta mil hombres.",
+      "spoken": "Gedeón venció con un ejército final de treinta mil hombres.",
+      "file": "prompt-6219f5fcddcf3d1e.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

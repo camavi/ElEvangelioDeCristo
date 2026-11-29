@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_EASY_002",
+  "id": 1202,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Cómo se llamaba la esposa de Adán?",
+      "spoken": "¿Cómo se llamaba la esposa de Adán?",
+      "file": "prompt-9182b45095a84d27.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

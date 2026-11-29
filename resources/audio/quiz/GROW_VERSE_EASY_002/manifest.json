@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_VERSE_EASY_002",
+  "id": 1735,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Lucas 15:17: «Y volviendo en sí, dijo: ¡Cuántos jornaleros en casa de mi ____ tienen abundancia de pan, y yo aquí perezco de hambre!»",
+      "spoken": "Completa literalmente Lucas capítulo 15, versículo 17: «Y volviendo en sí, dijo: ¡Cuántos jornaleros en casa de mi ____ tienen abundancia de pan, y yo aquí perezco de hambre!»",
+      "file": "prompt-7534d4af4e741cb6.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

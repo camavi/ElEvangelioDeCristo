@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_SPEAKER_HARD_004",
+  "id": 1536,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién dijo «Si Jehová hiciese ahora ventanas en el cielo, ¿sería esto así», al dudar del anuncio de alimentos baratos en Samaria?",
+      "spoken": "¿Quién dijo «Si Jehová hiciese ahora ventanas en el cielo, ¿sería esto así», al dudar del anuncio de alimentos baratos en Samaria?",
+      "file": "prompt-45d7132f8a976c68.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

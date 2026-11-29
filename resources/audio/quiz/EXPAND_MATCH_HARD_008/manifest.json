@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MATCH_HARD_008",
+  "id": 1642,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Relaciona cada iglesia de Apocalipsis 2 con un rasgo del mensaje dirigido a ella.",
+      "spoken": "Relaciona cada iglesia de Apocalipsis 2 con un rasgo del mensaje dirigido a ella.",
+      "file": "prompt-d3e0f2bc9b25d4f1.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

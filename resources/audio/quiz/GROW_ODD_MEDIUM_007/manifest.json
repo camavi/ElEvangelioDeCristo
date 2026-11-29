@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_ODD_MEDIUM_007",
+  "id": 1785,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "¿Cuál de estos fragmentos NO aparece literalmente en los versículos citados de Efesios 6:2; 6:3; 6:21?",
+      "spoken": "¿Cuál de estos fragmentos NO aparece literalmente en los versículos citados de Efesios capítulo 6, versículo 2; capítulo 6, versículo 3; capítulo 6, versículo 21?",
+      "file": "prompt-cc5ef06aac4f7fcb.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

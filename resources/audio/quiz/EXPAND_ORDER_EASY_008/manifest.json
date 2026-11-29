@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ORDER_EASY_008",
+  "id": 1488,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Ordena el relato de los diez leprosos de Lucas 17.",
+      "spoken": "Ordena el relato de los diez leprosos de Lucas 17.",
+      "file": "prompt-8788c3c4f43ae88e.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

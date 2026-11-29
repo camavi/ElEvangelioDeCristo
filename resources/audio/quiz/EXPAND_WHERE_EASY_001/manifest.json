@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHERE_EASY_001",
+  "id": 1549,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Cómo se llamó la ciudad donde Jehová confundió la lengua de sus habitantes?",
+      "spoken": "¿Cómo se llamó la ciudad donde Jehová confundió la lengua de sus habitantes?",
+      "file": "prompt-59235f85380cf40f.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

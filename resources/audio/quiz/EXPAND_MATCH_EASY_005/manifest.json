@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MATCH_EASY_005",
+  "id": 1621,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Relaciona cada bienaventuranza con la promesa que Mateo 5 le atribuye.",
+      "spoken": "Relaciona cada bienaventuranza con la promesa que Mateo 5 le atribuye.",
+      "file": "prompt-1524c072052c2c40.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

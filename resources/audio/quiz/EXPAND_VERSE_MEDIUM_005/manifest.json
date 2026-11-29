@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_VERSE_MEDIUM_005",
+  "id": 1460,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Job 19:25: «Yo sé que mi ____ vive,Y al fin se levantará sobre el polvo;»",
+      "spoken": "Completa literalmente Job capítulo 19, versículo 25: «Yo sé que mi ____ vive,Y al fin se levantará sobre el polvo;»",
+      "file": "prompt-587a02db68d24637.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

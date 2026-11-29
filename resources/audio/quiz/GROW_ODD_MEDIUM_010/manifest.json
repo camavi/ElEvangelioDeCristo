@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_ODD_MEDIUM_010",
+  "id": 1788,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Cuál de estos fragmentos NO aparece literalmente en los versículos citados de Proverbios 12:1; 12:6; 12:20?",
+      "spoken": "¿Cuál de estos fragmentos NO aparece literalmente en los versículos citados de Proverbios capítulo 12, versículo 1; capítulo 12, versículo 6; capítulo 12, versículo 20?",
+      "file": "prompt-f7f18f364b31c4a9.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

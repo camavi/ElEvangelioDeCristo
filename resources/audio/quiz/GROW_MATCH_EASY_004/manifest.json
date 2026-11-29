@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_MATCH_EASY_004",
+  "id": 1722,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Relaciona cada comienzo con su continuación literal en estos versículos de Juan 10:3; 14:11; 15:10; 15:11.",
+      "spoken": "Relaciona cada comienzo con su continuación literal en estos versículos de Juan capítulo 10, versículo 3; capítulo 14, versículo 11; capítulo 15, versículo 10; capítulo 15, versículo 11.",
+      "file": "prompt-f13b130bbecceef4.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

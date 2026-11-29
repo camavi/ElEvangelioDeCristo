@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ORDER_ULTRA_002",
+  "id": 1508,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Ordena la marcha de Balaam con su asna según Números 22.",
+      "spoken": "Ordena la marcha de Balaam con su asna según Números 22.",
+      "file": "prompt-1f0b0988b28b363e.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_ULTRA_023",
+  "id": 1325,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué colaborador dejó Pablo enfermo en Mileto?",
+      "spoken": "¿Qué colaborador dejó Pablo enfermo en Mileto?",
+      "file": "prompt-5cbc38c1849c7820.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

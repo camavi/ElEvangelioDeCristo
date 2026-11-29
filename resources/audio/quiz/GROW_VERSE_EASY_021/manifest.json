@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_VERSE_EASY_021",
+  "id": 1754,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Salmos 19:8: «Los mandamientos de Jehová son rectos, que alegran el ____;El precepto de Jehová es puro, que alumbra los ojos.»",
+      "spoken": "Completa literalmente Salmos capítulo 19, versículo 8: «Los mandamientos de Jehová son rectos, que alegran el ____;El precepto de Jehová es puro, que alumbra los ojos.»",
+      "file": "prompt-8e7cb46686c6f1c2.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

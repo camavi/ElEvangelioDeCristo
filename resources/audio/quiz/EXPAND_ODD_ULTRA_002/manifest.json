@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ODD_ULTRA_002",
+  "id": 1610,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué nombre NO está entre las hijas de Zelofehad enumeradas en Números 26:33?",
+      "spoken": "¿Qué nombre NO está entre las hijas de Zelofehad enumeradas en Números capítulo 26, versículo 33?",
+      "file": "prompt-bc4af797ed0b9568.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MULTI_ULTRA_005",
+  "id": 1681,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué detalles sobre Miguel aparecen en Judas 1:9?",
+      "spoken": "¿Qué detalles sobre Miguel aparecen en Judas capítulo 1, versículo 9?",
+      "file": "prompt-c10ac33ac3898db8.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

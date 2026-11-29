@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ORDER_ULTRA_004",
+  "id": 1510,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Ordena los hechos del anuncio de buenas noticias por los cuatro leprosos en Samaria.",
+      "spoken": "Ordena los hechos del anuncio de buenas noticias por los cuatro leprosos en Samaria.",
+      "file": "prompt-93954e43117e90ad.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

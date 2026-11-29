@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_MULTI_MEDIUM_004",
+  "id": 1767,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Selecciona todos los fragmentos que aparecen literalmente en los versículos citados de Salmos 62:7; 62:10; 62:12.",
+      "spoken": "Selecciona todos los fragmentos que aparecen literalmente en los versículos citados de Salmos capítulo 62, versículo 7; capítulo 62, versículo 10; capítulo 62, versículo 12.",
+      "file": "prompt-db93615bea885455.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

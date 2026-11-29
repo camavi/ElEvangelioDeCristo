@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHOAMI_ULTRA_007",
+  "id": 1445,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién soy? Era hija del rey Joram y hermana de Ocozías.",
+      "spoken": "¿Quién soy? Era hija del rey Joram y hermana de Ocozías.",
+      "file": "prompt-2655a46a61b81eea.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

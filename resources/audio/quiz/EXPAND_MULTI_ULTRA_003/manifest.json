@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MULTI_ULTRA_003",
+  "id": 1679,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Según 2 Juan 1:4-6, ¿qué caracteriza la exhortación que dirige el anciano?",
+      "spoken": "Según 2 Juan capítulo 1, versículo 4-6, ¿qué caracteriza la exhortación que dirige el anciano?",
+      "file": "prompt-29993e9a0c802af2.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

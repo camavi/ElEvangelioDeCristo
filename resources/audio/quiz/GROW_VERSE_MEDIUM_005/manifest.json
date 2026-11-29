@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_VERSE_MEDIUM_005",
+  "id": 1813,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Salmos 112:4: «Resplandeció en las tinieblas luz a los rectos;Es clemente, misericordioso y ____.»",
+      "spoken": "Completa literalmente Salmos capítulo 112, versículo 4: «Resplandeció en las tinieblas luz a los rectos;Es clemente, misericordioso y ____.»",
+      "file": "prompt-42d8257440b0ac94.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

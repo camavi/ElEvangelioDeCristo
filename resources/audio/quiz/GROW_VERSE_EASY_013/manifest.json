@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_VERSE_EASY_013",
+  "id": 1746,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Mateo 5:19: «De manera que cualquiera que quebrante uno de estos mandamientos muy pequeños, y así enseñe a los hombres, muy pequeño será llamado en el reino de los cielos; mas cualquiera que los haga y los enseñe, éste será llamado ____ en el reino de los cielos.»",
+      "spoken": "Completa literalmente Mateo capítulo 5, versículo 19: «De manera que cualquiera que quebrante uno de estos mandamientos muy pequeños, y así enseñe a los hombres, muy pequeño será llamado en el reino de los cielos; mas cualquiera que los haga y los enseñe, éste será llamado ____ en el reino de los cielos.»",
+      "file": "prompt-c63e18a62c2867b4.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

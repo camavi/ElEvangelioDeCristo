@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_EASY_021",
+  "id": 1221,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién subió a un árbol para ver a Jesús?",
+      "spoken": "¿Quién subió a un árbol para ver a Jesús?",
+      "file": "prompt-aef4d54d6f3ffe50.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

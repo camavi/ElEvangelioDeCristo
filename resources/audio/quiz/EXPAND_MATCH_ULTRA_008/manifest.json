@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MATCH_ULTRA_008",
+  "id": 1650,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Relaciona cada uno de los cuatro primeros cimientos de la ciudad con su piedra en Apocalipsis 21:19.",
+      "spoken": "Relaciona cada uno de los cuatro primeros cimientos de la ciudad con su piedra en Apocalipsis capítulo 21, versículo 19.",
+      "file": "prompt-4fe5482cf9fb75b0.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

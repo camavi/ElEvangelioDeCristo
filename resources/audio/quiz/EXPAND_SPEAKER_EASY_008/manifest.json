@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_SPEAKER_EASY_008",
+  "id": 1522,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién dijo «He aquí la sierva del Señor», al responder al anuncio del ángel?",
+      "spoken": "¿Quién dijo «He aquí la sierva del Señor», al responder al anuncio del ángel?",
+      "file": "prompt-b4f09fe630d9b1e2.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

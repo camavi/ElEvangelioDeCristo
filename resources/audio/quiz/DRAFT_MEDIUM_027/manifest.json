@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_MEDIUM_027",
+  "id": 1261,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "Salomón construyó el templo en Jerusalén.",
+      "spoken": "Salomón construyó el templo en Jerusalén.",
+      "file": "prompt-134a05cc138a1c1a.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

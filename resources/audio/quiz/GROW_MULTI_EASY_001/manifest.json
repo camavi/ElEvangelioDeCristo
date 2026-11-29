@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_MULTI_EASY_001",
+  "id": 1689,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "Selecciona todos los fragmentos que aparecen literalmente en los versículos citados de Juan 6:39; 6:52.",
+      "spoken": "Selecciona todos los fragmentos que aparecen literalmente en los versículos citados de Juan capítulo 6, versículo 39; capítulo 6, versículo 52.",
+      "file": "prompt-0256ecaa84097f2a.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

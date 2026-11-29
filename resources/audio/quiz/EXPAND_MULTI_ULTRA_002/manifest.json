@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MULTI_ULTRA_002",
+  "id": 1678,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué virtudes aparecen en la secuencia de 2 Pedro 1:5-7?",
+      "spoken": "¿Qué virtudes aparecen en la secuencia de 2 Pedro capítulo 1, versículo 5-7?",
+      "file": "prompt-3f32d80df4a003bc.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

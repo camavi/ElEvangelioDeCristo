@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_MULTI_MEDIUM_012",
+  "id": 1775,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Selecciona todos los fragmentos que aparecen literalmente en los versículos citados de Filipenses 3:6; 3:18; 3:21.",
+      "spoken": "Selecciona todos los fragmentos que aparecen literalmente en los versículos citados de Filipenses capítulo 3, versículo 6; capítulo 3, versículo 18; capítulo 3, versículo 21.",
+      "file": "prompt-781ef2fb02cf2127.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_EASY_005",
+  "id": 1205,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién fue la madre de Jesús?",
+      "spoken": "¿Quién fue la madre de Jesús?",
+      "file": "prompt-74b6eaafa33cb3f1.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

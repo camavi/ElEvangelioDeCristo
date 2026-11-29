@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_SPEAKER_EASY_001",
+  "id": 1515,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién dijo «Soy yo acaso guarda de mi hermano», cuando Dios le preguntó por Abel?",
+      "spoken": "¿Quién dijo «Soy yo acaso guarda de mi hermano», cuando Dios le preguntó por Abel?",
+      "file": "prompt-fed671631f23da70.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

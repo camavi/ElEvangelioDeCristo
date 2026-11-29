@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_MATCH_EASY_008",
+  "id": 1726,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Relaciona cada comienzo con su continuación literal en estos versículos de Juan 6:32; 10:5; 14:9; 15:8.",
+      "spoken": "Relaciona cada comienzo con su continuación literal en estos versículos de Juan capítulo 6, versículo 32; capítulo 10, versículo 5; capítulo 14, versículo 9; capítulo 15, versículo 8.",
+      "file": "prompt-592239855699d024.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

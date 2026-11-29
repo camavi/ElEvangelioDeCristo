@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_ULTRA_002",
+  "id": 1304,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿A qué tierra mandó Dios a Abraham para ofrecer a Isaac?",
+      "spoken": "¿A qué tierra mandó Dios a Abraham para ofrecer a Isaac?",
+      "file": "prompt-42db8fb0b6ccd2fc.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

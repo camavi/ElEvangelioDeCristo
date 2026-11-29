@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MATCH_HARD_006",
+  "id": 1640,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Relaciona cada participante del concilio de Hechos 15 con su intervención.",
+      "spoken": "Relaciona cada participante del concilio de Hechos 15 con su intervención.",
+      "file": "prompt-7d7c9b3eddf4972c.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_MULTI_EASY_007",
+  "id": 1695,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Selecciona todos los fragmentos que aparecen literalmente en los versículos citados de Proverbios 16:11; 16:27.",
+      "spoken": "Selecciona todos los fragmentos que aparecen literalmente en los versículos citados de Proverbios capítulo 16, versículo 11; capítulo 16, versículo 27.",
+      "file": "prompt-d8d29f63f174a370.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

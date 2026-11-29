@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_MULTI_HARD_001",
+  "id": 1839,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Selecciona todos los fragmentos que aparecen literalmente en los versículos citados de Eclesiastés 2:8; 2:21.",
+      "spoken": "Selecciona todos los fragmentos que aparecen literalmente en los versículos citados de Eclesiastés capítulo 2, versículo 8; capítulo 2, versículo 21.",
+      "file": "prompt-2fd124573dde5173.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

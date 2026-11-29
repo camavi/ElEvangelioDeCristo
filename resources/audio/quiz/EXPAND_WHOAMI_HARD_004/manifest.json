@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHOAMI_HARD_004",
+  "id": 1434,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién soy? Era profeta en Samaria.",
+      "spoken": "¿Quién soy? Era profeta en Samaria.",
+      "file": "prompt-b77288eb7b1f8841.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

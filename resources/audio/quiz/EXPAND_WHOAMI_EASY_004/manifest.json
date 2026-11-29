@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHOAMI_EASY_004",
+  "id": 1416,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién soy? Mi nombre anterior era Sarai.",
+      "spoken": "¿Quién soy? Mi nombre anterior era Sarai.",
+      "file": "prompt-83acf0c19665650a.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

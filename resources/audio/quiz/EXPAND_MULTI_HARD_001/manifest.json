@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MULTI_HARD_001",
+  "id": 1669,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué conductas hacia el hermano afligido reprueba Abdías 1:12-14?",
+      "spoken": "¿Qué conductas hacia el hermano afligido reprueba Abdías capítulo 1, versículo 12-14?",
+      "file": "prompt-eddd5fc7306a5c39.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

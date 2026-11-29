@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_HARD_031",
+  "id": 1299,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "El rey Josías comenzó a reinar a los cuarenta años.",
+      "spoken": "El rey Josías comenzó a reinar a los cuarenta años.",
+      "file": "prompt-17c7b9852de0b4d3.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

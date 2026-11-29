@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MULTI_HARD_003",
+  "id": 1671,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué contrastes del pueblo denuncia Hageo 1:6?",
+      "spoken": "¿Qué contrastes del pueblo denuncia Hageo capítulo 1, versículo 6?",
+      "file": "prompt-12e780d9b646a36d.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

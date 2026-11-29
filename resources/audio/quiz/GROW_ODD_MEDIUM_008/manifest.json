@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_ODD_MEDIUM_008",
+  "id": 1786,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Cuál de estos fragmentos NO aparece literalmente en los versículos citados de Proverbios 20:6; 20:7; 20:25?",
+      "spoken": "¿Cuál de estos fragmentos NO aparece literalmente en los versículos citados de Proverbios capítulo 20, versículo 6; capítulo 20, versículo 7; capítulo 20, versículo 25?",
+      "file": "prompt-979b1b6cbf026272.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

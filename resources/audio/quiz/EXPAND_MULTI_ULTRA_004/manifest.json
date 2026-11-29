@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MULTI_ULTRA_004",
+  "id": 1680,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué acciones atribuye 3 Juan 1:9-10 a Diótrefes?",
+      "spoken": "¿Qué acciones atribuye 3 Juan capítulo 1, versículo 9-10 a Diótrefes?",
+      "file": "prompt-bbd1dc628832a4b9.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

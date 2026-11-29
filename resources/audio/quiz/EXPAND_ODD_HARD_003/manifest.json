@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ODD_HARD_003",
+  "id": 1603,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Cuál NO figura entre las cinco ciudades filisteas enumeradas por sus tumores de oro en 1 Samuel 6:17?",
+      "spoken": "¿Cuál NO figura entre las cinco ciudades filisteas enumeradas por sus tumores de oro en 1 Samuel capítulo 6, versículo 17?",
+      "file": "prompt-adc98fa006ac6a91.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

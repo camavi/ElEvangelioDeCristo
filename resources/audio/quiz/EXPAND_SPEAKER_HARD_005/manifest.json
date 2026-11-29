@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_SPEAKER_HARD_005",
+  "id": 1537,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién dijo «¿Recibiremos de Dios el bien, y el mal no lo recibiremos?», al responder a su mujer?",
+      "spoken": "¿Quién dijo «¿Recibiremos de Dios el bien, y el mal no lo recibiremos?», al responder a su mujer?",
+      "file": "prompt-34e739112fa2b2dd.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

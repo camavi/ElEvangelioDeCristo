@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ODD_ULTRA_008",
+  "id": 1616,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué afirmación NO aparece en la descripción de Pérgamo de Apocalipsis 2:13?",
+      "spoken": "¿Qué afirmación NO aparece en la descripción de Pérgamo de Apocalipsis capítulo 2, versículo 13?",
+      "file": "prompt-bb9feadec90106d5.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

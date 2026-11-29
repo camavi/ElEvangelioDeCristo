@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_EASY_031",
+  "id": 1231,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "Noé entró en el arca acompañado por su familia.",
+      "spoken": "Noé entró en el arca acompañado por su familia.",
+      "file": "prompt-85595d21b081932b.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

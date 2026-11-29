@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_VERSE_EASY_004",
+  "id": 1450,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Isaías 40:31: «pero los que esperan a Jehová tendrán nuevas fuerzas; levantarán alas como las ____; correrán, y no se cansarán; caminarán, y no se fatigarán.»",
+      "spoken": "Completa literalmente Isaías capítulo 40, versículo 31: «pero los que esperan a Jehová tendrán nuevas fuerzas; levantarán alas como las ____; correrán, y no se cansarán; caminarán, y no se fatigarán.»",
+      "file": "prompt-594d2a9a30d5104f.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

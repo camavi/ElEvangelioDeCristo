@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ORDER_MEDIUM_004",
+  "id": 1493,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Ordena las acciones relacionadas con la señal del Jordán en Josué 4.",
+      "spoken": "Ordena las acciones relacionadas con la señal del Jordán en Josué 4.",
+      "file": "prompt-f6a1cb9174cafd72.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHERE_HARD_004",
+  "id": 1570,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿A qué ciudad mandó Jehová subir a David, donde lo ungieron rey sobre la casa de Judá?",
+      "spoken": "¿A qué ciudad mandó Jehová subir a David, donde lo ungieron rey sobre la casa de Judá?",
+      "file": "prompt-79acf55a51d7cf28.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

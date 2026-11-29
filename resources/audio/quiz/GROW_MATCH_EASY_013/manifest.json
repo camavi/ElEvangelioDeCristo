@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_MATCH_EASY_013",
+  "id": 1731,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Relaciona cada comienzo con su continuación literal en estos versículos de Juan 6:29; 6:41; 6:54; 10:20.",
+      "spoken": "Relaciona cada comienzo con su continuación literal en estos versículos de Juan capítulo 6, versículo 29; capítulo 6, versículo 41; capítulo 6, versículo 54; capítulo 10, versículo 20.",
+      "file": "prompt-41777f546f0ffaea.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ODD_EASY_002",
+  "id": 1584,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Cuál de estas acciones NO forma parte de las pruebas con aves que hizo Noé en Génesis 8:6-12?",
+      "spoken": "¿Cuál de estas acciones NO forma parte de las pruebas con aves que hizo Noé en Génesis capítulo 8, versículo 6-12?",
+      "file": "prompt-d14bd66a7901f2dc.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

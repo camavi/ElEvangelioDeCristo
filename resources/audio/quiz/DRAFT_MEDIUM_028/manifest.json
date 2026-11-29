@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_MEDIUM_028",
+  "id": 1262,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "En 1 Reyes 19, el relato afirma que Jehová estaba en el terremoto.",
+      "spoken": "En 1 Reyes 19, el relato afirma que Jehová estaba en el terremoto.",
+      "file": "prompt-da4dbb6cb057897f.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

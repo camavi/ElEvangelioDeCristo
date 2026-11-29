@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_VERSE_MEDIUM_002",
+  "id": 1457,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Deuteronomio 6:5: «Y amarás a Jehová tu Dios de todo tu ____, y de toda tu alma, y con todas tus fuerzas.»",
+      "spoken": "Completa literalmente Deuteronomio capítulo 6, versículo 5: «Y amarás a Jehová tu Dios de todo tu ____, y de toda tu alma, y con todas tus fuerzas.»",
+      "file": "prompt-14e542d476904aee.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

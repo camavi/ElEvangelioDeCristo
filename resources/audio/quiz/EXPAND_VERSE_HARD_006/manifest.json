@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_VERSE_HARD_006",
+  "id": 1470,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Jeremías 17:7: «Bendito el varón que confía en Jehová, y cuya ____ es Jehová.»",
+      "spoken": "Completa literalmente Jeremías capítulo 17, versículo 7: «Bendito el varón que confía en Jehová, y cuya ____ es Jehová.»",
+      "file": "prompt-fc87897ef6d01a7e.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

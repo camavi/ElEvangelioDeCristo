@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MATCH_EASY_003",
+  "id": 1619,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Relaciona cada señal inicial de Éxodo con el elemento o cambio que le corresponde.",
+      "spoken": "Relaciona cada señal inicial de Éxodo con el elemento o cambio que le corresponde.",
+      "file": "prompt-aa67a83c82693211.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

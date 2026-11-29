@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHOAMI_MEDIUM_007",
+  "id": 1428,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién soy? Había oído a Juan antes de seguir a Jesús.",
+      "spoken": "¿Quién soy? Había oído a Juan antes de seguir a Jesús.",
+      "file": "prompt-c4ae43ba68ff16ca.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

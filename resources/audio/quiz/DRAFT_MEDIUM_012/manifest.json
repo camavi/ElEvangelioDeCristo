@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_MEDIUM_012",
+  "id": 1246,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién recogió el manto de Elías después de que este fuera llevado al cielo?",
+      "spoken": "¿Quién recogió el manto de Elías después de que este fuera llevado al cielo?",
+      "file": "prompt-bb3e57201cd63d49.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

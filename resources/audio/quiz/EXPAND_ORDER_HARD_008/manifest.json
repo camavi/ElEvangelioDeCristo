@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ORDER_HARD_008",
+  "id": 1506,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Ordena el episodio del tumulto en Éfeso narrado en Hechos 19.",
+      "spoken": "Ordena el episodio del tumulto en Éfeso narrado en Hechos 19.",
+      "file": "prompt-21abc92c79d82314.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

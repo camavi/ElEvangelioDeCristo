@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ODD_ULTRA_004",
+  "id": 1612,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué nombre NO figura en la lista de acompañantes de Zorobabel en Esdras 2:2?",
+      "spoken": "¿Qué nombre NO figura en la lista de acompañantes de Zorobabel en Esdras capítulo 2, versículo 2?",
+      "file": "prompt-6ad681123988ebfb.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

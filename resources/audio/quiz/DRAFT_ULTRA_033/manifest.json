@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_ULTRA_033",
+  "id": 1335,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "En la transfiguración, Moisés y Elías hablaron con Jesús de su partida, que cumpliría en Jerusalén.",
+      "spoken": "En la transfiguración, Moisés y Elías hablaron con Jesús de su partida, que cumpliría en Jerusalén.",
+      "file": "prompt-1f526037b749e996.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_VERSE_MEDIUM_019",
+  "id": 1827,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Salmos 62:6: «Él ____ es mi roca y mi salvación.Es mi refugio, no resbalaré.»",
+      "spoken": "Completa literalmente Salmos capítulo 62, versículo 6: «Él ____ es mi roca y mi salvación.Es mi refugio, no resbalaré.»",
+      "file": "prompt-3d241d30bbe1d89c.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

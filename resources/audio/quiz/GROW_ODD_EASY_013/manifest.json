@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_ODD_EASY_013",
+  "id": 1716,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Cuál de estos fragmentos NO aparece literalmente en los versículos citados de Marcos 4:5; 4:18; 4:28?",
+      "spoken": "¿Cuál de estos fragmentos NO aparece literalmente en los versículos citados de Marcos capítulo 4, versículo 5; capítulo 4, versículo 18; capítulo 4, versículo 28?",
+      "file": "prompt-ed7dbe4f4d45327d.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

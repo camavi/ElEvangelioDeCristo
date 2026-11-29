@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_VERSE_MEDIUM_007",
+  "id": 1462,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Romanos 12:21: «No seas vencido de lo malo, sino vence con el ____ el mal.»",
+      "spoken": "Completa literalmente Romanos capítulo 12, versículo 21: «No seas vencido de lo malo, sino vence con el ____ el mal.»",
+      "file": "prompt-45c2fb33dbe643a5.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

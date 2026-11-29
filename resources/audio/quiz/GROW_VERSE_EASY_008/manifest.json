@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_VERSE_EASY_008",
+  "id": 1741,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Lucas 12:3: «Por tanto, todo lo que habéis dicho en ____, a la luz se oirá; y lo que habéis hablado al oído en los aposentos, se proclamará en las azoteas.»",
+      "spoken": "Completa literalmente Lucas capítulo 12, versículo 3: «Por tanto, todo lo que habéis dicho en ____, a la luz se oirá; y lo que habéis hablado al oído en los aposentos, se proclamará en las azoteas.»",
+      "file": "prompt-2fa5f935610083fe.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

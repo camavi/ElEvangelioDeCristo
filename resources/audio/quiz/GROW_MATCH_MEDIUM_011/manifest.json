@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_MATCH_MEDIUM_011",
+  "id": 1804,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "Relaciona cada comienzo con su continuación literal en estos versículos de 1 Corintios 1:23; 1:26; 1:28; 15:53.",
+      "spoken": "Relaciona cada comienzo con su continuación literal en estos versículos de 1 Corintios capítulo 1, versículo 23; capítulo 1, versículo 26; capítulo 1, versículo 28; capítulo 15, versículo 53.",
+      "file": "prompt-317dc51e28f2a13f.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

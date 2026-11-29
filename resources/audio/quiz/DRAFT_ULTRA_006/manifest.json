@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_ULTRA_006",
+  "id": 1308,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué sacerdote recibió un pacto de paz después de su celo en Números 25?",
+      "spoken": "¿Qué sacerdote recibió un pacto de paz después de su celo en Números 25?",
+      "file": "prompt-4e96522357d8fa9d.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

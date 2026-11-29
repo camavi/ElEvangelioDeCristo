@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHERE_EASY_008",
+  "id": 1556,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Según Hechos 2:1-2, ¿qué espacio llenó el estruendo como de viento en Pentecostés?",
+      "spoken": "Según Hechos capítulo 2, versículo 1-2, ¿qué espacio llenó el estruendo como de viento en Pentecostés?",
+      "file": "prompt-c50625b70c8a0e71.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

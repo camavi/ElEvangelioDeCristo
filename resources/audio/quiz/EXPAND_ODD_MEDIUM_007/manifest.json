@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ODD_MEDIUM_007",
+  "id": 1598,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué producto NO está entre los tres que Jesús menciona al hablar de diezmar en Mateo 23:23?",
+      "spoken": "¿Qué producto NO está entre los tres que Jesús menciona al hablar de diezmar en Mateo capítulo 23, versículo 23?",
+      "file": "prompt-996874207d7bcdca.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

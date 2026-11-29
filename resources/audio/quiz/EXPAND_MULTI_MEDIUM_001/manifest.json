@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MULTI_MEDIUM_001",
+  "id": 1660,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué ordena Levítico 19:9-10 al cosechar, pensando en los pobres y extranjeros?",
+      "spoken": "¿Qué ordena Levítico capítulo 19, versículo 9-10 al cosechar, pensando en los pobres y extranjeros?",
+      "file": "prompt-747753d4096bba40.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

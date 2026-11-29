@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHOAMI_MEDIUM_004",
+  "id": 1425,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién soy? Era moabita.",
+      "spoken": "¿Quién soy? Era moabita.",
+      "file": "prompt-ee6b32766f7a2720.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

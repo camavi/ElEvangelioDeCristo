@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MULTI_MEDIUM_005",
+  "id": 1664,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué ventajas de la compañía se describen en Eclesiastés 4:9-12?",
+      "spoken": "¿Qué ventajas de la compañía se describen en Eclesiastés capítulo 4, versículo 9-12?",
+      "file": "prompt-f0532a17c6603800.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

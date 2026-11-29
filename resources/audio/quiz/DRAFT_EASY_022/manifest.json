@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_EASY_022",
+  "id": 1222,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿A quién resucitó Jesús después de cuatro días en el sepulcro?",
+      "spoken": "¿A quién resucitó Jesús después de cuatro días en el sepulcro?",
+      "file": "prompt-1360e88e2b66057c.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

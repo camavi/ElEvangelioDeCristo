@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHOAMI_HARD_001",
+  "id": 1431,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién soy? Mi madre era viuda, de la tribu de Neftalí.",
+      "spoken": "¿Quién soy? Mi madre era viuda, de la tribu de Neftalí.",
+      "file": "prompt-d63896cec8ab14e5.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

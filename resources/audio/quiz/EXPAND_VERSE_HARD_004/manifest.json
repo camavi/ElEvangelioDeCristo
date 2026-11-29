@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_VERSE_HARD_004",
+  "id": 1468,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Proverbios 18:10: «Torre ____ es el nombre de Jehová;A él correrá el justo, y será levantado.»",
+      "spoken": "Completa literalmente Proverbios capítulo 18, versículo 10: «Torre ____ es el nombre de Jehová;A él correrá el justo, y será levantado.»",
+      "file": "prompt-8ccfbd6c6d513518.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

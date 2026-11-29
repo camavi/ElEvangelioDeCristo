@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHERE_HARD_008",
+  "id": 1574,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿En qué ciudad cayó Eutico desde un tercer piso durante el discurso de Pablo?",
+      "spoken": "¿En qué ciudad cayó Eutico desde un tercer piso durante el discurso de Pablo?",
+      "file": "prompt-492355475b060802.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

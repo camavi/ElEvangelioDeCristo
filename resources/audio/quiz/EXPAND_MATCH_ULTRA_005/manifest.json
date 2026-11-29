@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MATCH_ULTRA_005",
+  "id": 1647,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Relaciona cada grupo de repatriados con su número en Esdras 2.",
+      "spoken": "Relaciona cada grupo de repatriados con su número en Esdras 2.",
+      "file": "prompt-3bd84eb94562bfdd.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

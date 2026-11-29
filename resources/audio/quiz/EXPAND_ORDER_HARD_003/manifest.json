@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ORDER_HARD_003",
+  "id": 1501,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Ordena el episodio de Abigail camino al encuentro de David.",
+      "spoken": "Ordena el episodio de Abigail camino al encuentro de David.",
+      "file": "prompt-abfaadf002fbf2de.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ORDER_MEDIUM_002",
+  "id": 1491,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Ordena los hechos del primer combate de Israel contra Amalec en Refidim.",
+      "spoken": "Ordena los hechos del primer combate de Israel contra Amalec en Refidim.",
+      "file": "prompt-91db4df053622a65.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

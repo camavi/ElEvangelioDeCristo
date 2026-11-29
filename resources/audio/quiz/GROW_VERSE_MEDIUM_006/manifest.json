@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_VERSE_MEDIUM_006",
+  "id": 1814,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Romanos 14:21: «Bueno es no comer carne, ni beber vino, ni nada en que tu ____ tropiece, o se ofenda, o se debilite.»",
+      "spoken": "Completa literalmente Romanos capítulo 14, versículo 21: «Bueno es no comer carne, ni beber vino, ni nada en que tu ____ tropiece, o se ofenda, o se debilite.»",
+      "file": "prompt-3f38d0b017d929a1.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

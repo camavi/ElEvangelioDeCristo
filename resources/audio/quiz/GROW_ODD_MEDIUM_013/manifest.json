@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_ODD_MEDIUM_013",
+  "id": 1791,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Cuál de estos fragmentos NO aparece literalmente en los versículos citados de Filipenses 4:9; 4:15; 4:17?",
+      "spoken": "¿Cuál de estos fragmentos NO aparece literalmente en los versículos citados de Filipenses capítulo 4, versículo 9; capítulo 4, versículo 15; capítulo 4, versículo 17?",
+      "file": "prompt-01e01968c76b7dde.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

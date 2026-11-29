@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_MULTI_MEDIUM_002",
+  "id": 1765,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Selecciona todos los fragmentos que aparecen literalmente en los versículos citados de 1 Pedro 2:2; 2:9; 2:15.",
+      "spoken": "Selecciona todos los fragmentos que aparecen literalmente en los versículos citados de 1 Pedro capítulo 2, versículo 2; capítulo 2, versículo 9; capítulo 2, versículo 15.",
+      "file": "prompt-568973248b7683ef.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

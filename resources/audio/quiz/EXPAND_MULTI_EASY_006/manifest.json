@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MULTI_EASY_006",
+  "id": 1656,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué enseña Jesús a hacer respecto a los enemigos en Lucas 6:27-28?",
+      "spoken": "¿Qué enseña Jesús a hacer respecto a los enemigos en Lucas capítulo 6, versículo 27-28?",
+      "file": "prompt-fe856323f18265bf.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

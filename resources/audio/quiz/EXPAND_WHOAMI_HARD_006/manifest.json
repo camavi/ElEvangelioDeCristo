@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHOAMI_HARD_006",
+  "id": 1436,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién soy? Escuché el mensaje que Pablo pronunció en Atenas.",
+      "spoken": "¿Quién soy? Escuché el mensaje que Pablo pronunció en Atenas.",
+      "file": "prompt-5a6280b16a58248a.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

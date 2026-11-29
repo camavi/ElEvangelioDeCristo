@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHOAMI_HARD_008",
+  "id": 1438,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién soy? Pablo me presenta como hermana en la fe.",
+      "spoken": "¿Quién soy? Pablo me presenta como hermana en la fe.",
+      "file": "prompt-d8fd876fa24c1ee1.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

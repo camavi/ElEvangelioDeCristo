@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_SPEAKER_MEDIUM_005",
+  "id": 1528,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién dijo «no es difícil para Jehová salvar con muchos o con pocos», antes de avanzar con su escudero?",
+      "spoken": "¿Quién dijo «no es difícil para Jehová salvar con muchos o con pocos», antes de avanzar con su escudero?",
+      "file": "prompt-2f770a0d4070104d.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

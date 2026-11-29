@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_HARD_022",
+  "id": 1290,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién explicó con Priscila más exactamente el camino de Dios a Apolos?",
+      "spoken": "¿Quién explicó con Priscila más exactamente el camino de Dios a Apolos?",
+      "file": "prompt-3a553d9a60aafa56.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

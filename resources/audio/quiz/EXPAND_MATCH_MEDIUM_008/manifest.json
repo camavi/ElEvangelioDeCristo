@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MATCH_MEDIUM_008",
+  "id": 1633,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "Relaciona cada don o servicio de Romanos 12:6-8 con la manera de ejercerlo que indica el pasaje.",
+      "spoken": "Relaciona cada don o servicio de Romanos capítulo 12, versículo 6-8 con la manera de ejercerlo que indica el pasaje.",
+      "file": "prompt-f4a16379ea1e635b.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

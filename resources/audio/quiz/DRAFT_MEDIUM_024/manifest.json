@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_MEDIUM_024",
+  "id": 1258,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿En qué ciudad fueron llamados cristianos los discípulos por primera vez?",
+      "spoken": "¿En qué ciudad fueron llamados cristianos los discípulos por primera vez?",
+      "file": "prompt-bb49446fb431ec77.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

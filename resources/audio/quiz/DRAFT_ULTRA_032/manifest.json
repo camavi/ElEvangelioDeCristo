@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_ULTRA_032",
+  "id": 1334,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "La profetisa Ana pertenecía a la tribu de Judá.",
+      "spoken": "La profetisa Ana pertenecía a la tribu de Judá.",
+      "file": "prompt-64f9583ab5d1d04d.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

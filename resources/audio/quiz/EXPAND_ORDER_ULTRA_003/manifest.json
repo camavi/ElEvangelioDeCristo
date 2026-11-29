@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ORDER_ULTRA_003",
+  "id": 1509,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Ordena el episodio de Elías en Horeb según 1 Reyes 19.",
+      "spoken": "Ordena el episodio de Elías en Horeb según 1 Reyes 19.",
+      "file": "prompt-6fd32e334aa47ac9.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

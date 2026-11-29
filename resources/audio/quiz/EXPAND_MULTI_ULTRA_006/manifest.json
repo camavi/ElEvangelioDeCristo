@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MULTI_ULTRA_006",
+  "id": 1682,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Según 1 Timoteo 5:9-10, ¿qué criterios se mencionan para incluir a una viuda en la lista?",
+      "spoken": "Según 1 Timoteo capítulo 5, versículo 9-10, ¿qué criterios se mencionan para incluir a una viuda en la lista?",
+      "file": "prompt-0d497f3e2042ce35.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

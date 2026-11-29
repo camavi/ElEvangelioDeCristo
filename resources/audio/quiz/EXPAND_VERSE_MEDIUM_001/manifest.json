@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_VERSE_MEDIUM_001",
+  "id": 1456,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Éxodo 20:12: «Honra a tu padre y a tu madre, para que tus ____ se alarguen en la tierra que Jehová tu Dios te da.»",
+      "spoken": "Completa literalmente Éxodo capítulo 20, versículo 12: «Honra a tu padre y a tu madre, para que tus ____ se alarguen en la tierra que Jehová tu Dios te da.»",
+      "file": "prompt-7cc1d97cde1658a0.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_VERSE_EASY_004",
+  "id": 1737,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Juan 15:9: «Como el ____ me ha amado, así también yo os he amado; permaneced en mi amor.»",
+      "spoken": "Completa literalmente Juan capítulo 15, versículo 9: «Como el ____ me ha amado, así también yo os he amado; permaneced en mi amor.»",
+      "file": "prompt-c607d864887c2375.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

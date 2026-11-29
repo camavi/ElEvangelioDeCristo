@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHOAMI_EASY_007",
+  "id": 1419,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién soy? El relato me presenta como profetisa.",
+      "spoken": "¿Quién soy? El relato me presenta como profetisa.",
+      "file": "prompt-c20a3edcc2b2b25f.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

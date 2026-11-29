@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MATCH_MEDIUM_004",
+  "id": 1629,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "Relaciona cada episodio de Jueces con un detalle concreto de su relato.",
+      "spoken": "Relaciona cada episodio de Jueces con un detalle concreto de su relato.",
+      "file": "prompt-f6604ef37fb7a22e.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

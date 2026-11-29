@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_MATCH_MEDIUM_007",
+  "id": 1800,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Relaciona cada comienzo con su continuación literal en estos versículos de 1 Corintios 1:4; 1:9; 1:27; 15:41.",
+      "spoken": "Relaciona cada comienzo con su continuación literal en estos versículos de 1 Corintios capítulo 1, versículo 4; capítulo 1, versículo 9; capítulo 1, versículo 27; capítulo 15, versículo 41.",
+      "file": "prompt-5225f469ba00b39a.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

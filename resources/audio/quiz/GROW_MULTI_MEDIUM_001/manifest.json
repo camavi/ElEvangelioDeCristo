@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_MULTI_MEDIUM_001",
+  "id": 1764,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Selecciona todos los fragmentos que aparecen literalmente en los versículos citados de Salmos 103:6; 103:21.",
+      "spoken": "Selecciona todos los fragmentos que aparecen literalmente en los versículos citados de Salmos capítulo 103, versículo 6; capítulo 103, versículo 21.",
+      "file": "prompt-c2757cd4a5e3bf93.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

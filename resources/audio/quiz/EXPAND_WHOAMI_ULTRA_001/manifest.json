@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHOAMI_ULTRA_001",
+  "id": 1439,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién soy? Era un joven sentado en una ventana.",
+      "spoken": "¿Quién soy? Era un joven sentado en una ventana.",
+      "file": "prompt-da744b0f4e378caa.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

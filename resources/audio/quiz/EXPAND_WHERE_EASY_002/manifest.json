@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHERE_EASY_002",
+  "id": 1550,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿En qué lugar encontró la hija de Faraón la arquilla que contenía a Moisés?",
+      "spoken": "¿En qué lugar encontró la hija de Faraón la arquilla que contenía a Moisés?",
+      "file": "prompt-044973d5bef7182b.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ORDER_HARD_007",
+  "id": 1505,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Ordena la primera visión de Nabucodonosor interpretada por Daniel en el capítulo 2.",
+      "spoken": "Ordena la primera visión de Nabucodonosor interpretada por Daniel en el capítulo 2.",
+      "file": "prompt-1bb8b03dfab0b4b1.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

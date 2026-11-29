@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_VERSE_EASY_024",
+  "id": 1757,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Mateo 6:4: «para que sea tu limosna en secreto; y tu ____ que ve en lo secreto te recompensará en público.»",
+      "spoken": "Completa literalmente Mateo capítulo 6, versículo 4: «para que sea tu limosna en secreto; y tu ____ que ve en lo secreto te recompensará en público.»",
+      "file": "prompt-477b11fc46d55ae0.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

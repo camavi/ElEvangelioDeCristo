@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ODD_HARD_005",
+  "id": 1605,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Cuál NO está entre los sabios con quienes se compara a Salomón en 1 Reyes 4:31?",
+      "spoken": "¿Cuál NO está entre los sabios con quienes se compara a Salomón en 1 Reyes capítulo 4, versículo 31?",
+      "file": "prompt-f4a6a1c1807e90ea.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

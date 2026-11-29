@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHERE_MEDIUM_006",
+  "id": 1563,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿A qué ciudad de Judá llegó Elías y dejó allí a su criado al huir de Jezabel?",
+      "spoken": "¿A qué ciudad de Judá llegó Elías y dejó allí a su criado al huir de Jezabel?",
+      "file": "prompt-fe32b8c50789bb8d.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

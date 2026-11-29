@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_CLASSIC_HARD_001",
+  "id": 1687,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué mandó poner Isaías sobre la llaga de Ezequías en 2 Reyes 20:7?",
+      "spoken": "¿Qué mandó poner Isaías sobre la llaga de Ezequías en 2 Reyes capítulo 20, versículo 7?",
+      "file": "prompt-2b82a051b74e153f.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

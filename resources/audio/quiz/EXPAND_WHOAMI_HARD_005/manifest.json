@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHOAMI_HARD_005",
+  "id": 1435,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién soy? Soy hijo de Salatiel.",
+      "spoken": "¿Quién soy? Soy hijo de Salatiel.",
+      "file": "prompt-8777ef63a1a6e573.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

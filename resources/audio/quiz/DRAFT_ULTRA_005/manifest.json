@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_ULTRA_005",
+  "id": 1307,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿De quién era hijo Caleb, el compañero de Josué?",
+      "spoken": "¿De quién era hijo Caleb, el compañero de Josué?",
+      "file": "prompt-c32a9c4005990757.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

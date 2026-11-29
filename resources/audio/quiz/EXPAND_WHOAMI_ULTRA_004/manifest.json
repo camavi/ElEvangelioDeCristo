@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHOAMI_ULTRA_004",
+  "id": 1442,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién soy? Era arquita.",
+      "spoken": "¿Quién soy? Era arquita.",
+      "file": "prompt-4911bacaa2cbe7d9.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

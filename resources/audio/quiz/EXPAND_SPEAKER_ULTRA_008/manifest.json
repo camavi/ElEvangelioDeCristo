@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_SPEAKER_ULTRA_008",
+  "id": 1548,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién dijo «Ahora vete; pero cuando tenga oportunidad te llamaré», al oír a Pablo hablar de justicia, templanza y juicio?",
+      "spoken": "¿Quién dijo «Ahora vete; pero cuando tenga oportunidad te llamaré», al oír a Pablo hablar de justicia, templanza y juicio?",
+      "file": "prompt-2750fe9ec3ecd565.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

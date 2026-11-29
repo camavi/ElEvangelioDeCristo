@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MULTI_HARD_005",
+  "id": 1673,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué exhortaciones aparecen en 1 Tesalonicenses 5:16-18?",
+      "spoken": "¿Qué exhortaciones aparecen en 1 Tesalonicenses capítulo 5, versículo 16-18?",
+      "file": "prompt-e09cc81288996e3d.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

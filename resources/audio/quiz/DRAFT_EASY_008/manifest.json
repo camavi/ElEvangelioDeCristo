@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_EASY_008",
+  "id": 1208,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿En qué río fue bautizado Jesús?",
+      "spoken": "¿En qué río fue bautizado Jesús?",
+      "file": "prompt-ee21577e03fff1fc.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

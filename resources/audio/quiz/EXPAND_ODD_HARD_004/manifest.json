@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ODD_HARD_004",
+  "id": 1604,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué nombre NO aparece en la lista de hijos nacidos a David en Hebrón de 2 Samuel 3:2-5?",
+      "spoken": "¿Qué nombre NO aparece en la lista de hijos nacidos a David en Hebrón de 2 Samuel capítulo 3, versículo 2-5?",
+      "file": "prompt-f42c6cf208e5d827.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

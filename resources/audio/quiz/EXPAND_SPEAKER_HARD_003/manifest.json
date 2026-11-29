@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_SPEAKER_HARD_003",
+  "id": 1535,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién dijo «Da, pues, a tu siervo corazón entendido para juzgar a tu pueblo», al recibir de Dios la oportunidad de pedir?",
+      "spoken": "¿Quién dijo «Da, pues, a tu siervo corazón entendido para juzgar a tu pueblo», al recibir de Dios la oportunidad de pedir?",
+      "file": "prompt-4cd7846b0f3ea165.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_VERSE_MEDIUM_018",
+  "id": 1826,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Gálatas 5:5: «Pues nosotros por el Espíritu aguardamos por fe la esperanza de la ____;»",
+      "spoken": "Completa literalmente Gálatas capítulo 5, versículo 5: «Pues nosotros por el Espíritu aguardamos por fe la esperanza de la ____;»",
+      "file": "prompt-9f4c215c2785b8de.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

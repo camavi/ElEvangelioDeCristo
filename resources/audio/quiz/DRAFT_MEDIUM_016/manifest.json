@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_MEDIUM_016",
+  "id": 1250,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién visitó a Jesús de noche para conversar con Él?",
+      "spoken": "¿Quién visitó a Jesús de noche para conversar con Él?",
+      "file": "prompt-03cb2549ecfba705.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

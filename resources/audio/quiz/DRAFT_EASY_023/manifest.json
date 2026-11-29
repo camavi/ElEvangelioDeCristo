@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_EASY_023",
+  "id": 1223,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Cómo se llamaba la hermana de Marta que escuchaba a Jesús a sus pies?",
+      "spoken": "¿Cómo se llamaba la hermana de Marta que escuchaba a Jesús a sus pies?",
+      "file": "prompt-e55ef3cd40a382b7.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

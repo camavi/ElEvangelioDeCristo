@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MATCH_EASY_007",
+  "id": 1623,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Relaciona cada situación de Lucas 15 con el detalle que le corresponde.",
+      "spoken": "Relaciona cada situación de Lucas 15 con el detalle que le corresponde.",
+      "file": "prompt-bc580cca380ecb7c.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

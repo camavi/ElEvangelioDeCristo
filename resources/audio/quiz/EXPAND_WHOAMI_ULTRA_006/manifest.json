@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHOAMI_ULTRA_006",
+  "id": 1444,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién soy? Era edomita.",
+      "spoken": "¿Quién soy? Era edomita.",
+      "file": "prompt-e45299c5439712ca.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_ODD_MEDIUM_005",
+  "id": 1783,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Cuál de estos fragmentos NO aparece literalmente en los versículos citados de Filipenses 1:2; 1:9; 1:15?",
+      "spoken": "¿Cuál de estos fragmentos NO aparece literalmente en los versículos citados de Filipenses capítulo 1, versículo 2; capítulo 1, versículo 9; capítulo 1, versículo 15?",
+      "file": "prompt-150f7cba8a2a064f.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

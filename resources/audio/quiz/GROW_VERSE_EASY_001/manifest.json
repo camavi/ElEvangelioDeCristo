@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_VERSE_EASY_001",
+  "id": 1734,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Juan 6:2: «Y le ____ gran multitud, porque veían las señales que hacía en los enfermos.»",
+      "spoken": "Completa literalmente Juan capítulo 6, versículo 2: «Y le ____ gran multitud, porque veían las señales que hacía en los enfermos.»",
+      "file": "prompt-4d009e06cbad780c.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

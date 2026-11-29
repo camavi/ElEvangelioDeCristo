@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_HARD_021",
+  "id": 1289,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué mujer vendedora de púrpura escuchó a Pablo en Filipos?",
+      "spoken": "¿Qué mujer vendedora de púrpura escuchó a Pablo en Filipos?",
+      "file": "prompt-b03a502354931f5a.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

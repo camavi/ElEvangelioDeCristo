@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_SPEAKER_ULTRA_005",
+  "id": 1545,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién dijo «Bien», al responder la sunamita a las preguntas sobre ella, su marido y su hijo?",
+      "spoken": "¿Quién dijo «Bien», al responder la sunamita a las preguntas sobre ella, su marido y su hijo?",
+      "file": "prompt-58406afd0617097c.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

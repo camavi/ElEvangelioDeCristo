@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_ODD_EASY_012",
+  "id": 1715,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Cuál de estos fragmentos NO aparece literalmente en los versículos citados de Salmos 46:5; 46:9; 46:10?",
+      "spoken": "¿Cuál de estos fragmentos NO aparece literalmente en los versículos citados de Salmos capítulo 46, versículo 5; capítulo 46, versículo 9; capítulo 46, versículo 10?",
+      "file": "prompt-25014211ff5cf768.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

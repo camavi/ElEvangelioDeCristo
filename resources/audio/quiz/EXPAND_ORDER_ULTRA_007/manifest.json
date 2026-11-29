@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ORDER_ULTRA_007",
+  "id": 1513,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Ordena los primeros sucesos del naufragio junto a Malta en Hechos 28.",
+      "spoken": "Ordena los primeros sucesos del naufragio junto a Malta en Hechos 28.",
+      "file": "prompt-a0499abd2c28c4df.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

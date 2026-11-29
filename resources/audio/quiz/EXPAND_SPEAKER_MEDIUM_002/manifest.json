@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_SPEAKER_MEDIUM_002",
+  "id": 1525,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién dijo «soy tardo en el habla y torpe de lengua», al presentar una objeción a su envío?",
+      "spoken": "¿Quién dijo «soy tardo en el habla y torpe de lengua», al presentar una objeción a su envío?",
+      "file": "prompt-f43dea6549754357.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_MULTI_EASY_014",
+  "id": 1702,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Selecciona todos los fragmentos que aparecen literalmente en los versículos citados de Marcos 4:30; 4:34; 4:41.",
+      "spoken": "Selecciona todos los fragmentos que aparecen literalmente en los versículos citados de Marcos capítulo 4, versículo 30; capítulo 4, versículo 34; capítulo 4, versículo 41.",
+      "file": "prompt-3cd0a1dc75155871.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

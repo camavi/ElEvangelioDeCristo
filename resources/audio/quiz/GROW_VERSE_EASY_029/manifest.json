@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_VERSE_EASY_029",
+  "id": 1762,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Mateo 6:33: «Mas buscad primeramente el reino de Dios y su ____, y todas estas cosas os serán añadidas.»",
+      "spoken": "Completa literalmente Mateo capítulo 6, versículo 33: «Mas buscad primeramente el reino de Dios y su ____, y todas estas cosas os serán añadidas.»",
+      "file": "prompt-9ddc5a6ba074ca2f.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

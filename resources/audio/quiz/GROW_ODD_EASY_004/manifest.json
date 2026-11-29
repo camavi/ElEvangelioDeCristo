@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_ODD_EASY_004",
+  "id": 1707,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Cuál de estos fragmentos NO aparece literalmente en los versículos citados de Juan 6:22; 6:27; 6:66?",
+      "spoken": "¿Cuál de estos fragmentos NO aparece literalmente en los versículos citados de Juan capítulo 6, versículo 22; capítulo 6, versículo 27; capítulo 6, versículo 66?",
+      "file": "prompt-142c9d369780d688.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

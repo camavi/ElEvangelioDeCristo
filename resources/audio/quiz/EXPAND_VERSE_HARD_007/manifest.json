@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_VERSE_HARD_007",
+  "id": 1471,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Efesios 6:17: «Y tomad el yelmo de la salvación, y la espada del ____, que es la palabra de Dios;»",
+      "spoken": "Completa literalmente Efesios capítulo 6, versículo 17: «Y tomad el yelmo de la salvación, y la espada del ____, que es la palabra de Dios;»",
+      "file": "prompt-9964c09e84c024ed.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

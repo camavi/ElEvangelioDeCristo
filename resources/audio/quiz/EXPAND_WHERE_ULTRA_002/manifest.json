@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHERE_ULTRA_002",
+  "id": 1576,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿En qué lugar murió y fue sepultada María, la hermana de Moisés?",
+      "spoken": "¿En qué lugar murió y fue sepultada María, la hermana de Moisés?",
+      "file": "prompt-09edb7ddeb9ed83b.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

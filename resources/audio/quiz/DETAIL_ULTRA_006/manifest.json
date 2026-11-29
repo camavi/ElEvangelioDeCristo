@@ -1,0 +1,15 @@
+{
+  "ref": "DETAIL_ULTRA_006",
+  "id": 1348,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Según Juan 21:11, ¿qué ocurrió con la red llena de ciento cincuenta y tres peces grandes?",
+      "spoken": "Según Juan capítulo 21, versículo 11, ¿qué ocurrió con la red llena de ciento cincuenta y tres peces grandes?",
+      "file": "prompt-eadc1ece4f61a700.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MATCH_HARD_003",
+  "id": 1637,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "Relaciona cada grupo de servicio con el nombre o número citado en 1 Crónicas 25–26.",
+      "spoken": "Relaciona cada grupo de servicio con el nombre o número citado en 1 Crónicas 25–26.",
+      "file": "prompt-d30629f932ed15a1.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

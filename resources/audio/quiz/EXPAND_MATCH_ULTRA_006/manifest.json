@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MATCH_ULTRA_006",
+  "id": 1648,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Relaciona cada símbolo de Ezequiel con la acción o explicación que el pasaje le atribuye.",
+      "spoken": "Relaciona cada símbolo de Ezequiel con la acción o explicación que el pasaje le atribuye.",
+      "file": "prompt-958717a2eb454c95.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

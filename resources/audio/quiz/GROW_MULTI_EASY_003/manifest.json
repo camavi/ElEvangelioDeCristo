@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_MULTI_EASY_003",
+  "id": 1691,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Selecciona todos los fragmentos que aparecen literalmente en los versículos citados de Mateo 11:3; 11:18.",
+      "spoken": "Selecciona todos los fragmentos que aparecen literalmente en los versículos citados de Mateo capítulo 11, versículo 3; capítulo 11, versículo 18.",
+      "file": "prompt-8b5ff60614c853df.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

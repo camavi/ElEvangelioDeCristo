@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHERE_MEDIUM_002",
+  "id": 1559,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Cómo se llamaba el lugar cuyas aguas eran amargas y fueron endulzadas después de arrojar un árbol?",
+      "spoken": "¿Cómo se llamaba el lugar cuyas aguas eran amargas y fueron endulzadas después de arrojar un árbol?",
+      "file": "prompt-c2dcce802c100c95.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

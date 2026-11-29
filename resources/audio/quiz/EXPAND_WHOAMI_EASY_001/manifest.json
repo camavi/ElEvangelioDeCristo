@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHOAMI_EASY_001",
+  "id": 1413,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién soy? Mi nombre se relaciona con ser madre de los vivientes.",
+      "spoken": "¿Quién soy? Mi nombre se relaciona con ser madre de los vivientes.",
+      "file": "prompt-ed4cc194a0917703.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

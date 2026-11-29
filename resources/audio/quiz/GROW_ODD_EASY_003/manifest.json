@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_ODD_EASY_003",
+  "id": 1706,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Cuál de estos fragmentos NO aparece literalmente en los versículos citados de Mateo 7:6; 7:9; 7:19?",
+      "spoken": "¿Cuál de estos fragmentos NO aparece literalmente en los versículos citados de Mateo capítulo 7, versículo 6; capítulo 7, versículo 9; capítulo 7, versículo 19?",
+      "file": "prompt-bc13cd2ceddbb2eb.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

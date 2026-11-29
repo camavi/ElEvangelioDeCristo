@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHERE_HARD_002",
+  "id": 1568,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué valle recibió su nombre tras el juicio relacionado con Acán?",
+      "spoken": "¿Qué valle recibió su nombre tras el juicio relacionado con Acán?",
+      "file": "prompt-5117df4f0788d58b.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

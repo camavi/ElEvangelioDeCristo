@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_MULTI_EASY_011",
+  "id": 1699,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Selecciona todos los fragmentos que aparecen literalmente en los versículos citados de Lucas 12:29; 12:38.",
+      "spoken": "Selecciona todos los fragmentos que aparecen literalmente en los versículos citados de Lucas capítulo 12, versículo 29; capítulo 12, versículo 38.",
+      "file": "prompt-426068f0d1b3ac89.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

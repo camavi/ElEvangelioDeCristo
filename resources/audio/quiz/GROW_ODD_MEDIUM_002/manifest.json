@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_ODD_MEDIUM_002",
+  "id": 1780,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Cuál de estos fragmentos NO aparece literalmente en los versículos citados de Salmos 62:1; 62:5; 62:8?",
+      "spoken": "¿Cuál de estos fragmentos NO aparece literalmente en los versículos citados de Salmos capítulo 62, versículo 1; capítulo 62, versículo 5; capítulo 62, versículo 8?",
+      "file": "prompt-27ce5b8b09ec9bfe.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

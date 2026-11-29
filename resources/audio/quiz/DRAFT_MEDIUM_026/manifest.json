@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_MEDIUM_026",
+  "id": 1260,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "Rut decidió acompañar a Noemí y hacer suyo a su pueblo.",
+      "spoken": "Rut decidió acompañar a Noemí y hacer suyo a su pueblo.",
+      "file": "prompt-70f3b5646dfd046b.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

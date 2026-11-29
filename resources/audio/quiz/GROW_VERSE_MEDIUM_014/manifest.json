@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_VERSE_MEDIUM_014",
+  "id": 1822,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Colosenses 3:4: «Cuando Cristo, vuestra vida, se manifieste, entonces vosotros también seréis manifestados con él en ____.»",
+      "spoken": "Completa literalmente Colosenses capítulo 3, versículo 4: «Cuando Cristo, vuestra vida, se manifieste, entonces vosotros también seréis manifestados con él en ____.»",
+      "file": "prompt-6c3d0c63dc5b483e.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

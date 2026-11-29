@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ORDER_MEDIUM_007",
+  "id": 1496,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Ordena la preparación de Nehemías para viajar a Jerusalén.",
+      "spoken": "Ordena la preparación de Nehemías para viajar a Jerusalén.",
+      "file": "prompt-e7939b254e9c1675.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

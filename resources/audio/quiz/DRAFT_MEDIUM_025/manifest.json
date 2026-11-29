@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_MEDIUM_025",
+  "id": 1259,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "Moisés entró con Josué en la tierra prometida.",
+      "spoken": "Moisés entró con Josué en la tierra prometida.",
+      "file": "prompt-2a8f0aac8ebde76c.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

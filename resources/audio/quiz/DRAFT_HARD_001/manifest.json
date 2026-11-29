@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_HARD_001",
+  "id": 1269,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué rey de Salem bendijo a Abram?",
+      "spoken": "¿Qué rey de Salem bendijo a Abram?",
+      "file": "prompt-d08f51bb54dd0c96.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

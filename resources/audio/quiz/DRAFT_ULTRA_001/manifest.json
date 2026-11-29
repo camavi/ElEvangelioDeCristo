@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_ULTRA_001",
+  "id": 1303,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Cómo se llamaba la mujer con la que Abraham se casó según Génesis 25:1?",
+      "spoken": "¿Cómo se llamaba la mujer con la que Abraham se casó según Génesis capítulo 25, versículo 1?",
+      "file": "prompt-846d4d7a9089eef4.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

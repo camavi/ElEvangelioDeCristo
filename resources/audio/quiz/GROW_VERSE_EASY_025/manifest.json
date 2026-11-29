@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_VERSE_EASY_025",
+  "id": 1758,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Proverbios 16:22: «Manantial de vida es el ____ al que lo posee;Mas la erudición de los necios es necedad.»",
+      "spoken": "Completa literalmente Proverbios capítulo 16, versículo 22: «Manantial de vida es el ____ al que lo posee;Mas la erudición de los necios es necedad.»",
+      "file": "prompt-7b82162d27a378a0.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

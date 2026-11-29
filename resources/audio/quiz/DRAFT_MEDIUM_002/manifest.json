@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_MEDIUM_002",
+  "id": 1236,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué nuevo nombre recibió Jacob?",
+      "spoken": "¿Qué nuevo nombre recibió Jacob?",
+      "file": "prompt-3142979405d1c532.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

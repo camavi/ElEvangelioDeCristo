@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHOAMI_MEDIUM_001",
+  "id": 1422,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién soy? El relato describe mis ojos como delicados.",
+      "spoken": "¿Quién soy? El relato describe mis ojos como delicados.",
+      "file": "prompt-1a0cbd442c957bb6.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_MEDIUM_030",
+  "id": 1264,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "Jesús contó una parábola sobre diez vírgenes que esperaban al esposo.",
+      "spoken": "Jesús contó una parábola sobre diez vírgenes que esperaban al esposo.",
+      "file": "prompt-a1ff94397a1c1894.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

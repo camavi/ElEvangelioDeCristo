@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_VERSE_ULTRA_008",
+  "id": 1480,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Malaquías 3:10: «Traed todos los diezmos al ____ y haya alimento en mi casa; y probadme ahora en esto, dice Jehová de los ejércitos, si no os abriré las ventanas de los cielos, y derramaré sobre vosotros bendición hasta que sobreabunde.»",
+      "spoken": "Completa literalmente Malaquías capítulo 3, versículo 10: «Traed todos los diezmos al ____ y haya alimento en mi casa; y probadme ahora en esto, dice Jehová de los ejércitos, si no os abriré las ventanas de los cielos, y derramaré sobre vosotros bendición hasta que sobreabunde.»",
+      "file": "prompt-dbe2c051b94ca6b2.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

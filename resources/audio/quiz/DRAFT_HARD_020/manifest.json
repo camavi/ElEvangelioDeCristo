@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_HARD_020",
+  "id": 1288,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué centurión recibió a Pedro en Cesarea?",
+      "spoken": "¿Qué centurión recibió a Pedro en Cesarea?",
+      "file": "prompt-dd1f2c7ae82c4ff9.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

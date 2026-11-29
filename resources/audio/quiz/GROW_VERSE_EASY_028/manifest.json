@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_VERSE_EASY_028",
+  "id": 1761,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Lucas 6:49: «Mas el que oyó y no hizo, semejante es al hombre que edificó su casa sobre tierra, sin fundamento; contra la cual el río dio con ímpetu, y luego cayó, y fue ____ la ruina de aquella casa.»",
+      "spoken": "Completa literalmente Lucas capítulo 6, versículo 49: «Mas el que oyó y no hizo, semejante es al hombre que edificó su casa sobre tierra, sin fundamento; contra la cual el río dio con ímpetu, y luego cayó, y fue ____ la ruina de aquella casa.»",
+      "file": "prompt-fd9f4872831d2db3.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

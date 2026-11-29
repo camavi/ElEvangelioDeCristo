@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ORDER_MEDIUM_009",
+  "id": 1498,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Ordena el viaje de Felipe y el eunuco según Hechos 8.",
+      "spoken": "Ordena el viaje de Felipe y el eunuco según Hechos 8.",
+      "file": "prompt-a009b25f6a59b6a8.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

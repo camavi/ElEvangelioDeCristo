@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_ULTRA_022",
+  "id": 1324,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién era la madre de Juan, llamado Marcos, en cuya casa se reunían para orar?",
+      "spoken": "¿Quién era la madre de Juan, llamado Marcos, en cuya casa se reunían para orar?",
+      "file": "prompt-532621554edac64a.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

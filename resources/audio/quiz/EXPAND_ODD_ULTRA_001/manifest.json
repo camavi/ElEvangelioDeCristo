@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ODD_ULTRA_001",
+  "id": 1609,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Cuál NO está entre los hijos directos de Cus enumerados en Génesis 10:7?",
+      "spoken": "¿Cuál NO está entre los hijos directos de Cus enumerados en Génesis capítulo 10, versículo 7?",
+      "file": "prompt-dfa298db10306527.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

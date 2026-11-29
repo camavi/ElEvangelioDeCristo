@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_EASY_010",
+  "id": 1210,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿A quiénes anunció un ángel el nacimiento de Jesús en el campo?",
+      "spoken": "¿A quiénes anunció un ángel el nacimiento de Jesús en el campo?",
+      "file": "prompt-b6cdf93fcd9f8508.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_VERSE_MEDIUM_017",
+  "id": 1825,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Romanos 15:30: «Pero os ruego, hermanos, por nuestro Señor Jesucristo y por el amor del ____, que me ayudéis orando por mí a Dios,»",
+      "spoken": "Completa literalmente Romanos capítulo 15, versículo 30: «Pero os ruego, hermanos, por nuestro Señor Jesucristo y por el amor del ____, que me ayudéis orando por mí a Dios,»",
+      "file": "prompt-52bfa5bc0103f2e0.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

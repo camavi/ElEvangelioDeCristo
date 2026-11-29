@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_ULTRA_018",
+  "id": 1320,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién era el padre del profeta Joel?",
+      "spoken": "¿Quién era el padre del profeta Joel?",
+      "file": "prompt-c73c2b34b81d0324.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

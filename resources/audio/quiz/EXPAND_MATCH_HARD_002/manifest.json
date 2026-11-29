@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MATCH_HARD_002",
+  "id": 1636,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Relaciona cada piedra preciosa de la primera hilera del pectoral y su posición, y el material de sus engastes.",
+      "spoken": "Relaciona cada piedra preciosa de la primera hilera del pectoral y su posición, y el material de sus engastes.",
+      "file": "prompt-a399ea8d7240b9c8.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

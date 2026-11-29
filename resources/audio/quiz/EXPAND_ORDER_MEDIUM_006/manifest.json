@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ORDER_MEDIUM_006",
+  "id": 1495,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Ordena la recuperación del hacha en tiempos de Eliseo.",
+      "spoken": "Ordena la recuperación del hacha en tiempos de Eliseo.",
+      "file": "prompt-bdb8517d58ff173e.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHERE_ULTRA_001",
+  "id": 1575,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿En qué valle salió el rey de Sodoma al encuentro de Abram después de su victoria?",
+      "spoken": "¿En qué valle salió el rey de Sodoma al encuentro de Abram después de su victoria?",
+      "file": "prompt-36f0c2b2a9c11590.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_VERSE_EASY_011",
+  "id": 1744,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Salmos 34:8: «Gustad, y ved que es bueno Jehová;Dichoso el ____ que confía en él.»",
+      "spoken": "Completa literalmente Salmos capítulo 34, versículo 8: «Gustad, y ved que es bueno Jehová;Dichoso el ____ que confía en él.»",
+      "file": "prompt-56cefc0ab161a924.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

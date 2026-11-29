@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_ODD_EASY_001",
+  "id": 1704,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Cuál de estos fragmentos NO aparece literalmente en los versículos citados de Proverbios 16:9; 16:21; 16:28?",
+      "spoken": "¿Cuál de estos fragmentos NO aparece literalmente en los versículos citados de Proverbios capítulo 16, versículo 9; capítulo 16, versículo 21; capítulo 16, versículo 28?",
+      "file": "prompt-c809696d6b19d66d.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

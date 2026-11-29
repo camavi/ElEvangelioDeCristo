@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_HARD_026",
+  "id": 1294,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "Abraham recibió gratuitamente la cueva de Macpela, sin pagar por ella.",
+      "spoken": "Abraham recibió gratuitamente la cueva de Macpela, sin pagar por ella.",
+      "file": "prompt-9de359c37b377a74.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_MATCH_EASY_006",
+  "id": 1724,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Relaciona cada comienzo con su continuación literal en estos versículos de Juan 10:40; 14:21; 14:22; 14:30.",
+      "spoken": "Relaciona cada comienzo con su continuación literal en estos versículos de Juan capítulo 10, versículo 40; capítulo 14, versículo 21; capítulo 14, versículo 22; capítulo 14, versículo 30.",
+      "file": "prompt-9e28f176195add0e.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

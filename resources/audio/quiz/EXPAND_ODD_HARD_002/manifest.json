@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ODD_HARD_002",
+  "id": 1602,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué detalle NO forma parte de las dos piedras de las hombreras del efod en Éxodo 28:9-12?",
+      "spoken": "¿Qué detalle NO forma parte de las dos piedras de las hombreras del efod en Éxodo capítulo 28, versículo 9-12?",
+      "file": "prompt-886eff268f9d351e.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

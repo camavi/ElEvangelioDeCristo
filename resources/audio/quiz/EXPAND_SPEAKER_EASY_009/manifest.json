@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_SPEAKER_EASY_009",
+  "id": 1523,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién dijo «Acuérdate de mí cuando vengas en tu reino», mientras Jesús estaba crucificado?",
+      "spoken": "¿Quién dijo «Acuérdate de mí cuando vengas en tu reino», mientras Jesús estaba crucificado?",
+      "file": "prompt-6391813d49ff4a4e.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

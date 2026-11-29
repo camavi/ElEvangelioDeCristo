@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_VERSE_ULTRA_005",
+  "id": 1477,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Miqueas 6:8: «Oh hombre, él te ha declarado lo que es bueno, y qué pide Jehová de ti: solamente hacer justicia, y amar misericordia, y ____ ante tu Dios.»",
+      "spoken": "Completa literalmente Miqueas capítulo 6, versículo 8: «Oh hombre, él te ha declarado lo que es bueno, y qué pide Jehová de ti: solamente hacer justicia, y amar misericordia, y ____ ante tu Dios.»",
+      "file": "prompt-301270c42deaf8c8.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

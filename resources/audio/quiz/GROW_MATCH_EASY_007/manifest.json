@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_MATCH_EASY_007",
+  "id": 1725,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "Relaciona cada comienzo con su continuación literal en estos versículos de Juan 6:15; 6:17; 6:65; 15:21.",
+      "spoken": "Relaciona cada comienzo con su continuación literal en estos versículos de Juan capítulo 6, versículo 15; capítulo 6, versículo 17; capítulo 6, versículo 65; capítulo 15, versículo 21.",
+      "file": "prompt-40984ecd992b9d2b.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

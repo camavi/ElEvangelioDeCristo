@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MULTI_HARD_006",
+  "id": 1674,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Según 2 Tesalonicenses 3:10-12, ¿qué se dice a los que vivían desordenadamente sin trabajar?",
+      "spoken": "Según 2 Tesalonicenses capítulo 3, versículo 10-12, ¿qué se dice a los que vivían desordenadamente sin trabajar?",
+      "file": "prompt-cb187818bc919df3.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

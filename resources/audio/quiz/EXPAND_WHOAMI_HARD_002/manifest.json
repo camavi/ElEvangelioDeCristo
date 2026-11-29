@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHOAMI_HARD_002",
+  "id": 1432,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién soy? Era profeta de Silo.",
+      "spoken": "¿Quién soy? Era profeta de Silo.",
+      "file": "prompt-aebc637156d6b56e.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

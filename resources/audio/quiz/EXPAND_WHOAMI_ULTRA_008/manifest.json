@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHOAMI_ULTRA_008",
+  "id": 1446,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién soy? Soy hijo de Joiada, de Cabseel.",
+      "spoken": "¿Quién soy? Soy hijo de Joiada, de Cabseel.",
+      "file": "prompt-c9c776835858ef59.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

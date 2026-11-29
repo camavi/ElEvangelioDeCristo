@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ORDER_EASY_002",
+  "id": 1482,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Ordena los acontecimientos de la reconciliación de José con sus hermanos en Egipto.",
+      "spoken": "Ordena los acontecimientos de la reconciliación de José con sus hermanos en Egipto.",
+      "file": "prompt-50005468fa595f70.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

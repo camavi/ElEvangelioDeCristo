@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_ULTRA_031",
+  "id": 1333,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "Jeremías dictó un segundo rollo a Baruc después de que el rey quemara el primero.",
+      "spoken": "Jeremías dictó un segundo rollo a Baruc después de que el rey quemara el primero.",
+      "file": "prompt-60cfbb337736090d.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

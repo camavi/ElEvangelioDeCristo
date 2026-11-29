@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MULTI_EASY_003",
+  "id": 1653,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué peligros para los tesoros de la tierra nombra Jesús en Mateo 6:19-21?",
+      "spoken": "¿Qué peligros para los tesoros de la tierra nombra Jesús en Mateo capítulo 6, versículo 19-21?",
+      "file": "prompt-6c4cabcb4f9d524e.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

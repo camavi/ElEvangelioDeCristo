@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_HARD_016",
+  "id": 1284,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué anciano tomó al niño Jesús en brazos en el templo?",
+      "spoken": "¿Qué anciano tomó al niño Jesús en brazos en el templo?",
+      "file": "prompt-cf4c0adf8311e14f.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

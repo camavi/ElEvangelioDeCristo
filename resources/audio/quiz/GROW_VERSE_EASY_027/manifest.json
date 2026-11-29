@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_VERSE_EASY_027",
+  "id": 1760,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Juan 14:20: «En aquel día vosotros conoceréis que yo estoy en mi ____, y vosotros en mí, y yo en vosotros.»",
+      "spoken": "Completa literalmente Juan capítulo 14, versículo 20: «En aquel día vosotros conoceréis que yo estoy en mi ____, y vosotros en mí, y yo en vosotros.»",
+      "file": "prompt-3d2b630afe081a08.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

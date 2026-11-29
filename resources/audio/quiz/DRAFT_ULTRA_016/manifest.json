@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_ULTRA_016",
+  "id": 1318,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién sacó a Jeremías de la cisterna con ayuda de otros hombres?",
+      "spoken": "¿Quién sacó a Jeremías de la cisterna con ayuda de otros hombres?",
+      "file": "prompt-3e55309001c5b93b.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

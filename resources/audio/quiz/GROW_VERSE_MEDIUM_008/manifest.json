@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_VERSE_MEDIUM_008",
+  "id": 1816,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Efesios 4:16: «de quien todo el cuerpo, ____ concertado y unido entre sí por todas las coyunturas que se ayudan mutuamente, según la actividad propia de cada miembro, recibe su crecimiento para ir edificándose en amor.»",
+      "spoken": "Completa literalmente Efesios capítulo 4, versículo 16: «de quien todo el cuerpo, ____ concertado y unido entre sí por todas las coyunturas que se ayudan mutuamente, según la actividad propia de cada miembro, recibe su crecimiento para ir edificándose en amor.»",
+      "file": "prompt-236c71eca827e2c3.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

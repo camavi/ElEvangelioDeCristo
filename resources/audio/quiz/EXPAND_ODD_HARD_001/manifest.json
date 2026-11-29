@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ODD_HARD_001",
+  "id": 1601,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué nombre NO figura entre los hijos de Leví de Génesis 46:11?",
+      "spoken": "¿Qué nombre NO figura entre los hijos de Leví de Génesis capítulo 46, versículo 11?",
+      "file": "prompt-3bba9898664d94b5.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

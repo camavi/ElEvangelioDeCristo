@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_VERSE_MEDIUM_006",
+  "id": 1461,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Eclesiastés 3:1: «Todo tiene su ____, y todo lo que se quiere debajo del cielo tiene su hora.»",
+      "spoken": "Completa literalmente Eclesiastés capítulo 3, versículo 1: «Todo tiene su ____, y todo lo que se quiere debajo del cielo tiene su hora.»",
+      "file": "prompt-83c0e44f050a9eb0.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

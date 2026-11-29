@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_VERSE_HARD_001",
+  "id": 1465,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Nehemías 8:10: «____ les dijo: Id, comed grosuras, y bebed vino dulce, y enviad porciones a los que no tienen nada preparado; porque día santo es a nuestro Señor; no os entristezcáis, porque el gozo de Jehová es vuestra fuerza.»",
+      "spoken": "Completa literalmente Nehemías capítulo 8, versículo 10: «____ les dijo: Id, comed grosuras, y bebed vino dulce, y enviad porciones a los que no tienen nada preparado; porque día santo es a nuestro Señor; no os entristezcáis, porque el gozo de Jehová es vuestra fuerza.»",
+      "file": "prompt-c6c3be7cedd31087.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

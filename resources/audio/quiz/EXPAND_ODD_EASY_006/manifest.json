@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ODD_EASY_006",
+  "id": 1588,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Cuál NO aparece entre las provisiones del muchacho descritas en Juan 6:9?",
+      "spoken": "¿Cuál NO aparece entre las provisiones del muchacho descritas en Juan capítulo 6, versículo 9?",
+      "file": "prompt-27c245a308daddc0.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

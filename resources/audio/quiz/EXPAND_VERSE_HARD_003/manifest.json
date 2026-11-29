@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_VERSE_HARD_003",
+  "id": 1467,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Salmos 51:10: «Crea en mí, oh Dios, un corazón ____,Y renueva un espíritu recto dentro de mí.»",
+      "spoken": "Completa literalmente Salmos capítulo 51, versículo 10: «Crea en mí, oh Dios, un corazón ____,Y renueva un espíritu recto dentro de mí.»",
+      "file": "prompt-16080265b41559e9.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

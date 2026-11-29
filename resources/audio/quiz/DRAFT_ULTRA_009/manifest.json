@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_ULTRA_009",
+  "id": 1311,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué juez mató a seiscientos filisteos con una aguijada de bueyes?",
+      "spoken": "¿Qué juez mató a seiscientos filisteos con una aguijada de bueyes?",
+      "file": "prompt-d98fee13bc074c53.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

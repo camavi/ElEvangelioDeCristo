@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_ULTRA_017",
+  "id": 1319,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué escriba escribió en un rollo las palabras dictadas por Jeremías?",
+      "spoken": "¿Qué escriba escribió en un rollo las palabras dictadas por Jeremías?",
+      "file": "prompt-dc1744359a262090.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

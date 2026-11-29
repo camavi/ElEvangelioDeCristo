@@ -1,0 +1,15 @@
+{
+  "ref": "FINAL_FACT_HARD_025",
+  "id": 2263,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿De qué ciudad era natural Apolos, descrito como elocuente y poderoso en las Escrituras? (Hechos 18:24)",
+      "spoken": "¿De qué ciudad era natural Apolos, descrito como elocuente y poderoso en las Escrituras? (Hechos capítulo 18, versículo 24)",
+      "file": "prompt-d37b61a013b1db1b.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_VERSE_EASY_026",
+  "id": 1759,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Salmos 100:1: «Cantad alegres a Dios, habitantes de toda la ____.»",
+      "spoken": "Completa literalmente Salmos capítulo 100, versículo 1: «Cantad alegres a Dios, habitantes de toda la ____.»",
+      "file": "prompt-68d21002d8e0d1f1.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

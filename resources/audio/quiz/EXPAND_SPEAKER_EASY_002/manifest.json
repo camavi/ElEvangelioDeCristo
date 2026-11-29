@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_SPEAKER_EASY_002",
+  "id": 1516,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién dijo «vive aún mi padre», al darse a conocer a sus hermanos en Egipto?",
+      "spoken": "¿Quién dijo «vive aún mi padre», al darse a conocer a sus hermanos en Egipto?",
+      "file": "prompt-786d73643012c392.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

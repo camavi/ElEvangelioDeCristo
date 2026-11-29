@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_MEDIUM_013",
+  "id": 1247,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué reina intercedió por su pueblo ante el rey Asuero?",
+      "spoken": "¿Qué reina intercedió por su pueblo ante el rey Asuero?",
+      "file": "prompt-04891178cc91136a.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

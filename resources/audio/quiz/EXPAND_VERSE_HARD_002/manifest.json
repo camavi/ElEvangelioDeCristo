@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_VERSE_HARD_002",
+  "id": 1466,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Ester 4:14: «Porque si callas absolutamente en este tiempo, respiro y liberación vendrá de alguna otra parte para los judíos; mas tú y la casa de tu padre pereceréis. ¿Y quién sabe si para esta ____ has llegado al reino?»",
+      "spoken": "Completa literalmente Ester capítulo 4, versículo 14: «Porque si callas absolutamente en este tiempo, respiro y liberación vendrá de alguna otra parte para los judíos; mas tú y la casa de tu padre pereceréis. ¿Y quién sabe si para esta ____ has llegado al reino?»",
+      "file": "prompt-912f1edc859c2e55.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

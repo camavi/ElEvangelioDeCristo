@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_ULTRA_026",
+  "id": 1328,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "Aholiab pertenecía a la tribu de Judá.",
+      "spoken": "Aholiab pertenecía a la tribu de Judá.",
+      "file": "prompt-7eb3ccfc125476fe.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

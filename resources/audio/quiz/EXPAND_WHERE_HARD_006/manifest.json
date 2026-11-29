@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHERE_HARD_006",
+  "id": 1572,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Junto a qué río reunió Esdras a los que volvían con él y notó la ausencia de levitas?",
+      "spoken": "¿Junto a qué río reunió Esdras a los que volvían con él y notó la ausencia de levitas?",
+      "file": "prompt-3c22374b174143a0.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

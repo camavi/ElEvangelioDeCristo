@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_MEDIUM_015",
+  "id": 1249,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué discípulo era recaudador de impuestos cuando Jesús lo llamó?",
+      "spoken": "¿Qué discípulo era recaudador de impuestos cuando Jesús lo llamó?",
+      "file": "prompt-2e0599cbe017cc08.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

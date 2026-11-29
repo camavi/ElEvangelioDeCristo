@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHERE_HARD_007",
+  "id": 1573,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿A qué lugar llevaron a Pablo para preguntarle por su nueva enseñanza, según Hechos 17:19?",
+      "spoken": "¿A qué lugar llevaron a Pablo para preguntarle por su nueva enseñanza, según Hechos capítulo 17, versículo 19?",
+      "file": "prompt-97b044e75540e481.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_ULTRA_010",
+  "id": 1312,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué mujer salió al encuentro de David con provisiones para impedir una venganza?",
+      "spoken": "¿Qué mujer salió al encuentro de David con provisiones para impedir una venganza?",
+      "file": "prompt-bd47ebf8a8d626ad.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ORDER_MEDIUM_003",
+  "id": 1492,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Ordena el episodio de la vara de Aarón según Números 17.",
+      "spoken": "Ordena el episodio de la vara de Aarón según Números 17.",
+      "file": "prompt-f9d6fef793a2571f.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

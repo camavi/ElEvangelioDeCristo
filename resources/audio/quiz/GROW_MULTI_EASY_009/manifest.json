@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_MULTI_EASY_009",
+  "id": 1697,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "Selecciona todos los fragmentos que aparecen literalmente en los versículos citados de Lucas 6:23; 6:26.",
+      "spoken": "Selecciona todos los fragmentos que aparecen literalmente en los versículos citados de Lucas capítulo 6, versículo 23; capítulo 6, versículo 26.",
+      "file": "prompt-78fdf87ee78de11c.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

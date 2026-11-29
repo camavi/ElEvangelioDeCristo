@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHERE_EASY_003",
+  "id": 1551,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿A qué localidad envió Dios a Samuel para visitar a Isaí antes de ungir a David?",
+      "spoken": "¿A qué localidad envió Dios a Samuel para visitar a Isaí antes de ungir a David?",
+      "file": "prompt-57ae34d06669495f.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_SPEAKER_ULTRA_006",
+  "id": 1546,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién dijo «Un hombre como yo ha de huir», al rechazar la propuesta de esconderse en el templo?",
+      "spoken": "¿Quién dijo «Un hombre como yo ha de huir», al rechazar la propuesta de esconderse en el templo?",
+      "file": "prompt-415c5ed1f63ee972.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

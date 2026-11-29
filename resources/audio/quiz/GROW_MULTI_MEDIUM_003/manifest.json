@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_MULTI_MEDIUM_003",
+  "id": 1766,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "Selecciona todos los fragmentos que aparecen literalmente en los versículos citados de Proverbios 11:11; 11:27.",
+      "spoken": "Selecciona todos los fragmentos que aparecen literalmente en los versículos citados de Proverbios capítulo 11, versículo 11; capítulo 11, versículo 27.",
+      "file": "prompt-388a7ff124d44efc.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_ULTRA_012",
+  "id": 1314,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién reprendió a David con la parábola de la ovejita?",
+      "spoken": "¿Quién reprendió a David con la parábola de la ovejita?",
+      "file": "prompt-46ccee46493fc841.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_VERSE_MEDIUM_004",
+  "id": 1459,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Rut 2:12: «Jehová recompense tu obra, y tu remuneración sea cumplida de parte de Jehová Dios de Israel, bajo cuyas ____ has venido a refugiarte.»",
+      "spoken": "Completa literalmente Rut capítulo 2, versículo 12: «Jehová recompense tu obra, y tu remuneración sea cumplida de parte de Jehová Dios de Israel, bajo cuyas ____ has venido a refugiarte.»",
+      "file": "prompt-0ff364acf185b160.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

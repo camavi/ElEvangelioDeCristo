@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_MULTI_MEDIUM_005",
+  "id": 1768,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "Selecciona todos los fragmentos que aparecen literalmente en los versículos citados de Filipenses 1:20; 1:22.",
+      "spoken": "Selecciona todos los fragmentos que aparecen literalmente en los versículos citados de Filipenses capítulo 1, versículo 20; capítulo 1, versículo 22.",
+      "file": "prompt-1e7406e6fce41e74.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

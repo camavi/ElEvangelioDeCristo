@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_MEDIUM_010",
+  "id": 1244,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué rey pidió a Dios sabiduría para gobernar?",
+      "spoken": "¿Qué rey pidió a Dios sabiduría para gobernar?",
+      "file": "prompt-d8920479559c2381.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

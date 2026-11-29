@@ -1,0 +1,15 @@
+{
+  "ref": "DETAIL_HARD_004",
+  "id": 1340,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué señal debía atar Rahab a la ventana según Josué 2:18?",
+      "spoken": "¿Qué señal debía atar Rahab a la ventana según Josué capítulo 2, versículo 18?",
+      "file": "prompt-4d655d34662719c7.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

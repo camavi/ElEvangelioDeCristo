@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_EASY_018",
+  "id": 1218,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Cómo llamaron los israelitas al alimento que recibían en el desierto?",
+      "spoken": "¿Cómo llamaron los israelitas al alimento que recibían en el desierto?",
+      "file": "prompt-afc03c3adb45b885.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

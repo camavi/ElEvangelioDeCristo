@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_WHOAMI_MEDIUM_006",
+  "id": 1427,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién soy? De mí habían salido siete demonios.",
+      "spoken": "¿Quién soy? De mí habían salido siete demonios.",
+      "file": "prompt-a39335da7ba0d363.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

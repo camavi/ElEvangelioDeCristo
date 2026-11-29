@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MATCH_HARD_007",
+  "id": 1641,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "Relaciona cada persona con el dato de 2 Timoteo 1–4 que le corresponde.",
+      "spoken": "Relaciona cada persona con el dato de 2 Timoteo 1–4 que le corresponde.",
+      "file": "prompt-88bd86969a518351.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

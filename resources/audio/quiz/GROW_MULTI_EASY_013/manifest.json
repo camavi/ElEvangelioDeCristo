@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_MULTI_EASY_013",
+  "id": 1701,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "Selecciona todos los fragmentos que aparecen literalmente en los versículos citados de Salmos 34:1; 34:18.",
+      "spoken": "Selecciona todos los fragmentos que aparecen literalmente en los versículos citados de Salmos capítulo 34, versículo 1; capítulo 34, versículo 18.",
+      "file": "prompt-150f61a3eb92bc27.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

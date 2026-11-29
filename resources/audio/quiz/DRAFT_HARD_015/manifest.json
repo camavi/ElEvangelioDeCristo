@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_HARD_015",
+  "id": 1283,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Cómo se llamaba el padre de Juan el Bautista?",
+      "spoken": "¿Cómo se llamaba el padre de Juan el Bautista?",
+      "file": "prompt-af5cd42dbaa074dc.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

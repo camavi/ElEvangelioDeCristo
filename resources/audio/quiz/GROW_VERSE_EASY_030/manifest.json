@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_VERSE_EASY_030",
+  "id": 1763,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Marcos 4:6: «Pero salido el sol, se quemó; y porque no tenía ____, se secó.»",
+      "spoken": "Completa literalmente Marcos capítulo 4, versículo 6: «Pero salido el sol, se quemó; y porque no tenía ____, se secó.»",
+      "file": "prompt-fe83dd1265dcbb9d.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

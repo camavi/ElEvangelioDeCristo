@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ODD_ULTRA_006",
+  "id": 1614,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Cuál NO es un cargo de la lista convocada a la dedicación de la estatua en Daniel 3:2?",
+      "spoken": "¿Cuál NO es un cargo de la lista convocada a la dedicación de la estatua en Daniel capítulo 3, versículo 2?",
+      "file": "prompt-29d7daa0f068e84b.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

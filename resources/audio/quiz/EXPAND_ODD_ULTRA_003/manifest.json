@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ODD_ULTRA_003",
+  "id": 1611,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién NO figura entre los hijos de Isaí enumerados en 1 Crónicas 2:13-15?",
+      "spoken": "¿Quién NO figura entre los hijos de Isaí enumerados en 1 Crónicas capítulo 2, versículo 13-15?",
+      "file": "prompt-a5b76bd60a30e529.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

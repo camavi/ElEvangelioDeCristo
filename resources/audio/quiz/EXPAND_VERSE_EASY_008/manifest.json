@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_VERSE_EASY_008",
+  "id": 1454,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Juan 10:9: «Yo soy la ____; el que por mí entrare, será salvo; y entrará, y saldrá, y hallará pastos.»",
+      "spoken": "Completa literalmente Juan capítulo 10, versículo 9: «Yo soy la ____; el que por mí entrare, será salvo; y entrará, y saldrá, y hallará pastos.»",
+      "file": "prompt-cb242ef0a2f049ff.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

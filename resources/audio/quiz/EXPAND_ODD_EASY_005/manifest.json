@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_ODD_EASY_005",
+  "id": 1587,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué objeto NO ordenó traer el padre al recibir al hijo que volvió en Lucas 15:22?",
+      "spoken": "¿Qué objeto NO ordenó traer el padre al recibir al hijo que volvió en Lucas capítulo 15, versículo 22?",
+      "file": "prompt-3342985324ae7307.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

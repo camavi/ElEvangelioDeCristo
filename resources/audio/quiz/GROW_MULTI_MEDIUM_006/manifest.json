@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_MULTI_MEDIUM_006",
+  "id": 1769,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Selecciona todos los fragmentos que aparecen literalmente en los versículos citados de Colosenses 1:1; 1:4; 1:18.",
+      "spoken": "Selecciona todos los fragmentos que aparecen literalmente en los versículos citados de Colosenses capítulo 1, versículo 1; capítulo 1, versículo 4; capítulo 1, versículo 18.",
+      "file": "prompt-5956b49ef3bffa01.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

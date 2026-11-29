@@ -1,0 +1,15 @@
+{
+  "ref": "DRAFT_ULTRA_013",
+  "id": 1315,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿En qué arroyo se escondió Elías al comienzo de la sequía?",
+      "spoken": "¿En qué arroyo se escondió Elías al comienzo de la sequía?",
+      "file": "prompt-1e176841b6f764d5.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

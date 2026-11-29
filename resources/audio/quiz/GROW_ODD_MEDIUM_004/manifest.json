@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_ODD_MEDIUM_004",
+  "id": 1782,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Cuál de estos fragmentos NO aparece literalmente en los versículos citados de Gálatas 5:4; 5:15; 5:19?",
+      "spoken": "¿Cuál de estos fragmentos NO aparece literalmente en los versículos citados de Gálatas capítulo 5, versículo 4; capítulo 5, versículo 15; capítulo 5, versículo 19?",
+      "file": "prompt-a2f8995ed7afd93f.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

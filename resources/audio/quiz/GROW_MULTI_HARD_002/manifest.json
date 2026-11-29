@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_MULTI_HARD_002",
+  "id": 1840,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "Selecciona todos los fragmentos que aparecen literalmente en los versículos citados de 1 Timoteo 2:5; 2:7; 2:14.",
+      "spoken": "Selecciona todos los fragmentos que aparecen literalmente en los versículos citados de 1 Timoteo capítulo 2, versículo 5; capítulo 2, versículo 7; capítulo 2, versículo 14.",
+      "file": "prompt-b931a590987478a4.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

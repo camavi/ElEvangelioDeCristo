@@ -1,0 +1,15 @@
+{
+  "ref": "EXPAND_MULTI_ULTRA_001",
+  "id": 1677,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "Según Hebreos 9:4, ¿qué objetos se mencionan como contenidos del arca del pacto?",
+      "spoken": "Según Hebreos capítulo 9, versículo 4, ¿qué objetos se mencionan como contenidos del arca del pacto?",
+      "file": "prompt-47578e9dcc7507eb.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}
