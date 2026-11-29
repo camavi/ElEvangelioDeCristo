@@ -15,7 +15,7 @@
    function draw() {
     list.replaceChildren(); input.value = JSON.stringify(options.map(option => option.key));
     options.forEach((option, index) => {
-     const item = document.createElement('li');
+     const item = document.createElement('li'); item.dataset.audioKey = option.key;
      const number = document.createElement('span'); number.className = 'ordering-number'; number.textContent = String(index + 1); number.setAttribute('aria-hidden', 'true');
      const label = document.createElement('span'); label.textContent = option.text;
      const actions = document.createElement('div'); actions.className = 'ordering-actions';

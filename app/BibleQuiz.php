@@ -118,8 +118,11 @@ class BibleQuiz
             return ['key' => $key, 'text' => $option->translations['es']];
         })->all();
 
+        $spokenOptions = $question->qtype === 'true_false' ? ['true' => 'Verdadero', 'false' => 'Falso'] : array_column($options, 'text', 'key');
+        $audio = QuizAudio::clips((string) $question->ref, ['prompt' => $translation->prompt] + $spokenOptions);
+
         return ['finished' => false, 'total' => $total, 'index' => $run['cursor'] + 1, 'score' => $score, 'difficulty' => $run['difficulty'],
-            'question' => ['id' => $question->id, 'type' => $question->qtype, 'prompt' => $translation->prompt, 'hint' => $translation->hint, 'options' => $options,
+            'question' => ['id' => $question->id, 'type' => $question->qtype, 'prompt' => $translation->prompt, 'audio' => $audio, 'hint' => $translation->hint, 'options' => $options,
                 'matching' => $question->qtype === 'matching' ? [
                     'left' => array_values(array_filter($options, fn (array $option): bool => str_starts_with($option['key'], 'l'))),
                     'right' => array_values(array_filter($options, fn (array $option): bool => str_starts_with($option['key'], 'r'))),

@@ -14,6 +14,76 @@
  let token = null;
  let state = null;
  let busy = false;
+ const narrator = new Audio();
+ let playlist = [];
+ let narrationSequence = 0;
+ const clipKeys = new Map();
+ function highlightClip(key) {
+  root.querySelectorAll('.quiz-speaking').forEach(el => el.classList.remove('quiz-speaking'));
+  if (key) root.querySelectorAll('[data-audio-key="' + CSS.escape(key) + '"]').forEach(el => el.classList.add('quiz-speaking'));
+ }
+ function stopNarration() {
+  highlightClip(null);
+  narrator.onplaying = narrator.onwaiting = narrator.onerror = null;
+  narrationSequence++;
+  playlist = [];
+  narrator.onended = null;
+  narrator.pause();
+ }
+ function playClips(urls) {
+  stopNarration();
+  playlist = urls.filter(Boolean);
+  const sequence = narrationSequence;
+  function next() {
+   if (sequence !== narrationSequence || !playlist.length) return;
+   const url = playlist.shift();
+   narrator.src = url;
+   narrator.onplaying = () => { if (sequence === narrationSequence) highlightClip(clipKeys.get(url)); };
+   narrator.onwaiting = () => highlightClip(null);
+   narrator.onerror = () => { if (sequence === narrationSequence) stopNarration(); };
+   narrator.onended = () => { highlightClip(null); window.setTimeout(next, 320); };
+   narrator.play().catch(() => { if (sequence === narrationSequence) stopNarration(); });
+  }
+  next();
+ }
+ function narration(question, autoplay) {
+  stopNarration();
+  clipKeys.clear();
+  const controls = $('audio-controls');
+  $('answer-controls').querySelectorAll('[data-clip-button]').forEach(button => button.remove());
+  controls.replaceChildren();
+  const clips = question.audio || {};
+  const mode = $('audio-mode').value;
+  controls.hidden = mode === 'off' || !Object.keys(clips).length || !!state.feedback;
+  if (controls.hidden) return;
+  const options = question.type === 'true_false' ? [{key:'true',text:'Verdadero'}, {key:'false',text:'Falso'}]
+   : question.matching ? [...question.matching.left, ...question.matching.right] : question.options;
+  const listen = (label, urls, row, key) => {
+   const button = node('button', row ? '🔊' : label, 'quiz-subtle');
+   button.setAttribute('aria-label', label);
+   button.dataset.clipButton = '';
+   if (key) {
+    clipKeys.set(urls[0], key);
+    button.dataset.audioKey = key;
+    if (row) row.dataset.audioKey = key;
+   }
+   button.type = 'button';
+   button.onclick = () => playClips(urls);
+   if (row) row.after(button); else controls.append(button);
+  };
+  const sequence = [clips.prompt];
+  if (mode === 'all') sequence.push(...options.map(option => clips[option.key]));
+  if (clips.prompt) listen('Escuchar pregunta', [clips.prompt]);
+  options.filter(option => clips[option.key]).forEach(option => {
+   const choice = Array.from($('answer-controls').querySelectorAll('input[name="answer"]')).find(input => input.value === option.key);
+   listen('Escuchar: ' + option.text, [clips[option.key]], choice?.closest('label'), option.key);
+  });
+  if (autoplay && clips.prompt) playClips(sequence);
+ }
+ $('audio-mode').addEventListener('change', () => {
+  if (state?.question && !$('game').hidden) narration(state.question, true);
+ });
+ window.addEventListener('pagehide', stopNarration);
  let orderingControl = null;
  let matchingControl = null;
  let multipleControl = null;
@@ -91,7 +161,7 @@
  }
  function render(data, focus = true) {
   state = data;
-  if (data.finished) { results(data); return; }
+  if (data.finished) { stopNarration(); results(data); return; }
   view('game'); text('level', levels[data.difficulty]); text('index', data.index); text('total', data.total); text('score', data.score);
   const progress = Math.round((data.index - 1 + (data.feedback ? 1 : 0)) / data.total * 100);
   $('progress').style.width = `${progress}%`; root.querySelector('[role="progressbar"]').setAttribute('aria-valuenow', progress);
@@ -122,6 +192,7 @@
     label.append(input, node('span', String(index + 1), 'answer-number'), node('span', option.text), node('span', '✓', 'answer-tick')); group.append(label);
    }); controls.append(group);
   }
+  narration(data.question, focus && !data.feedback);
   controls.querySelectorAll('input').forEach(input => { input.disabled = !!data.feedback; });
   const clueKey = `${token}:${data.question.id}`;
   if (clueQuestion !== clueKey) { clueQuestion = clueKey; clueCursor = 0; }
@@ -176,15 +247,18 @@
   }); $('results').focus();
  }
  settings.addEventListener('submit', event => { event.preventDefault(); action(async () => {
-  const values = new FormData(settings); const data = await api(root.dataset.start, { difficulty: values.get('difficulty'), length: Number(values.get('length')), ...(challenge ? { challenge } : {}), ...(practice ? { mode: 'practice' } : {}) });
+  const pilot = event.submitter?.hasAttribute('data-audio-pilot');
+  const values = new FormData(settings); const data = await api(root.dataset.start, { difficulty: values.get('difficulty'), length: Number(values.get('length')), ...(challenge ? { challenge } : {}), ...(pilot ? {mode:'audio-pilot'} : practice ? { mode: 'practice' } : {}) });
   token = data.token; saveToken(token); render(data);
  }); });
- $('answer-form').addEventListener('submit', event => { event.preventDefault(); const values = new FormData($('answer-form')); action(async () => {
-  render(await api(`${root.dataset.base}/${token}/respuesta`, { question_id: state.question.id, answer: state.question.type === 'multi_select' ? JSON.stringify(values.getAll('answer')) : values.get('answer') }));
+ $('answer-form').addEventListener('submit', event => { event.preventDefault(); stopNarration(); const values = new FormData($('answer-form')); action(async () => {
+  const result = await api(`${root.dataset.base}/${token}/respuesta`, { question_id: state.question.id, answer: state.question.type === 'multi_select' ? JSON.stringify(values.getAll('answer')) : values.get('answer') });
+  render(result);
+  if (result.feedback?.correct && $('audio-mode').value !== 'off' && root.dataset.correctAudio) playClips([root.dataset.correctAudio]);
  }); });
- $('next').addEventListener('click', () => action(async () => { render(await api(`${root.dataset.base}/${token}/siguiente`, { question_id: state.question.id })); }));
+ $('next').addEventListener('click', () => action(async () => { stopNarration(); render(await api(`${root.dataset.base}/${token}/siguiente`, { question_id: state.question.id })); }));
  $('hint-button').addEventListener('click', () => { if (state?.question.format === 'who_am_i') { clueCursor = Math.min(clueCursor + 1, state.question.clues.length); revealClues(); return; } $('hint').hidden = !$('hint').hidden; $('hint-button').setAttribute('aria-expanded', String(!$('hint').hidden)); });
- $('exit').addEventListener('click', () => { if (confirm('¿Quieres dejar este reto y elegir uno nuevo?')) { token = null; state = null; saveToken(null); view('setup'); (settings.querySelector('[name="difficulty"]:checked') || settings.querySelector('button')).focus(); } });
+ $('exit').addEventListener('click', () => { if (confirm('¿Quieres dejar este reto y elegir uno nuevo?')) { stopNarration(); token = null; state = null; saveToken(null); view('setup'); (settings.querySelector('[name="difficulty"]:checked') || settings.querySelector('button')).focus(); } });
  $('again').addEventListener('click', () => { if (practice) { window.location.assign(root.dataset.dashboard); return; } token = null; state = null; error(''); view('setup'); (settings.querySelector('[name="difficulty"]:checked') || settings.querySelector('button')).focus(); });
  let saved; try { saved = sessionStorage.getItem(storageKey); } catch {}
  if (saved) action(async () => { token = saved; render(await api(`${root.dataset.base}/${token}`), false); });

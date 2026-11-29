@@ -5,6 +5,7 @@ namespace App\Http\Controllers;
 use App\BibleQuiz;
 use App\Models\BibleQuestion;
 use App\Models\QuizAttempt;
+use App\QuizAudio;
 use App\QuizLearning;
 use App\ResultShare;
 use Illuminate\Contracts\View\View;
@@ -15,6 +16,7 @@ use Illuminate\Http\Request;
 use Illuminate\Support\Str;
 use Illuminate\Validation\Rule;
 use Illuminate\Validation\ValidationException;
+use Symfony\Component\HttpFoundation\BinaryFileResponse;
 
 class BibleQuizController extends Controller
 {
@@ -44,6 +46,14 @@ class BibleQuizController extends Controller
         return view('quiz', ['available' => $available, 'ready' => $ready, 'levels' => BibleQuiz::LEVELS, 'lengths' => BibleQuiz::LENGTHS, 'previewDrafts' => $previewDrafts, 'practice' => $practice]);
     }
 
+    public function audio(string $ref, string $file): BinaryFileResponse
+    {
+        $path = QuizAudio::root().'/'.$ref.'/'.$file;
+        abort_unless(is_file($path), 404);
+
+        return response()->file($path, ['Content-Type' => 'audio/mpeg']);
+    }
+
     public function review(): View
     {
         abort_unless(app()->environment('local'), 404);
@@ -59,6 +69,12 @@ class BibleQuizController extends Controller
             $challenge = QuizAttempt::where('challenge_uuid', $data['challenge'])->whereNotNull('question_snapshot')->firstOrFail();
             $run = $quiz->challengeRun($challenge->question_snapshot, $challenge->difficulty);
             $run['challenge'] = ['name' => $challenge->challenge_name, 'score' => $challenge->score];
+        } elseif ($request->input('mode') === 'audio-pilot') {
+            abort_unless(app()->environment('local'), 404);
+            $refs = array_map(fn (string $path): string => basename(dirname($path)), glob(QuizAudio::root().'/*/manifest.json'));
+            $questions = BibleQuestion::whereIn('ref', $refs)->where('is_active', true)->where('review_status', 'approved')->with(['translations', 'options'])->orderBy('id')->limit(10)->get();
+            abort_if($questions->isEmpty(), 409, 'El piloto todavía no tiene audios.');
+            $run = $quiz->challengeRun($questions->keyBy('id')->toArray(), 'easy');
         } elseif ($request->input('mode') === 'practice') {
             abort_unless($request->user()?->hasVerifiedEmail(), 403);
             $data = $request->validate(['difficulty' => ['required', Rule::in(array_keys(BibleQuiz::LEVELS))]]);

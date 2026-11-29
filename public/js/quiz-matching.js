@@ -11,7 +11,7 @@
    const input = document.createElement('input'); input.type = 'hidden'; input.name = 'answer';
    const selects = [];
    columns.left.forEach(left => {
-    const row = document.createElement('div'); row.className = 'matching-row';
+    const row = document.createElement('div'); row.className = 'matching-row'; row.dataset.audioKey = left.key;
     const label = document.createElement('label'); label.htmlFor = `matching-${instance}-${left.key}`; label.textContent = left.text;
     const select = document.createElement('select'); select.id = label.htmlFor; select.name = `pair_${left.key}`; select.required = true; select.dataset.left = left.key;
     const placeholder = document.createElement('option'); placeholder.value = ''; placeholder.textContent = 'Elige una pareja…'; select.append(placeholder);

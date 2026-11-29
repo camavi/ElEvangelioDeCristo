@@ -46,6 +46,8 @@ Route::post('/reto-en-vivo/{code}/entrar', [LiveQuizController::class, 'join'])-
 Route::post('/reto-en-vivo/{code}/iniciar', [LiveQuizController::class, 'start'])->whereUuid('code')->middleware(['auth.session', 'throttle:10,1,live-start'])->block()->name('live.start');
 Route::post('/reto-en-vivo/{code}/respuesta', [LiveQuizController::class, 'answer'])->whereUuid('code')->middleware(['auth.session', 'throttle:90,1,live-answer'])->block()->name('live.answer');
 
+Route::get('/preguntas-biblicas/audio/{ref}/{file}', [BibleQuizController::class, 'audio'])
+    ->where(['ref' => '[A-Za-z0-9_-]+', 'file' => '[A-Za-z0-9_-]+\.mp3'])->name('quiz.audio');
 Route::get('/preguntas-biblicas', [BibleQuizController::class, 'index'])->name('quiz');
 Route::permanentRedirect('/question', '/preguntas-biblicas');
 Route::post('/preguntas-biblicas/partidas', [BibleQuizController::class, 'start'])->middleware('throttle:20,1')->block()->middleware('auth.session')->name('quiz.start');
