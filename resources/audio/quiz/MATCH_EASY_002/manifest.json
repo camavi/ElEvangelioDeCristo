@@ -1,0 +1,53 @@
+{
+  "ref": "MATCH_EASY_002",
+  "id": 1382,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "Relaciona cada personaje o grupo con su acción en Mateo.",
+      "spoken": "Relaciona cada personaje o grupo con su acción en Mateo.",
+      "file": "prompt-d839b676532aaeee.mp3"
+    },
+    "l55eee21": {
+      "text": "Los magos",
+      "spoken": "Los magos",
+      "file": "l55eee21-8306a06d3026e903.mp3"
+    },
+    "l3c4f1a0": {
+      "text": "José, esposo de María",
+      "spoken": "José, esposo de María",
+      "file": "l3c4f1a0-457e5e2f09c6b0c5.mp3"
+    },
+    "l1db1f5c": {
+      "text": "Juan el Bautista",
+      "spoken": "Juan el Bautista",
+      "file": "l1db1f5c-5c89a035f41269d3.mp3"
+    },
+    "lddb2f16": {
+      "text": "Judas Iscariote",
+      "spoken": "Judas Iscariote",
+      "file": "lddb2f16-9d1167b6f14df436.mp3"
+    },
+    "r76464a2": {
+      "text": "Ofrecen oro, incienso y mirra al niño",
+      "spoken": "Ofrecen oro, incienso y mirra al niño",
+      "file": "r76464a2-7e2bc5d1825df3a2.mp3"
+    },
+    "re5b99c2": {
+      "text": "Lleva al niño y a su madre a Egipto",
+      "spoken": "Lleva al niño y a su madre a Egipto",
+      "file": "re5b99c2-57356f908d80a107.mp3"
+    },
+    "r2dca972": {
+      "text": "Bautiza a Jesús en el Jordán",
+      "spoken": "Bautiza a Jesús en el Jordán",
+      "file": "r2dca972-5ebc976cd5a26c89.mp3"
+    },
+    "rc3e1170": {
+      "text": "Acuerda entregar a Jesús por treinta piezas de plata",
+      "spoken": "Acuerda entregar a Jesús por treinta piezas de plata",
+      "file": "rc3e1170-60eaf78584dde0da.mp3"
+    }
+  }
+}

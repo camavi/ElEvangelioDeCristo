@@ -1,0 +1,15 @@
+{
+  "ref": "WHOAMI_ULTRA_002",
+  "id": 1356,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién soy? Era mayordomo del rey Acab.",
+      "spoken": "¿Quién soy? Era mayordomo del rey Acab.",
+      "file": "prompt-13b516ab52e3295c.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

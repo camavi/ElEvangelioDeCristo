@@ -1,0 +1,15 @@
+{
+  "ref": "VERSE_ULTRA_002",
+  "id": 1380,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Hechos 24:16: «Y por esto procuro tener siempre una ____ sin ofensa ante Dios y ante los hombres.»",
+      "spoken": "Completa literalmente Hechos capítulo 24, versículo 16: «Y por esto procuro tener siempre una ____ sin ofensa ante Dios y ante los hombres.»",
+      "file": "prompt-ee039b7cc90900cb.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

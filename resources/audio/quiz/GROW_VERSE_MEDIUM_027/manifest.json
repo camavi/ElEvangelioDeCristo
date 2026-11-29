@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_VERSE_MEDIUM_027",
+  "id": 1835,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente 1 Corintios 13:5: «no hace nada ____, no busca lo suyo, no se irrita, no guarda rencor;»",
+      "spoken": "Completa literalmente 1 Corintios capítulo 13, versículo 5: «no hace nada ____, no busca lo suyo, no se irrita, no guarda rencor;»",
+      "file": "prompt-1fc9737c08af3788.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_VERSE_MEDIUM_024",
+  "id": 1832,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Gálatas 5:13: «Porque vosotros, hermanos, a libertad fuisteis llamados; solamente que no uséis la libertad como ocasión para la ____, sino servíos por amor los unos a los otros.»",
+      "spoken": "Completa literalmente Gálatas capítulo 5, versículo 13: «Porque vosotros, hermanos, a libertad fuisteis llamados; solamente que no uséis la libertad como ocasión para la ____, sino servíos por amor los unos a los otros.»",
+      "file": "prompt-5885cb49c4dfac44.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

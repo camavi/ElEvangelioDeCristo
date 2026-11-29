@@ -1,0 +1,15 @@
+{
+  "ref": "ODD_ULTRA_001",
+  "id": 1395,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Cuál NO figura entre los hijos de Jafet en Génesis 10:2?",
+      "spoken": "¿Cuál NO figura entre los hijos de Jafet en Génesis capítulo 10, versículo 2?",
+      "file": "prompt-27bca1bea47a8e0a.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

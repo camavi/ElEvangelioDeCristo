@@ -1,0 +1,15 @@
+{
+  "ref": "SPEAKER_HARD_002",
+  "id": 1370,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién dijo, refiriéndose a Jesús, «Es necesario que él crezca, pero que yo mengüe»?",
+      "spoken": "¿Quién dijo, refiriéndose a Jesús, «Es necesario que él crezca, pero que yo mengüe»?",
+      "file": "prompt-197ed9b8fa14bf9d.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

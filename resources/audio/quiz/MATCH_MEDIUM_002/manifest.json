@@ -1,0 +1,15 @@
+{
+  "ref": "MATCH_MEDIUM_002",
+  "id": 1384,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Relaciona cada personaje de Hechos con el dato que le corresponde.",
+      "spoken": "Relaciona cada personaje de Hechos con el dato que le corresponde.",
+      "file": "prompt-8223008b53259966.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

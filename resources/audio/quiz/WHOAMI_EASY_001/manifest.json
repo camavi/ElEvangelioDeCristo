@@ -1,0 +1,15 @@
+{
+  "ref": "WHOAMI_EASY_001",
+  "id": 1349,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién soy? Mi padre se llamaba Isaí.",
+      "spoken": "¿Quién soy? Mi padre se llamaba Isaí.",
+      "file": "prompt-2e5778902543a970.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

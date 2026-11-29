@@ -1,0 +1,15 @@
+{
+  "ref": "ORDER_MEDIUM_002",
+  "id": 1360,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Ordena estos momentos de la liberación de Pedro en Hechos 12.",
+      "spoken": "Ordena estos momentos de la liberación de Pedro en Hechos 12.",
+      "file": "prompt-7d1dc0f315dbb2e8.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

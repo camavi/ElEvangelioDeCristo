@@ -1,0 +1,15 @@
+{
+  "ref": "ORDER_EASY_002",
+  "id": 1358,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Ordena estos acontecimientos de la infancia de Jesús según Mateo 2.",
+      "spoken": "Ordena estos acontecimientos de la infancia de Jesús según Mateo 2.",
+      "file": "prompt-fad4e426d5d862b8.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "VERSE_MEDIUM_002",
+  "id": 1376,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Juan 15:5: «Yo soy la ____, vosotros los pámpanos; el que permanece en mí, y yo en él, éste lleva mucho fruto; porque separados de mí nada podéis hacer.»",
+      "spoken": "Completa literalmente Juan capítulo 15, versículo 5: «Yo soy la ____, vosotros los pámpanos; el que permanece en mí, y yo en él, éste lleva mucho fruto; porque separados de mí nada podéis hacer.»",
+      "file": "prompt-a0b0f7cc637795e4.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

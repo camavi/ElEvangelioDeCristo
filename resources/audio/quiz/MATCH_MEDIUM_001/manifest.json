@@ -1,0 +1,15 @@
+{
+  "ref": "MATCH_MEDIUM_001",
+  "id": 1383,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Relaciona cada lugar con el episodio que Marcos sitúa allí.",
+      "spoken": "Relaciona cada lugar con el episodio que Marcos sitúa allí.",
+      "file": "prompt-4b39de1132da06f8.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

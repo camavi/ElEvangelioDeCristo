@@ -1,0 +1,33 @@
+{
+  "ref": "WHERE_HARD_002",
+  "id": 1402,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Cómo se llamaba el estanque de Jerusalén cercano a la puerta del ganado y que tenía cinco pórticos, según Juan 5:2?",
+      "spoken": "¿Cómo se llamaba el estanque de Jerusalén cercano a la puerta del ganado y que tenía cinco pórticos, según Juan capítulo 5, versículo 2?",
+      "file": "prompt-703e7442c6383c77.mp3"
+    },
+    "A": {
+      "text": "Betesda",
+      "spoken": "Betesda",
+      "file": "A-696a3102530b43be.mp3"
+    },
+    "B": {
+      "text": "Siloé",
+      "spoken": "Siloé",
+      "file": "B-362a76ed7af3cec9.mp3"
+    },
+    "C": {
+      "text": "Guijón",
+      "spoken": "Guijón",
+      "file": "C-c1a3f99c728f7ca2.mp3"
+    },
+    "D": {
+      "text": "En-rogel",
+      "spoken": "En-rogel",
+      "file": "D-408661479389cf4c.mp3"
+    }
+  }
+}

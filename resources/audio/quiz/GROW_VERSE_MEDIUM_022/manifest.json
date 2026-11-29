@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_VERSE_MEDIUM_022",
+  "id": 1830,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Colosenses 1:21: «Y a vosotros también, que erais en otro tiempo extraños y enemigos en vuestra mente, haciendo malas ____, ahora os ha reconciliado»",
+      "spoken": "Completa literalmente Colosenses capítulo 1, versículo 21: «Y a vosotros también, que erais en otro tiempo extraños y enemigos en vuestra mente, haciendo malas ____, ahora os ha reconciliado»",
+      "file": "prompt-36f57449320606dd.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

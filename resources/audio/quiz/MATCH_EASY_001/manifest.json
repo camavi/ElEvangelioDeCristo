@@ -1,0 +1,53 @@
+{
+  "ref": "MATCH_EASY_001",
+  "id": 1381,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Relaciona cada personaje con el detalle que le corresponde en Génesis.",
+      "spoken": "Relaciona cada personaje con el detalle que le corresponde en Génesis.",
+      "file": "prompt-6dabb6f162b8b76b.mp3"
+    },
+    "l9f7f70d": {
+      "text": "Noé",
+      "spoken": "Noé",
+      "file": "l9f7f70d-7dceedcdd451f814.mp3"
+    },
+    "l930274c": {
+      "text": "Abraham",
+      "spoken": "Abraham",
+      "file": "l930274c-809580b2e26a477a.mp3"
+    },
+    "lb5a044f": {
+      "text": "Jacob",
+      "spoken": "Jacob",
+      "file": "lb5a044f-c7eab448fa603b1e.mp3"
+    },
+    "l642205d": {
+      "text": "José",
+      "spoken": "José",
+      "file": "l642205d-cd97b41c1c498a0b.mp3"
+    },
+    "rd3ca576": {
+      "text": "Recibe la orden de construir el arca",
+      "spoken": "Recibe la orden de construir el arca",
+      "file": "rd3ca576-74536f1a468581bd.mp3"
+    },
+    "r441c19d": {
+      "text": "Es el padre de Isaac",
+      "spoken": "Es el padre de Isaac",
+      "file": "r441c19d-972ec0924998171f.mp3"
+    },
+    "red9222c": {
+      "text": "Recibe el nombre de Israel",
+      "spoken": "Recibe el nombre de Israel",
+      "file": "red9222c-b542c46074691cd5.mp3"
+    },
+    "ra06397a": {
+      "text": "Recibe de su padre una ropa de diversos colores",
+      "spoken": "Recibe de su padre una ropa de diversos colores",
+      "file": "ra06397a-137a5ea6fbece6b9.mp3"
+    }
+  }
+}

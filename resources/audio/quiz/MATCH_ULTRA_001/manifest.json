@@ -1,0 +1,15 @@
+{
+  "ref": "MATCH_ULTRA_001",
+  "id": 1387,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Relaciona cada juez con el lugar o la tribu que el relato le atribuye.",
+      "spoken": "Relaciona cada juez con el lugar o la tribu que el relato le atribuye.",
+      "file": "prompt-a0747d50a55fb207.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

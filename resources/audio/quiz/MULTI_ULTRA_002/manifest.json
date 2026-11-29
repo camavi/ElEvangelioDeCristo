@@ -1,0 +1,15 @@
+{
+  "ref": "MULTI_ULTRA_002",
+  "id": 1412,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Selecciona las dolencias que Hechos 28:8 atribuye al padre de Publio.",
+      "spoken": "Selecciona las dolencias que Hechos capítulo 28, versículo 8 atribuye al padre de Publio.",
+      "file": "prompt-408e18b0680dc232.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

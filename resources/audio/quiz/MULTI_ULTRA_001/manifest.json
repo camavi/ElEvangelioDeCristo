@@ -1,0 +1,15 @@
+{
+  "ref": "MULTI_ULTRA_001",
+  "id": 1411,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué profundidades hallaron los marineros al echar la sonda en Hechos 27:28?",
+      "spoken": "¿Qué profundidades hallaron los marineros al echar la sonda en Hechos capítulo 27, versículo 28?",
+      "file": "prompt-a3a7c938dab48a18.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "ODD_EASY_001",
+  "id": 1389,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Entre estas opciones, ¿cuál NO aparece entre los regalos que los magos ofrecieron al niño en Mateo 2:11?",
+      "spoken": "Entre estas opciones, ¿cuál NO aparece entre los regalos que los magos ofrecieron al niño en Mateo capítulo 2, versículo 11?",
+      "file": "prompt-57dc804f22e00f23.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

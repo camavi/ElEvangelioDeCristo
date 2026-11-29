@@ -1,0 +1,15 @@
+{
+  "ref": "WHERE_MEDIUM_002",
+  "id": 1400,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿A las afueras de qué ciudad, junto a un río, escuchó Lidia el mensaje de Pablo en Hechos 16?",
+      "spoken": "¿A las afueras de qué ciudad, junto a un río, escuchó Lidia el mensaje de Pablo en Hechos 16?",
+      "file": "prompt-6cadf0f92812476f.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

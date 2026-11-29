@@ -1,0 +1,15 @@
+{
+  "ref": "MULTI_MEDIUM_002",
+  "id": 1408,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿A quiénes vio María Magdalena junto al sepulcro en el relato de Juan 20:11-16?",
+      "spoken": "¿A quiénes vio María Magdalena junto al sepulcro en el relato de Juan capítulo 20, versículo 11-16?",
+      "file": "prompt-e5b519feb5ab10c6.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

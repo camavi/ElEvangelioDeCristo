@@ -1,0 +1,15 @@
+{
+  "ref": "VERSE_EASY_002",
+  "id": 1374,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Génesis 1:1: «En el principio creó Dios los cielos y la ____.»",
+      "spoken": "Completa literalmente Génesis capítulo 1, versículo 1: «En el principio creó Dios los cielos y la ____.»",
+      "file": "prompt-19dceab5186a3ff0.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

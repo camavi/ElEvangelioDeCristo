@@ -1,0 +1,15 @@
+{
+  "ref": "SPEAKER_MEDIUM_002",
+  "id": 1368,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién dijo a Jesús resucitado «¡Señor mío, y Dios mío!»?",
+      "spoken": "¿Quién dijo a Jesús resucitado «¡Señor mío, y Dios mío!»?",
+      "file": "prompt-3d45b4b7d1b7e755.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

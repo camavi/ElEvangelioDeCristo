@@ -1,0 +1,15 @@
+{
+  "ref": "ORDER_MEDIUM_001",
+  "id": 1359,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Ordena estos acontecimientos de la vida de José.",
+      "spoken": "Ordena estos acontecimientos de la vida de José.",
+      "file": "prompt-d0bfd2611ef0887e.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "VERSE_ULTRA_001",
+  "id": 1379,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Génesis 49:10: «No será quitado el ____ de Judá,Ni el legislador de entre sus pies,Hasta que venga Siloh;Y a él se congregarán los pueblos.»",
+      "spoken": "Completa literalmente Génesis capítulo 49, versículo 10: «No será quitado el ____ de Judá,Ni el legislador de entre sus pies,Hasta que venga Siloh;Y a él se congregarán los pueblos.»",
+      "file": "prompt-12c4fb4babb0649f.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

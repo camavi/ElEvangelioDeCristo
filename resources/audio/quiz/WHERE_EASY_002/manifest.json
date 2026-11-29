@@ -1,0 +1,15 @@
+{
+  "ref": "WHERE_EASY_002",
+  "id": 1398,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué nombre da Juan 19:17 al lugar llamado de la Calavera, al que Jesús salió llevando su cruz?",
+      "spoken": "¿Qué nombre da Juan capítulo 19, versículo 17 al lugar llamado de la Calavera, al que Jesús salió llevando su cruz?",
+      "file": "prompt-70e11ecb7195b2a2.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

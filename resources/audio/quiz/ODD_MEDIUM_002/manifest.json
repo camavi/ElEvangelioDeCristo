@@ -1,0 +1,15 @@
+{
+  "ref": "ODD_MEDIUM_002",
+  "id": 1392,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Cuál NO figura entre los hijos que Cetura dio a Abraham en Génesis 25:1-2?",
+      "spoken": "¿Cuál NO figura entre los hijos que Cetura dio a Abraham en Génesis capítulo 25, versículo 1-2?",
+      "file": "prompt-d751831725a57315.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

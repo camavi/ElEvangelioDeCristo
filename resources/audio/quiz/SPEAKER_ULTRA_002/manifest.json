@@ -1,0 +1,15 @@
+{
+  "ref": "SPEAKER_ULTRA_002",
+  "id": 1372,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién dijo a Pablo «Por poco me persuades a ser cristiano»?",
+      "spoken": "¿Quién dijo a Pablo «Por poco me persuades a ser cristiano»?",
+      "file": "prompt-33425ac22a6b7c1e.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

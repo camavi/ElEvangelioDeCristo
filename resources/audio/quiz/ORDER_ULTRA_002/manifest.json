@@ -1,0 +1,15 @@
+{
+  "ref": "ORDER_ULTRA_002",
+  "id": 1364,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Ordena estos detalles de la noche y el amanecer anteriores al naufragio de Pablo.",
+      "spoken": "Ordena estos detalles de la noche y el amanecer anteriores al naufragio de Pablo.",
+      "file": "prompt-efcfb9a30739bf7b.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

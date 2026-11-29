@@ -1,0 +1,15 @@
+{
+  "ref": "VERSE_EASY_001",
+  "id": 1373,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Juan 3:16: «Porque de tal manera amó Dios al ____, que ha dado a su Hijo unigénito, para que todo aquel que en él cree, no se pierda, mas tenga vida eterna.»",
+      "spoken": "Completa literalmente Juan capítulo 3, versículo 16: «Porque de tal manera amó Dios al ____, que ha dado a su Hijo unigénito, para que todo aquel que en él cree, no se pierda, mas tenga vida eterna.»",
+      "file": "prompt-e06eff9ec8d0806e.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

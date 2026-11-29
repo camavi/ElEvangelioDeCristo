@@ -1,0 +1,15 @@
+{
+  "ref": "ODD_EASY_002",
+  "id": 1390,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Cuál de estos personajes NO está entre los tres hijos de Noé enumerados en Génesis 6:10?",
+      "spoken": "¿Cuál de estos personajes NO está entre los tres hijos de Noé enumerados en Génesis capítulo 6, versículo 10?",
+      "file": "prompt-2e24d6a3f6716dd9.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "VERSE_HARD_001",
+  "id": 1377,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Juan 1:47: «Cuando Jesús vio a Natanael que se le acercaba, dijo de él: He aquí un verdadero israelita, en quien no hay ____.»",
+      "spoken": "Completa literalmente Juan capítulo 1, versículo 47: «Cuando Jesús vio a Natanael que se le acercaba, dijo de él: He aquí un verdadero israelita, en quien no hay ____.»",
+      "file": "prompt-6e6f619eb11987da.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

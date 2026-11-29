@@ -1,0 +1,15 @@
+{
+  "ref": "SPEAKER_EASY_002",
+  "id": 1366,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Cuando Jehová volvió a llamarlo, ¿quién respondió «Habla, porque tu siervo oye»?",
+      "spoken": "Cuando Jehová volvió a llamarlo, ¿quién respondió «Habla, porque tu siervo oye»?",
+      "file": "prompt-631d637ab4af4a3d.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

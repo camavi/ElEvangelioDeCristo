@@ -1,0 +1,15 @@
+{
+  "ref": "VERSE_MEDIUM_001",
+  "id": 1375,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Mateo 5:14: «Vosotros sois la ____ del mundo; una ciudad asentada sobre un monte no se puede esconder.»",
+      "spoken": "Completa literalmente Mateo capítulo 5, versículo 14: «Vosotros sois la ____ del mundo; una ciudad asentada sobre un monte no se puede esconder.»",
+      "file": "prompt-b3c5375389442801.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

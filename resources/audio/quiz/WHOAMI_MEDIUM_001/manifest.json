@@ -1,0 +1,15 @@
+{
+  "ref": "WHOAMI_MEDIUM_001",
+  "id": 1351,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién soy? Mi familia era pobre en Manasés, y yo era el menor de la casa de mi padre.",
+      "spoken": "¿Quién soy? Mi familia era pobre en Manasés, y yo era el menor de la casa de mi padre.",
+      "file": "prompt-d127a9e08aae4869.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

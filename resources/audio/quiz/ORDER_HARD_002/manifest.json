@@ -1,0 +1,15 @@
+{
+  "ref": "ORDER_HARD_002",
+  "id": 1362,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Ordena estos momentos de la transfiguración según Marcos 9.",
+      "spoken": "Ordena estos momentos de la transfiguración según Marcos 9.",
+      "file": "prompt-8ca84b98bea92434.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

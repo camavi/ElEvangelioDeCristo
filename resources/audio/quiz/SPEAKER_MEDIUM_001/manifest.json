@@ -1,0 +1,15 @@
+{
+  "ref": "SPEAKER_MEDIUM_001",
+  "id": 1367,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién respondió a Jesús «Tú eres el Cristo, el Hijo del Dios viviente»?",
+      "spoken": "¿Quién respondió a Jesús «Tú eres el Cristo, el Hijo del Dios viviente»?",
+      "file": "prompt-35a7d22d0097dfcf.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_VERSE_MEDIUM_029",
+  "id": 1837,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Efesios 6:10: «Por lo ____, hermanos míos, fortaleceos en el Señor, y en el poder de su fuerza.»",
+      "spoken": "Completa literalmente Efesios capítulo 6, versículo 10: «Por lo ____, hermanos míos, fortaleceos en el Señor, y en el poder de su fuerza.»",
+      "file": "prompt-b7a44946a77e3481.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_VERSE_MEDIUM_026",
+  "id": 1834,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Salmos 25:11: «Por amor de tu nombre, oh Jehová,Perdonarás también mi pecado, que es ____.»",
+      "spoken": "Completa literalmente Salmos capítulo 25, versículo 11: «Por amor de tu nombre, oh Jehová,Perdonarás también mi pecado, que es ____.»",
+      "file": "prompt-f1d53c1c931fee9b.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

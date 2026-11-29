@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_VERSE_MEDIUM_030",
+  "id": 1838,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Gálatas 6:9: «No nos cansemos, pues, de hacer bien; porque a su ____ segaremos, si no desmayamos.»",
+      "spoken": "Completa literalmente Gálatas capítulo 6, versículo 9: «No nos cansemos, pues, de hacer bien; porque a su ____ segaremos, si no desmayamos.»",
+      "file": "prompt-70a1e23138b3a83a.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

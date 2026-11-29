@@ -1,0 +1,15 @@
+{
+  "ref": "MULTI_EASY_002",
+  "id": 1406,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "Selecciona a los dos hermanos a quienes Jesús llamó mientras echaban la red en el mar de Galilea, según Mateo 4:18-20.",
+      "spoken": "Selecciona a los dos hermanos a quienes Jesús llamó mientras echaban la red en el mar de Galilea, según Mateo capítulo 4, versículo 18-20.",
+      "file": "prompt-034f1c0934b59ffd.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}

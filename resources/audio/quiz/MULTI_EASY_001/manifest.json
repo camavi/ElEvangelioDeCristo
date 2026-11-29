@@ -1,0 +1,15 @@
+{
+  "ref": "MULTI_EASY_001",
+  "id": 1405,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Selecciona los árboles que Génesis 2:9 menciona expresamente por su nombre.",
+      "spoken": "Selecciona los árboles que Génesis capítulo 2, versículo 9 menciona expresamente por su nombre.",
+      "file": "prompt-86cc67962271048e.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

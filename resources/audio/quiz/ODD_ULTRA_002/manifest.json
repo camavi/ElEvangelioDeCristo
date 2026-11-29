@@ -1,0 +1,15 @@
+{
+  "ref": "ODD_ULTRA_002",
+  "id": 1396,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Cuál NO figura entre los profetas y maestros de Antioquía nombrados en Hechos 13:1?",
+      "spoken": "¿Cuál NO figura entre los profetas y maestros de Antioquía nombrados en Hechos capítulo 13, versículo 1?",
+      "file": "prompt-f813c9654beaec0d.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

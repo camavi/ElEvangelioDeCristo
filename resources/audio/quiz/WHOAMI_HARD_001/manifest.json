@@ -1,0 +1,15 @@
+{
+  "ref": "WHOAMI_HARD_001",
+  "id": 1353,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién soy? Vivía en Cesarea y oraba a Dios.",
+      "spoken": "¿Quién soy? Vivía en Cesarea y oraba a Dios.",
+      "file": "prompt-68462ca27077598f.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

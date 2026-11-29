@@ -1,0 +1,15 @@
+{
+  "ref": "SPEAKER_ULTRA_001",
+  "id": 1371,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién advirtió al concilio «no seáis tal vez hallados luchando contra Dios»?",
+      "spoken": "¿Quién advirtió al concilio «no seáis tal vez hallados luchando contra Dios»?",
+      "file": "prompt-f1b5874251703c94.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

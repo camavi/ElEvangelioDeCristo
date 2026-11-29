@@ -1,0 +1,15 @@
+{
+  "ref": "MATCH_HARD_002",
+  "id": 1386,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Relaciona cada imagen de Jesús con la expresión que la acompaña en Juan.",
+      "spoken": "Relaciona cada imagen de Jesús con la expresión que la acompaña en Juan.",
+      "file": "prompt-ef2ae9efd6d1ab72.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

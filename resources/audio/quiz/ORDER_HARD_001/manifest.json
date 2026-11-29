@@ -1,0 +1,15 @@
+{
+  "ref": "ORDER_HARD_001",
+  "id": 1361,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Ordena lo que le sucede a Saulo en el relato de Hechos 9.",
+      "spoken": "Ordena lo que le sucede a Saulo en el relato de Hechos 9.",
+      "file": "prompt-23e3f540f5ca9375.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

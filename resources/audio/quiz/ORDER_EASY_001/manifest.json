@@ -1,0 +1,15 @@
+{
+  "ref": "ORDER_EASY_001",
+  "id": 1357,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Ordena estos momentos de la historia de Noé.",
+      "spoken": "Ordena estos momentos de la historia de Noé.",
+      "file": "prompt-7f4437abbf0176f1.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "SPEAKER_HARD_001",
+  "id": 1369,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "En Juan 18:38, ¿quién pregunta «¿Qué es la verdad?»?",
+      "spoken": "En Juan capítulo 18, versículo 38, ¿quién pregunta «¿Qué es la verdad?»?",
+      "file": "prompt-732879d2380bc515.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

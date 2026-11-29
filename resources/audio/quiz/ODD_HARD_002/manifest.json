@@ -1,0 +1,15 @@
+{
+  "ref": "ODD_HARD_002",
+  "id": 1394,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Cuál NO está entre los siete elegidos que Hechos 6:5 enumera para aquella tarea?",
+      "spoken": "¿Cuál NO está entre los siete elegidos que Hechos capítulo 6, versículo 5 enumera para aquella tarea?",
+      "file": "prompt-911d7d42d119e4d4.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

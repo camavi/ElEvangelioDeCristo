@@ -1,0 +1,15 @@
+{
+  "ref": "MATCH_HARD_001",
+  "id": 1385,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Relaciona cada padre con el hijo o la hija que se menciona en Génesis.",
+      "spoken": "Relaciona cada padre con el hijo o la hija que se menciona en Génesis.",
+      "file": "prompt-38444211f42296b4.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

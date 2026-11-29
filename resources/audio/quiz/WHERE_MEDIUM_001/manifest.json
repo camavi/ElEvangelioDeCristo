@@ -1,0 +1,15 @@
+{
+  "ref": "WHERE_MEDIUM_001",
+  "id": 1399,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Cómo se llamaba la ciudad de Samaria a la que llegó Jesús junto al lugar donde estaba el pozo de Jacob, según Juan 4:5-6?",
+      "spoken": "¿Cómo se llamaba la ciudad de Samaria a la que llegó Jesús junto al lugar donde estaba el pozo de Jacob, según Juan capítulo 4, versículo 5-6?",
+      "file": "prompt-c8dcc6315556a6fe.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

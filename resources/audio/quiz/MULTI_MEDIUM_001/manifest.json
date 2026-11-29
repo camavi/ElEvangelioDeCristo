@@ -1,0 +1,15 @@
+{
+  "ref": "MULTI_MEDIUM_001",
+  "id": 1407,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Selecciona los nombres que aparecen en la lista inicial de los doce de Marcos 3:16-19.",
+      "spoken": "Selecciona los nombres que aparecen en la lista inicial de los doce de Marcos capítulo 3, versículo 16-19.",
+      "file": "prompt-1881cb7e77c4b455.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

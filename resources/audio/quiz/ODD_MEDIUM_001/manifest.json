@@ -1,0 +1,15 @@
+{
+  "ref": "ODD_MEDIUM_001",
+  "id": 1391,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué discípulo NO está entre los tres que Jesús llevó al monte para la transfiguración en Marcos 9:2?",
+      "spoken": "¿Qué discípulo NO está entre los tres que Jesús llevó al monte para la transfiguración en Marcos capítulo 9, versículo 2?",
+      "file": "prompt-96dc177711888aa2.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

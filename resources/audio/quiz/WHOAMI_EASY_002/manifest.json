@@ -1,0 +1,15 @@
+{
+  "ref": "WHOAMI_EASY_002",
+  "id": 1350,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién soy? Hallé gracia ante los ojos de Jehová.",
+      "spoken": "¿Quién soy? Hallé gracia ante los ojos de Jehová.",
+      "file": "prompt-6e1558113886c8eb.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

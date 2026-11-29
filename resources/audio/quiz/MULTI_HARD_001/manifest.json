@@ -1,0 +1,15 @@
+{
+  "ref": "MULTI_HARD_001",
+  "id": 1409,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Cuáles de estos ríos aparecen en la descripción de Génesis 2:11-14?",
+      "spoken": "¿Cuáles de estos ríos aparecen en la descripción de Génesis capítulo 2, versículo 11-14?",
+      "file": "prompt-d2436d0f1e4f126b.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

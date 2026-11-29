@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_VERSE_MEDIUM_028",
+  "id": 1836,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente 1 Pedro 1:5: «que sois guardados por el poder de Dios mediante la fe, para alcanzar la salvación que está preparada para ser manifestada en el ____ postrero.»",
+      "spoken": "Completa literalmente 1 Pedro capítulo 1, versículo 5: «que sois guardados por el poder de Dios mediante la fe, para alcanzar la salvación que está preparada para ser manifestada en el ____ postrero.»",
+      "file": "prompt-93c865fb534eb69d.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

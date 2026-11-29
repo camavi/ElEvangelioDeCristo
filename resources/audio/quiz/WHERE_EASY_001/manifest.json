@@ -1,0 +1,15 @@
+{
+  "ref": "WHERE_EASY_001",
+  "id": 1397,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿En qué localidad de Galilea convirtió Jesús el agua en vino durante unas bodas?",
+      "spoken": "¿En qué localidad de Galilea convirtió Jesús el agua en vino durante unas bodas?",
+      "file": "prompt-83a1cad5fdcc432f.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

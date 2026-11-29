@@ -1,0 +1,33 @@
+{
+  "ref": "WHERE_HARD_001",
+  "id": 1401,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿En qué ciudad estaba Pablo cuando los judíos lo llevaron ante el tribunal de Galión en Hechos 18?",
+      "spoken": "¿En qué ciudad estaba Pablo cuando los judíos lo llevaron ante el tribunal de Galión en Hechos 18?",
+      "file": "prompt-2d33d3bcc354fed1.mp3"
+    },
+    "A": {
+      "text": "Corinto",
+      "spoken": "Corinto",
+      "file": "A-6babef8fcb0fbae2.mp3"
+    },
+    "B": {
+      "text": "Atenas",
+      "spoken": "Atenas",
+      "file": "B-4a6bb8dd7208d31a.mp3"
+    },
+    "C": {
+      "text": "Éfeso",
+      "spoken": "Éfeso",
+      "file": "C-44c109a458fc5d7e.mp3"
+    },
+    "D": {
+      "text": "Cesarea",
+      "spoken": "Cesarea",
+      "file": "D-bf378e0d89b68e85.mp3"
+    }
+  }
+}

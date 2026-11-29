@@ -1,0 +1,15 @@
+{
+  "ref": "WHERE_ULTRA_002",
+  "id": 1404,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Qué vado cruzó Jacob aquella noche con sus dos mujeres, sus dos siervas y sus once hijos, según Génesis 32:22?",
+      "spoken": "¿Qué vado cruzó Jacob aquella noche con sus dos mujeres, sus dos siervas y sus once hijos, según Génesis capítulo 32, versículo 22?",
+      "file": "prompt-810334de783191fa.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

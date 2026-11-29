@@ -1,0 +1,15 @@
+{
+  "ref": "VERSE_HARD_002",
+  "id": 1378,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Mateo 12:20: «La caña cascada no quebrará,Y el pábilo que humea no ____,Hasta que saque a victoria el juicio.»",
+      "spoken": "Completa literalmente Mateo capítulo 12, versículo 20: «La caña cascada no quebrará,Y el pábilo que humea no ____,Hasta que saque a victoria el juicio.»",
+      "file": "prompt-ba1281a76ba53564.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

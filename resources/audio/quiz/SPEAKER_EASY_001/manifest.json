@@ -1,0 +1,15 @@
+{
+  "ref": "SPEAKER_EASY_001",
+  "id": 1365,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién dijo «Yo soy el camino, y la verdad, y la vida»?",
+      "spoken": "¿Quién dijo «Yo soy el camino, y la verdad, y la vida»?",
+      "file": "prompt-c7d30641b1543194.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

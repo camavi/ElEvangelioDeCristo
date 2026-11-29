@@ -1,0 +1,15 @@
+{
+  "ref": "MATCH_ULTRA_002",
+  "id": 1388,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Relaciona cada colaborador de Pablo con el dato que Hechos da sobre él.",
+      "spoken": "Relaciona cada colaborador de Pablo con el dato que Hechos da sobre él.",
+      "file": "prompt-d062be3e8f68753c.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "ORDER_ULTRA_001",
+  "id": 1363,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "Ordena estos detalles del relato de Lázaro en Juan 11.",
+      "spoken": "Ordena estos detalles del relato de Lázaro en Juan 11.",
+      "file": "prompt-485059a88625ca83.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

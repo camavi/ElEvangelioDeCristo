@@ -1,0 +1,15 @@
+{
+  "ref": "WHOAMI_MEDIUM_002",
+  "id": 1352,
+  "voice": "Carlos 2",
+  "generator": "quality",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién soy? Al quedar huérfana, fui criada por Mardoqueo.",
+      "spoken": "¿Quién soy? Al quedar huérfana, fui criada por Mardoqueo.",
+      "file": "prompt-5b8af10f982c321a.mp3",
+      "generator": "quality",
+      "private": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "ref": "WHOAMI_ULTRA_001",
+  "id": 1355,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién soy? Servía en la casa del rey y supe que Jeremías había sido echado en una cisterna.",
+      "spoken": "¿Quién soy? Servía en la casa del rey y supe que Jeremías había sido echado en una cisterna.",
+      "file": "prompt-4da33336fc3a6065.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

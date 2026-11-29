@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_VERSE_MEDIUM_025",
+  "id": 1833,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente Proverbios 19:27: «Cesa, hijo mío, de oír las enseñanzasQue te hacen divagar de las razones de ____.»",
+      "spoken": "Completa literalmente Proverbios capítulo 19, versículo 27: «Cesa, hijo mío, de oír las enseñanzasQue te hacen divagar de las razones de ____.»",
+      "file": "prompt-5c33087d7ab6e0ee.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

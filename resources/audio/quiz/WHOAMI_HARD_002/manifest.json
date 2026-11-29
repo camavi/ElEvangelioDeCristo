@@ -1,0 +1,15 @@
+{
+  "ref": "WHOAMI_HARD_002",
+  "id": 1354,
+  "voice": "Carlos 2",
+  "generator": "remote8000",
+  "clips": {
+    "prompt": {
+      "text": "¿Quién soy? Mi esposo era natural del Ponto.",
+      "spoken": "¿Quién soy? Mi esposo era natural del Ponto.",
+      "file": "prompt-7609d51301a968df.mp3",
+      "generator": "remote8000",
+      "private": false
+    }
+  }
+}

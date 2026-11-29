@@ -1,0 +1,15 @@
+{
+  "ref": "GROW_VERSE_MEDIUM_020",
+  "id": 1828,
+  "voice": "Carlos 2",
+  "generator": "remote",
+  "clips": {
+    "prompt": {
+      "text": "Completa literalmente 1 Corintios 1:5: «porque en todas las cosas fuisteis enriquecidos en él, en toda palabra y en toda ____;»",
+      "spoken": "Completa literalmente 1 Corintios capítulo 1, versículo 5: «porque en todas las cosas fuisteis enriquecidos en él, en toda palabra y en toda ____;»",
+      "file": "prompt-f078ccdb3eebde12.mp3",
+      "generator": "remote",
+      "private": false
+    }
+  }
+}
